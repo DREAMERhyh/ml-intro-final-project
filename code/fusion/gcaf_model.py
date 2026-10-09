@@ -151,7 +151,7 @@ class GCAFNet(nn.Module):
         if use_aux:
             self.head_aux = nn.Sequential(nn.Dropout(0.4), nn.Linear(d, n_cls))
 
-    def forward(self, x, mask, spk, miss=None):
+    def forward(self, x, mask, spk, miss=None, return_ctx=False):
         B, L = mask.shape
         # ① 投影 + 模态替换
         hs = []
@@ -197,6 +197,8 @@ class GCAFNet(nn.Module):
 
         logits_main = self.head_main(c)
         logits_aux = self.head_aux(h_u) if self.use_aux else None
+        if return_ctx:
+            return logits_main, logits_aux, alpha.view(B, L, 3), c
         return logits_main, logits_aux, alpha.view(B, L, 3)
 
 
@@ -208,6 +210,22 @@ def class_weight(y_np, mode="sqrt", n_cls=N_CLS):
     freq = np.bincount(y_np, minlength=n_cls).astype(np.float64)
     w = (1.0 / np.maximum(freq, 1)) ** (0.5 if mode == "sqrt" else 1.0)
     return w / w.mean()
+
+
+@torch.no_grad()
+def extract_embeddings(model, dataset, batch_size=12, device="cuda"):
+    """提取数据集样本的融合嵌入（上下文向量 c），供 t-SNE 可视化"""
+    model.eval()
+    embs, ys = [], []
+    for items in dataset.batches(batch_size, rng=None):
+        x, mask, spk, y, lengths = pad_batch(items, device)
+        _, _, _, c = model(x, mask, spk, return_ctx=True)
+        for b, it in enumerate(items):
+            n = lengths[b]
+            embs.append(c[b, :n].cpu().numpy())
+            if it["y"] is not None:
+                ys.append(it["y"][:n].cpu().numpy())
+    return np.vstack(embs), (np.concatenate(ys) if ys else None)
 
 
 @torch.no_grad()

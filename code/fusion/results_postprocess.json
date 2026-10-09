@@ -1,0 +1,25 @@
+{
+  "baseline": 0.7243,
+  "prior_tau0.25": 0.7238,
+  "prior_tau0.5": 0.7201,
+  "prior_tau0.75": 0.7141,
+  "prior_tau1.0": 0.7072,
+  "smooth_w1_a0.3": 0.7201,
+  "smooth_w1_a0.5": 0.7172,
+  "smooth_w1_a0.7": 0.7039,
+  "smooth_w2_a0.3": 0.7264,
+  "smooth_w2_a0.5": 0.7209,
+  "smooth_w2_a0.7": 0.7086,
+  "smooth_w3_a0.3": 0.727,
+  "smooth_w3_a0.5": 0.7211,
+  "smooth_w3_a0.7": 0.7004,
+  "combo_best": 0.7268,
+  "combo_config": {
+    "prior_tau": 0.25,
+    "smooth": [
+      3,
+      0.3
+    ]
+  },
+  "smooth_w1_a0.5_only": 0.7172
+}
