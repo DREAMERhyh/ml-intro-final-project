@@ -1,0 +1,10 @@
+{
+  "concat_xgb": 0.6621,
+  "single": {
+    "text": 0.5802,
+    "audio": 0.4293,
+    "visual": 0.3274
+  },
+  "gcaf_single": 0.7114,
+  "gcaf_5seed": 0.7243
+}
