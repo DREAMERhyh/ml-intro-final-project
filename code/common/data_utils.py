@@ -82,6 +82,7 @@ def flatten_dialogs(raw, dialogs, with_label=True):
     out["dialog"] = dlg_of
     if with_label and y_list:
         out["y"] = np.concatenate(y_list)
+        assert len(out["y"]) == out["text"].shape[0], "标签与特征行数不一致（对齐错误）"
     return out
 
 
