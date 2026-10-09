@@ -97,5 +97,12 @@ pip install -r requirements.txt
 
 - **每周**：群里报一次进度（模块 + 验证集 Weight-F1 + 本周做了什么）
 - **报错**：把完整报错贴群，或直接发给 AI 让它修复（别自己硬改代码）
-- **代码提交**：完成一个迭代就 `git add code/你的模块 && git commit -m "xxx" && git push`（不会 git 就让 AI 教你，或把代码文件发群）
+- **分支策略**：全员统一在 `main` 分支工作（各写各的目录，不会互相打扰，不需要单独开分支）。每次开工前先拉取，做完立刻推：
+  ```bash
+  git pull                                        # 开工前先拉
+  git add code/你的模块 predictions experiments   # 只加自己的东西
+  git commit -m "text: svm 基线 0.55"
+  git push
+  ```
+  如果 push 被拒（说 non-fast-forward），再 `git pull` 一次然后重新 push 即可；若报冲突看不懂，把完整报错贴群里。
 - **截止倒计时**：课程结束后一周内提交；17-18 周 PPT 展示（详见 docs/大作业执行计划.md）
