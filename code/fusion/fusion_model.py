@@ -55,14 +55,12 @@ def prepare_data():
     return out
 
 
-def make_loader(Xs, y=None, shuffle=True):
+def make_loader(Xs, y=None, shuffle=True, batch=BATCH):
     tensors = [torch.from_numpy(x) for x in Xs]
     if y is not None:
         tensors.append(torch.from_numpy(y))
-        ds = TensorDataset(*tensors)
-    else:
-        ds = TensorDataset(*tensors)
-    return DataLoader(ds, batch_size=BATCH, shuffle=shuffle)
+    ds = TensorDataset(*tensors)
+    return DataLoader(ds, batch_size=batch, shuffle=shuffle)
 
 
 # ================= 模型 =================
@@ -115,25 +113,26 @@ def predict_probs(model, loader):
     return np.vstack(probs), (np.vstack(weights) if weights else None)
 
 
-def train_torch_model(model, data, class_weight=None, tag="model", verbose=True):
+def train_torch_model(model, data, class_weight=None, tag="model", verbose=True,
+                      lr=LR, max_epoch=MAX_EPOCH, patience=PATIENCE, batch=BATCH):
     """通用训练循环：早停监控验证 Weight-F1，返回 best 模型与历史"""
     Xs_tr = [data[f"tr_{m}"] for m in MODALITIES]
     Xs_va = [data[f"va_{m}"] for m in MODALITIES]
     y_tr, y_va = data["y_tr"], data["y_va"]
-    loader_tr = make_loader(Xs_tr, y_tr, shuffle=True)
-    loader_va = make_loader(Xs_va, y_va, shuffle=False)
+    loader_tr = make_loader(Xs_tr, y_tr, shuffle=True, batch=batch)
+    loader_va = make_loader(Xs_va, y_va, shuffle=False, batch=batch)
 
     model = model.to(DEVICE)
-    opt = torch.optim.Adam(model.parameters(), lr=LR, weight_decay=WEIGHT_DECAY)
+    opt = torch.optim.Adam(model.parameters(), lr=lr, weight_decay=WEIGHT_DECAY)
     sched = torch.optim.lr_scheduler.ReduceLROnPlateau(opt, mode="max", factor=0.5, patience=5)
     crit = nn.CrossEntropyLoss(
-        weight=torch.tensor(class_weight, dtype=torch.float32).to(DEVICE) if class_weight else None
+        weight=torch.tensor(class_weight, dtype=torch.float32).to(DEVICE) if class_weight is not None else None
     )
 
     best_f1, best_state, best_epoch, wait = -1.0, None, -1, 0
     history = []
     t0 = time.time()
-    for epoch in range(1, MAX_EPOCH + 1):
+    for epoch in range(1, max_epoch + 1):
         model.train()
         total_loss = 0.0
         for batch in loader_tr:
@@ -156,7 +155,7 @@ def train_torch_model(model, data, class_weight=None, tag="model", verbose=True)
             best_state = {k: v.detach().cpu().clone() for k, v in model.state_dict().items()}
         else:
             wait += 1
-            if wait >= PATIENCE:
+            if wait >= patience:
                 break
 
     model.load_state_dict(best_state)
