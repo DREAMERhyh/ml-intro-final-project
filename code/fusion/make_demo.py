@@ -69,6 +69,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="data:,">
 <title>GCAF-Net 情绪对话浏览器 · 机器学习导论大作业</title>
 <style>
   :root { --bg:#f7f8fa; --card:#fff; --line:#e6e8ee; --text:#2b2f36; --muted:#8a92a4; }
@@ -104,7 +105,8 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <body>
 <header>
   <h1>🎭 GCAF-Net 情绪对话浏览器</h1>
-  <p>多模态会话情感分析（CCF BDCI · IEMOCAP）· 机器学习导论大作业 · 左栏切换对话，<span style="color:#E24A4A">红框</span>=预测与真实不符</p>
+  <p>多模态会话情感分析（CCF BDCI · IEMOCAP）· 机器学习导论大作业 · 左栏切换对话，<span style="color:#E24A4A">红框</span>=预测与真实不符<br>
+  <span style="font-size:12px">当前展示：<b>seed 42 单模型</b>（val Weight-F1 71.1%；5-seed 集成版为 72.4%）· 模态注意力均值：文本 0.15 / 音频 0.52 / 视觉 0.33</span></p>
 </header>
 <div class="wrap">
   <div class="side" id="side"></div>
