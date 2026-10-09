@@ -1,0 +1,33 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+
+# ===== 数据（约 170MB，通过群文件分发，不进仓库）=====
+data/
+
+# ===== 课程资料（junction 指向 WPS 云盘，勿提交）=====
+机器学习导论/
+
+# ===== 课程 PPT 提取文本（课程资料衍生内容）=====
+赛题调研/课程PPT文本/
+赛题调研/课程要求_原始文本.txt
+
+# ===== Playwright 自动化中间产物 =====
+.playwright-cli/
+
+# ===== 模型权重与大型产物 =====
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+
+# ===== 系统 / 编辑器 =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

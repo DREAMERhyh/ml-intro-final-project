@@ -1,0 +1,19 @@
+# 基础科学计算
+numpy
+pandas
+scikit-learn
+
+# 树模型
+xgboost
+lightgbm
+
+# 可视化
+matplotlib
+seaborn
+
+# 进度条
+tqdm
+
+# 深度学习（融合网络 / 集成阶段用；按自己显卡情况安装对应 CUDA 版本）
+# https://pytorch.org/get-started/locally/
+torch

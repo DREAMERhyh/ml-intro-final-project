@@ -1,0 +1,128 @@
+javascript:;
+基于视频的可移动物体实例分割
+中国计算机学会 & 百度
+图像分割
+目标跟踪
+队伍 / 人数
+2446 / 2538
+￥1,000,000
+初赛 2018.09.25 ~ 2018.11.11
+A 榜
+B 榜
+审核 2018.11.14 ~ 2018.11.17
+赛制规则
+数据与评测
+排行榜
+数据背景
+"#_2"
+"#_9"
+作品要求
+"#_56"
+评分方式
+"#_65"
+2018/09/26 11:58:45 赛题数据
+（报名后可下载数据）
+"BDCI 2018-train_color.zip - 图片训练集 the original training images MD5: 1614360D8BDBCB3DA01E279EAC7E1CB9"
+2018/09/26 11:59:29 赛题数据
+（报名后可下载数据）
+"BDCI 2018-train_label.zip - 图片训练集的标注集 the training images labels MD5: 89C46A0722B421055148D179B07EA9E8"
+2018/09/26 12:00:14 赛题数据
+（报名后可下载数据）
+"BDCI 2018-train_video_list.zip - 训练集列表文件 video lists for training images MD5: 985623F7A1A6F234D18BA6EA6E505EB1"
+2018/09/26 12:00:59 赛题数据
+（报名后可下载数据）
+"BDCI 2018-test.zip - 图片测试集 the test set images MD5: 4D014390499A6D6A3CB08BEB507F411E"
+2018/09/26 12:01:52 赛题数据
+（报名后可下载数据）
+"BDCI 2018-convertVideotoCSV.zip - 文件中包含py脚本可将图片转换为csv格式 an example script to convert images in a video clip into the CSV format MD5: 2430C53FC6735781598FD89BCED874A2"
+2018/09/26 12:03:28 赛题数据
+（报名后可下载数据）
+"BDCI 2018-test_video_list_and_name_mapping.zip - 测试集列表文件the mapping from md5 to timestamp and video lists for testing images MD5: 949DFC32BFB35B5C2758C45BEF9583C9"
+2018/09/30 19:21:49 提交样例
+（报名后可下载数据）
+"submit_sample.csv- 提交样例文件 a sample submission file in the correct format MD5: 1FDA850BEF3CED3CD528125BAD3D117F"
+2018/09/26 12:02:36 示例程序
+（报名后可下载数据）
+"BDCI 2018-EvaluationScriptsAndExamples.zip - 评测脚本示例 evaluation scripts in C# and examples MD5: DB599FE093B88D3D315F35515B2C2ED8"
+注：成功报名本赛题后才可以下载数据。
+数据背景
+我们使用一辆配备了高分辨率相机和Riegl采集系统的中型SUV进行数据采集，我们的数据集包含不同城市的不同交通状况的道路行驶数据。 数据集中的图像为通过我们的采集系统每米采集一帧的方式采集。为了有效和准确地标注图像， 我们自主研发了一套算法辅助人工的标注方案。这个方案中算法部分运用了计算机视觉，深度学习，聚类分析，计算机图形学，以及用户界面设计等技术。具体的数据标注细节可参考我们在CVPR WAD 2018的文章[1]。
+"参考文献： [1] Xinyu Huang, Xinjing Cheng, Qichuan Geng, Binbin Cao, Dingfu Zhou, Peng Wang, Yuanqing Lin, and Ruigang Yang, The ApolloScape Dataset for Autonomous Driving, arXiv: 1803.06184, 2018"
+我们标注了5组涵盖了25个不同语义项的标签。其中给每个像素都分配了2个ID，Class ID和Train ID。Train ID是用于训练的ID，可以根据需要进行修改。值255表示为现阶段未评估的标签，可以暂时忽略。ClassID是用于表示真实标注的ID，包含颜色分配的更多细节可以在utilities.tar.gz中的label_apollo.py文件中查看，并且，在提交评测的阶段，请确保使用的为ClassID.
+在这个任务中， 我们具体评估7个不同的实例级别的标注：轿车，摩托车，自行车，行人，卡车，公交车，和三轮车。我们也有相对应的群类，例如轿车群和自行车群。群类的产生主要是因为一定数量的物体相互遮挡导致标注人员无法区分物体边界。 群类在此任务中不予评估。
+train_color.zip
+原始的训练图像
+train_label.zip
+训练图像标签
+test.zip
+测试集图像
+sample_submission.zip
+样例提交文件
+train_video_list.zip
+训练图像的视频列表
+convertVideotoCSV.py
+脚本样例用于将图像序列转成CSV格式
+EvaluationScriptsAndExamples.zip
+评估脚本（C#）和样例
+"数据集目录结构:"
+"{root} / {type} / {road id} _ {level} / {record id} / {camera id} / {timestamp} _ {camera id} {ext}"
+文件名
+root
+用户定义的根文件夹
+type
+当前版本中有三种数据类型，即ColorImage，Label和Pose
+road id
+道路ID，例如road001，road002
+level
+seg表示标签仅包含像素级别标签，ins表示标签包含像素级别和实例级别标签
+record id
+记录是例如Record001，Record002。每个记录包含多达几千个图像
+camera id
+采集系统所使用的两个前置相机，即相机5和相机6
+timestamp
+图像名称的第一部分
+camera id
+图像名称的第二部分
+ext
+文件的扩展名。彩色图像为.jpg，标签图像为_bin.png，实例级标签的多边形列表为.json，实例级标签为_instanceIds.png
+每个相机和每个记录只有一个姿态文件（即pose.txt）。该姿态文件包含相应摄像机和记录的所有图像的所有外部参数。姿态文件中每行的格式如下所示：
+r00 r01 r02 t0 r10 r11 r12 t1 r20 r21 r22 t2 0 0 0 1 image_name
+其中相机已经做了准确的校准和去畸变，详细的内参可以在utilities.tar.gz中的camera_intrinsics.txt中找到。
+训练用的标签的格式： 1.所有标签和原始图像的尺寸一致。 2.标签里的像素值表示标签和实例。 3.每个类的标签可包括多个物体实例。 4.int(PixelValue / 1000) 为类标签 5.PixelValue % 1000 是实例ID。
+例如， 某个像素值为33000代表该像素的标签为33（即轿车类），实例ID为#0。某个像素值为33001代表该像素的标签为33（即轿车类），实例ID为#1。这两个像素值表示该图中两辆不同的轿车。
+作品要求
+"提交用的是运行长度编码（RLE）。每一行应该代表一个物体实例，包括以下内容：ImageId，LabelId，Confidence，PixelCount，EncodedPixels。 ImageId: 文件名 LabelId: 物体的类别 （例如轿车，行人， 等等） Confidence: 预测的置信度 PixelCount: 该物体总共的像素（帮助我们判断评估所需时间） EncodePixels: 运行长度编码，每一对由符号 | 分割。例如：1 3|10 5|表示像素1,2,3,10,11,12,13,14在当前物体内。像素采用零索引，从左到右，以及从上到下的编号。"
+评分方式
+我们评估7个不同的实例级别的标签（即：轿车，自行车，行人，卡车，公交车，和三轮车）。由于标注人员有些时候无法区分物体边界，相应的群类，例如轿车群或者自行车群，也在数据集中提供，但是群类不参与比赛的评估。 我们使用内插的平均精度(AP)作为物体分割的评估标准（参考文献[1]）。平均AP(mAP)是依据所有视频段和所有类别并且根据不同的交并比(IoU)的阈值计算所得。在一个预测的实例A和真实实例B之间的IoU的计算公式为
+","
+Iou(A, B) =
+A ⋃ B
+A ⋂ B
+为了获得正确率-召回率（PR）曲线，我们在内以步长0.05选取了10个IoU阈值。 我们在不同的阈值下匹配真实实例到预测的实例上。例如，给定一个IoU阈值0.5, 如果在一个预测实例和真实实例之间的IoU大于0.5， 则该预测实例被认为匹配上。如果存在多个匹配上了的预测实例，则匹配上了的并具备最大置信度的预测实例被选为正样例，剩下的匹配上的预测实例被归为负样例。预测实例如果没有被匹配到任何真实实例，则被归为负样例。如果一个预测实例和被忽略标签（例如群类）之间的IoU大于当前IoU阈值，该预测实例不被评估。
+"参考文献： [1] Microsoft coco: Common objects in context，http://cocodataset.org/"
+ 
+商务经理 ：张老师
+邮箱 ：contact@datafountain.cn
+mailto:contact@datafountain.cn
+咨询电话：(010) 62381637 / 82249592
+中国计算机学会
+OPPO
+北京市经信局
+国家电投
+蚂蚁金服
+国家电网
+中国气象局
+航天科工集团
+平安产险
+鹏城实验室
+清华大学
+兴业银行
+中国人民大学
+建设银行
+北京科技大学
+中原银行
+闽江学院
+Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+京ICP备2024092277号-3
+京公网安备11010802025622
+ 意见反馈

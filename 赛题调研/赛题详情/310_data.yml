@@ -1,0 +1,420 @@
+- generic [ref=f52e4]:
+  - banner [ref=f52e6]:
+    - navigation [ref=f52e7]:
+      - generic [ref=f52e8]:
+        - link [ref=f52e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f52e12]:
+            - listitem [ref=f52e13]:
+              - link "首页" [ref=f52e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f52e15]:
+              - link "竞赛" [ref=f52e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f52e17]:
+              - link "实训" [ref=f52e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f52e19]:
+              - link "社区" [ref=f52e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f52e21]:
+              - link "数据集" [ref=f52e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f52e23]:
+              - link "活动" [ref=f52e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f52e25]
+            - listitem [ref=f52e27]:
+              - link "我要办赛" [ref=f52e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f52e29]:
+            - listitem [ref=f52e31] [cursor=pointer]: 中文
+            - listitem [ref=f52e33] [cursor=pointer]: 工作台
+            - listitem [ref=f52e34]:
+              - button "登录" [ref=f52e35] [cursor=pointer]
+              - button "注册" [ref=f52e36] [cursor=pointer]
+  - generic [ref=f52e38]:
+    - generic [ref=f52e39]:
+      - generic [ref=f52e41]:
+        - generic [ref=f52e42]:
+          - generic [ref=f52e43]: 大奖赛
+          - generic [ref=f52e46]:
+            - heading "汽车行业用户观点主题及情感识别" [level=2] [ref=f52e48]
+            - generic [ref=f52e49]: 中国计算机学会 & 艾普深瞳
+            - generic [ref=f52e56]:
+              - paragraph [ref=f52e58]:
+                - generic [ref=f52e59] [cursor=pointer]: 智能算法
+                - generic [ref=f52e60] [cursor=pointer]: 文本预处理
+                - generic [ref=f52e61] [cursor=pointer]: 文本分类
+                - generic [ref=f52e62] [cursor=pointer]: 情感分析
+                - generic [ref=f52e63] [cursor=pointer]: 汽车
+              - generic [ref=f52e64]:
+                - strong [ref=f52e65]: 队伍 / 人数
+                - generic [ref=f52e66]: 2564 / 3003
+              - generic [ref=f52e67]:
+                - strong [ref=f52e68]: 奖金
+                - generic [ref=f52e69]: ￥1,000,000
+        - generic [ref=f52e82]:
+          - generic:
+            - generic [ref=f52e84] [cursor=pointer]: 开赛
+            - generic [ref=f52e85] [cursor=pointer]: 初赛 2018.08.28 ~ 2018.10.21
+            - generic [ref=f52e87] [cursor=pointer]: A 榜
+            - generic [ref=f52e89] [cursor=pointer]: B 榜
+            - generic [ref=f52e91] [cursor=pointer]: 复赛 2018.10.26 ~ 2018.11.11
+            - generic [ref=f52e93] [cursor=pointer]: A 榜
+            - generic [ref=f52e95] [cursor=pointer]: B 榜
+            - generic [ref=f52e97] [cursor=pointer]: 审核 2018.11.14 ~ 2018.11.17
+            - generic [ref=f52e99] [cursor=pointer]: 结束
+      - generic [ref=f52e102]:
+        - generic [ref=f52e104]:
+          - generic [ref=f52e105]: 不可报名
+          - menubar [ref=f52e106]:
+            - menuitem "赛制规则" [ref=f52e107] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f52e108] [cursor=pointer]
+            - menuitem "排行榜" [ref=f52e109] [cursor=pointer]
+            - menuitem "赛题讨论" [ref=f52e110] [cursor=pointer]
+            - menuitem "常见问题" [ref=f52e111] [cursor=pointer]
+        - generic [ref=f52e113]:
+          - generic [ref=f52e114]:
+            - list [ref=f52e117]:
+              - listitem "数据背景" [ref=f52e118]:
+                - link "数据背景" [ref=f52e119] [cursor=pointer]:
+                  - /url: "#_2"
+              - listitem "数据说明" [ref=f52e120]:
+                - link "数据说明" [ref=f52e121] [cursor=pointer]:
+                  - /url: "#_6"
+              - listitem "作品要求" [ref=f52e122]:
+                - link "作品要求" [ref=f52e123] [cursor=pointer]:
+                  - /url: "#_35"
+              - listitem "评分方式" [ref=f52e124]:
+                - link "评分方式" [ref=f52e125] [cursor=pointer]:
+                  - /url: "#_56"
+            - generic [ref=f52e126]:
+              - generic [ref=f52e127]:
+                - generic [ref=f52e128]:
+                  - paragraph [ref=f52e129]: 2018/09/05 12:21:01 赛题数据
+                  - paragraph [ref=f52e130]:
+                    - generic [ref=f52e132]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f52e133]: 
+                    - text: "BDCI 2018-汽车行业用户观点主题及情感识别-训练集-MD5: 98AD7C3B30660B41116FA2AE163BC219"
+                - generic [ref=f52e134]:
+                  - paragraph [ref=f52e135]: 2018/09/05 12:20:57 赛题数据
+                  - paragraph [ref=f52e136]:
+                    - generic [ref=f52e138]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f52e139]: 
+                    - text: "BDCI 2018- 汽车行业用户观点主题及情感识别-测试集-MD5: 09F5E804F9888F1441D8C5E100C21428"
+                - generic [ref=f52e140]:
+                  - paragraph [ref=f52e141]: 2018/09/07 14:35:50 提交样例
+                  - paragraph [ref=f52e142]:
+                    - generic [ref=f52e144]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f52e145]: 
+                    - text: "BDCI 2018-汽车行业用户观点主题及情感识别-提交样例-MD5: 4DA49444CF79B5085CB99DDD057292D9"
+              - generic [ref=f52e147]:
+                - paragraph [ref=f52e148]: 注：成功报名本赛题后才可以下载数据。
+                - heading "数据背景" [level=4] [ref=f52e149]
+                - paragraph [ref=f52e150]: 数据为用户在汽车论坛中对汽车相关内容的讨论或评价。
+                - heading "数据说明" [level=4] [ref=f52e151]
+                - paragraph [ref=f52e152]: （1）训练数据： 训练数据为CSV格式，以英文半角逗号分隔，首行为表头，字段说明如下：
+                - table [ref=f52e153]:
+                  - rowgroup [ref=f52e154]:
+                    - row [ref=f52e155]:
+                      - columnheader "字段名称" [ref=f52e156]
+                      - columnheader "类型" [ref=f52e157]
+                      - columnheader "描述" [ref=f52e158]
+                      - columnheader "说明" [ref=f52e159]
+                  - rowgroup [ref=f52e160]:
+                    - row [ref=f52e161]:
+                      - cell "content_id" [ref=f52e162]
+                      - cell "Int" [ref=f52e163]
+                      - cell "数据ID" [ref=f52e164]
+                      - cell / [ref=f52e165]
+                    - row [ref=f52e166]:
+                      - cell "content" [ref=f52e167]
+                      - cell "String" [ref=f52e168]
+                      - cell "文本内容" [ref=f52e169]
+                      - cell / [ref=f52e170]
+                    - row [ref=f52e171]:
+                      - cell "subject" [ref=f52e172]
+                      - cell "String" [ref=f52e173]
+                      - cell "主题" [ref=f52e174]
+                      - cell "提取或依据上下文归纳出来的主题" [ref=f52e175]
+                    - row [ref=f52e176]:
+                      - cell "sentiment_value" [ref=f52e177]
+                      - cell "Int" [ref=f52e178]
+                      - cell "情感分析" [ref=f52e179]
+                      - cell "分析出的情感" [ref=f52e180]
+                    - row [ref=f52e181]:
+                      - cell "sentiment_word" [ref=f52e182]
+                      - cell "String" [ref=f52e183]
+                      - cell "情感词" [ref=f52e184]
+                      - cell "情感词" [ref=f52e185]
+                - blockquote [ref=f52e186]:
+                  - paragraph [ref=f52e187]: 训练集数据中主题被分为10类，包括：动力、价格、内饰、配置、安全性、外观、操控、油耗、空间、舒适性。
+                - blockquote [ref=f52e188]:
+                  - paragraph [ref=f52e189]: 情感分为3类，分别用数字0、1、-1表示中立、正向、负向。
+                - blockquote [ref=f52e190]:
+                  - paragraph [ref=f52e191]: content_id与content一一对应，但同一条content中可能会包含多个主题，此时出现多条记录标注不同的主题及情感，因此在整个训练集中content_id存在重复值。其中content_id，content，subject，sentiment_value对应字段不能为空且顺序不可更改，否则提交失败。
+                - blockquote [ref=f52e192]:
+                  - paragraph [ref=f52e193]: 仅小部分训练数据包含有情感词sentiment_word，大部分为空，情感词不作为评分依据。
+                - blockquote [ref=f52e194]:
+                  - paragraph [ref=f52e195]: 字段顺序为：content_id，content，subject，sentiment_value，sentiment_word
+                - paragraph [ref=f52e196]: （2）测试数据：测试数据为CSV格式，首行为表头，字段为：
+                - table [ref=f52e197]:
+                  - rowgroup [ref=f52e198]:
+                    - row [ref=f52e199]:
+                      - columnheader "字段名称" [ref=f52e200]
+                      - columnheader "类型" [ref=f52e201]
+                      - columnheader "描述" [ref=f52e202]
+                  - rowgroup [ref=f52e203]:
+                    - row [ref=f52e204]:
+                      - cell "content_id" [ref=f52e205]
+                      - cell "Int" [ref=f52e206]
+                      - cell "数据ID" [ref=f52e207]
+                    - row [ref=f52e208]:
+                      - cell "content" [ref=f52e209]
+                      - cell "String" [ref=f52e210]
+                      - cell "文本内容" [ref=f52e211]
+                - heading "作品要求" [level=4] [ref=f52e212]
+                - paragraph [ref=f52e213]: 提交csv文件，使用UTF-8编码格式，提交的字段要求与训练数据一致，具体可参见结果提交样例文件 test_result.csv：
+                - table [ref=f52e214]:
+                  - rowgroup [ref=f52e215]:
+                    - row [ref=f52e216]:
+                      - columnheader "字段名称" [ref=f52e217]
+                      - columnheader "类型" [ref=f52e218]
+                      - columnheader "描述" [ref=f52e219]
+                      - columnheader "说明" [ref=f52e220]
+                  - rowgroup [ref=f52e221]:
+                    - row [ref=f52e222]:
+                      - cell "content_id" [ref=f52e223]
+                      - cell "Int" [ref=f52e224]
+                      - cell "数据ID" [ref=f52e225]
+                      - cell / [ref=f52e226]
+                    - row [ref=f52e227]:
+                      - cell "content" [ref=f52e228]
+                      - cell "String" [ref=f52e229]
+                      - cell "文本内容" [ref=f52e230]
+                      - cell [ref=f52e231]
+                    - row [ref=f52e232]:
+                      - cell "subject" [ref=f52e233]
+                      - cell "String" [ref=f52e234]
+                      - cell "主题" [ref=f52e235]
+                      - cell "提取或依据上下文归纳出来的主题" [ref=f52e236]
+                    - row [ref=f52e237]:
+                      - cell "sentiment_value" [ref=f52e238]
+                      - cell "Int" [ref=f52e239]
+                      - cell "情感分析" [ref=f52e240]
+                      - cell "情感值（-1:负向 0:中性 1:正向）" [ref=f52e241]
+                    - row [ref=f52e242]:
+                      - cell "sentiment_word" [ref=f52e243]
+                      - cell "String" [ref=f52e244]
+                      - cell "情感词" [ref=f52e245]
+                      - cell "情感词" [ref=f52e246]
+                - blockquote [ref=f52e247]:
+                  - paragraph [ref=f52e248]: 参赛者提交的结果数据中，每行数据的subject必须为训练集中给出的10类之一，即：动力、价格、内饰、配置、安全性、外观、操控、油耗、空间、舒适性中的一个。
+                - blockquote [ref=f52e249]:
+                  - paragraph [ref=f52e250]: 参赛者提交的结果数据中，每行数据的sentiment_value必须为训练集中给出的3类之一，即：0、1、-1中的一个。
+                - blockquote [ref=f52e251]:
+                  - paragraph [ref=f52e252]: content_id必须与测试集数据相同，对于同一条content中分析出多个主题和情感，应以多条记录（多行数据）的方式进行提交，且content_id不变。
+                - blockquote [ref=f52e253]:
+                  - paragraph [ref=f52e254]: 本赛题在判断结果正确性时按照“主题+情感值”精确匹配的方式，参赛者如无法得出“主题”或“情感值”任意一项，则此条数据也应被包含在结果数据中，除id外其他为空即可。
+                - heading "评分方式" [level=4] [ref=f52e255]
+                - paragraph [ref=f52e256]: 本赛题采用F1-Score评价方式。按照“主题+情感分析”识别数量和结果（是否正确）来进行判断，参赛者需要识别文本中可能包含的多个“主题”。
+                - paragraph [ref=f52e257]: （1）匹配识别结果 Tp：判断正确的数量； Fp：判断错误或多判的数量； Fn；漏判的数量； 关于Tp、Fp、Fn的统计规则说明如下：
+                - blockquote [ref=f52e258]:
+                  - paragraph [ref=f52e259]: 当提交的一条数据结果包含“主题+情感值”，如果参赛者对“主题+情感”的判断结果完全正确则计入Tp，如果对“主题”或“情感值”的判断结果错误则计入Fp；
+                - blockquote [ref=f52e260]:
+                  - paragraph [ref=f52e261]: 如果参赛者未能对某一数据文本判断“主题”或“情感值”给出判断结果，则此条数据不能包含在结果文件中；
+                - blockquote [ref=f52e262]:
+                  - paragraph [ref=f52e263]: 如果参赛者识别出的“主题+情感值”数量少于测试样本中实际包含的数量，或未对某个测试样本数据给出结果，缺少的数量计入Fn；
+                - blockquote [ref=f52e264]:
+                  - paragraph [ref=f52e265]: 如果参赛者识别出的“主题+情感值”数量多于测试样本中实际包含的数量，超出的数量计入Fp；
+                - paragraph [ref=f52e266]: （2）计算准确率（P）与召回率（R）
+                - paragraph [ref=f52e267]:
+                  - generic [ref=f52e269]:
+                    - math [ref=f52e271]:
+                      - generic [ref=f52e273]:
+                        - generic [ref=f52e274]: 准
+                        - generic [ref=f52e275]: 确
+                        - generic [ref=f52e276]: 率
+                        - generic [ref=f52e277]: P
+                        - generic [ref=f52e278]: =
+                        - generic [ref=f52e279]:
+                          - generic [ref=f52e280]:
+                            - generic [ref=f52e281]: T
+                            - generic [ref=f52e282]: p
+                          - generic [ref=f52e283]:
+                            - generic [ref=f52e284]:
+                              - generic [ref=f52e285]: T
+                              - generic [ref=f52e286]: p
+                            - generic [ref=f52e287]: +
+                            - generic [ref=f52e288]:
+                              - generic [ref=f52e289]: F
+                              - generic [ref=f52e290]: p
+                    - generic [ref=f52e291]:
+                      - generic [ref=f52e292]: 准确率P =
+                      - generic [ref=f52e298]:
+                        - generic [ref=f52e299]:
+                          - generic [ref=f52e300]:
+                            - text: T
+                            - generic [ref=f52e301]: p
+                          - text: +
+                          - generic [ref=f52e309]:
+                            - text: F
+                            - generic [ref=f52e310]: p
+                        - generic [ref=f52e320]:
+                          - text: T
+                          - generic [ref=f52e321]: p
+                - paragraph [ref=f52e332]:
+                  - generic [ref=f52e334]:
+                    - math [ref=f52e336]:
+                      - generic [ref=f52e338]:
+                        - generic [ref=f52e339]: 召
+                        - generic [ref=f52e340]: 回
+                        - generic [ref=f52e341]: 率
+                        - generic [ref=f52e342]: R
+                        - generic [ref=f52e343]: =
+                        - generic [ref=f52e344]:
+                          - generic [ref=f52e345]:
+                            - generic [ref=f52e346]: T
+                            - generic [ref=f52e347]: p
+                          - generic [ref=f52e348]:
+                            - generic [ref=f52e349]:
+                              - generic [ref=f52e350]: T
+                              - generic [ref=f52e351]: p
+                            - generic [ref=f52e352]: +
+                            - generic [ref=f52e353]:
+                              - generic [ref=f52e354]: F
+                              - generic [ref=f52e355]: "n"
+                    - generic [ref=f52e356]:
+                      - generic [ref=f52e357]: 召回率R =
+                      - generic [ref=f52e363]:
+                        - generic [ref=f52e364]:
+                          - generic [ref=f52e365]:
+                            - text: T
+                            - generic [ref=f52e366]: p
+                          - text: +
+                          - generic [ref=f52e374]:
+                            - text: F
+                            - generic [ref=f52e375]: "n"
+                        - generic [ref=f52e385]:
+                          - text: T
+                          - generic [ref=f52e386]: p
+                - paragraph [ref=f52e397]: （3）最终以F1参数作为评分标准
+                - paragraph [ref=f52e398]:
+                  - generic [ref=f52e400]:
+                    - math [ref=f52e402]:
+                      - generic [ref=f52e404]:
+                        - generic [ref=f52e405]: F
+                        - generic [ref=f52e406]: "1"
+                        - generic [ref=f52e407]: =
+                        - generic [ref=f52e408]:
+                          - generic [ref=f52e409]:
+                            - generic [ref=f52e410]: "2"
+                            - generic [ref=f52e411]: P
+                            - generic [ref=f52e412]: R
+                          - generic [ref=f52e413]:
+                            - generic [ref=f52e414]: P
+                            - generic [ref=f52e415]: +
+                            - generic [ref=f52e416]: R
+                    - generic [ref=f52e417]:
+                      - generic [ref=f52e418]: F1 =
+                      - generic [ref=f52e424]:
+                        - generic [ref=f52e425]: P + R
+                        - generic [ref=f52e427]: 2PR
+          - text: 
+    - text:   
+  - contentinfo [ref=f52e431]:
+    - generic [ref=f52e432]:
+      - generic [ref=f52e433]:
+        - generic [ref=f52e434]:
+          - generic [ref=f52e435]: 产品与服务
+          - link "案例学习" [ref=f52e437] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f52e439] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f52e441] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f52e443] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f52e444]:
+          - generic [ref=f52e445]: 关于我们
+          - link "关于DF" [ref=f52e447] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f52e449] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f52e451] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f52e453] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f52e454]:
+          - generic [ref=f52e455]: 商务合作
+          - generic [ref=f52e456]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f52e458] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f52e459]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f52e460]: 办赛咨询微信
+        - generic [ref=f52e463]: 官方公众号
+        - generic [ref=f52e466]: 选手交流群
+        - generic [ref=f52e469]:
+          - link "我要办赛" [ref=f52e470] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f52e472] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f52e474]:
+        - generic [ref=f52e475]: 合作伙伴
+        - list [ref=f52e476]:
+          - listitem [ref=f52e477]:
+            - generic [ref=f52e478]: 中国计算机学会
+            - generic [ref=f52e479]: OPPO
+          - listitem [ref=f52e480]:
+            - generic [ref=f52e481]: 北京市经信局
+            - generic [ref=f52e482]: 华为
+          - listitem [ref=f52e483]:
+            - generic [ref=f52e484]: 国家电投
+            - generic [ref=f52e485]: 蚂蚁金服
+          - listitem [ref=f52e486]:
+            - generic [ref=f52e487]: 国家电网
+            - generic [ref=f52e488]: 腾讯
+          - listitem [ref=f52e489]:
+            - generic [ref=f52e490]: 中国气象局
+            - generic [ref=f52e491]: 京东
+          - listitem [ref=f52e492]:
+            - generic [ref=f52e493]: 航天科工集团
+            - generic [ref=f52e494]: 平安产险
+          - listitem [ref=f52e495]:
+            - generic [ref=f52e496]: 鹏城实验室
+            - generic [ref=f52e497]: 清华大学
+          - listitem [ref=f52e498]:
+            - generic [ref=f52e499]: 兴业银行
+            - generic [ref=f52e500]: 中国人民大学
+          - listitem [ref=f52e501]:
+            - generic [ref=f52e502]: 建设银行
+            - generic [ref=f52e503]: 北京科技大学
+          - listitem [ref=f52e504]:
+            - generic [ref=f52e505]: 中原银行
+            - generic [ref=f52e506]: 闽江学院
+      - generic [ref=f52e507]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f52e508] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f52e509] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f52e511]:
+    - listitem [ref=f52e512] [cursor=pointer]:
+      - generic [ref=f52e514]:
+        - generic [ref=f52e515]: 
+        - generic [ref=f52e516]: 关注我们
+    - listitem [ref=f52e517] [cursor=pointer]:
+      - generic [ref=f52e519]:
+        - generic [ref=f52e520]: 
+        - generic [ref=f52e521]: 联系我们
+    - listitem [ref=f52e522] [cursor=pointer]:
+      - link " 意见反馈" [ref=f52e523]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f52e524]: 
+        - generic [ref=f52e525]: 意见反馈
+    - listitem: 

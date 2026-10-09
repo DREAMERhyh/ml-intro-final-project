@@ -1,0 +1,739 @@
+- generic [ref=f72e4]:
+  - banner [ref=f72e6]:
+    - navigation [ref=f72e7]:
+      - generic [ref=f72e8]:
+        - link [ref=f72e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f72e12]:
+            - listitem [ref=f72e13]:
+              - link "首页" [ref=f72e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f72e15]:
+              - link "竞赛" [ref=f72e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f72e17]:
+              - link "实训" [ref=f72e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f72e19]:
+              - link "社区" [ref=f72e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f72e21]:
+              - link "数据集" [ref=f72e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f72e23]:
+              - link "活动" [ref=f72e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f72e25]
+            - listitem [ref=f72e27]:
+              - link "我要办赛" [ref=f72e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f72e29]:
+            - listitem [ref=f72e31] [cursor=pointer]: 中文
+            - listitem [ref=f72e33] [cursor=pointer]: 工作台
+            - listitem [ref=f72e34]:
+              - button "登录" [ref=f72e35] [cursor=pointer]
+              - button "注册" [ref=f72e36] [cursor=pointer]
+  - generic [ref=f72e38]:
+    - generic [ref=f72e39]:
+      - generic [ref=f72e41]:
+        - generic [ref=f72e42]:
+          - generic [ref=f72e43]: 经典赛
+          - generic [ref=f72e46]:
+            - heading "【首届】面向黑灰产治理的恶意短信变体字还原" [level=2] [ref=f72e48]
+            - generic [ref=f72e49]: 中国计算机学会 & 大数据协同安全技术国家工程研究中心 & 360集团
+            - generic [ref=f72e56]:
+              - paragraph [ref=f72e58]:
+                - generic [ref=f72e59] [cursor=pointer]: 智能算法
+                - generic [ref=f72e60] [cursor=pointer]: 异常检测
+                - generic [ref=f72e61] [cursor=pointer]: 互联网
+              - generic [ref=f72e62]:
+                - strong [ref=f72e63]: 队伍 / 人数
+                - generic [ref=f72e64]: 677 / 720
+              - generic [ref=f72e65]:
+                - strong [ref=f72e66]: 奖励
+                - generic [ref=f72e67]: CCF会员名额&平台电子
+        - generic [ref=f72e73]:
+          - generic:
+            - generic [ref=f72e75] [cursor=pointer]: 开赛
+            - generic [ref=f72e76] [cursor=pointer]: 初赛 2022.06.06 ~ 2022.08.20
+            - generic [ref=f72e78] [cursor=pointer]: 结束
+      - generic [ref=f72e81]:
+        - generic [ref=f72e83]:
+          - generic [ref=f72e84]: 报名经典赛
+          - menubar [ref=f72e86]:
+            - menuitem "赛制规则" [ref=f72e87] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f72e88] [cursor=pointer]
+            - menuitem "排行榜" [ref=f72e89] [cursor=pointer]
+            - menuitem "交流讨论" [ref=f72e90] [cursor=pointer]
+            - menuitem "常见问题" [ref=f72e91] [cursor=pointer]
+        - generic [ref=f72e93]:
+          - generic [ref=f72e94]:
+            - list [ref=f72e97]:
+              - listitem "数据简介" [ref=f72e98]:
+                - link "数据简介" [ref=f72e99] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "提交要求" [ref=f72e100]:
+                - link "提交要求" [ref=f72e101] [cursor=pointer]:
+                  - /url: "#_10"
+              - listitem "提交示例" [ref=f72e102]:
+                - link "提交示例" [ref=f72e103] [cursor=pointer]:
+                  - /url: "#_16"
+              - listitem "评测标准" [ref=f72e104]:
+                - link "评测标准" [ref=f72e105] [cursor=pointer]:
+                  - /url: "#_21"
+            - generic [ref=f72e106]:
+              - generic [ref=f72e107]:
+                - generic [ref=f72e108]:
+                  - paragraph [ref=f72e109]: 2022/06/06 15:46:34 赛题数据
+                  - paragraph [ref=f72e110]:
+                    - generic [ref=f72e112]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f72e113]: 
+                    - text: "training_dataset - MD5: 208c56149e0aef73dc7e0c2ea0870a0f"
+                - generic [ref=f72e114]:
+                  - paragraph [ref=f72e115]: 2022/06/06 15:46:55 赛题数据
+                  - paragraph [ref=f72e116]:
+                    - generic [ref=f72e118]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f72e119]: 
+                    - text: "test_dataset - MD5: 5c844c748217eda93f8d3143aac02a9c"
+                - generic [ref=f72e120]:
+                  - paragraph [ref=f72e121]: 2022/06/06 15:47:31 提交样例
+                  - paragraph [ref=f72e122]:
+                    - generic [ref=f72e124]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f72e125]: 
+                    - text: "submit_example - MD5: b91b53148b855ebeef18fa3f780fc8b1"
+              - generic [ref=f72e127]:
+                - heading "数据简介" [level=4] [ref=f72e128]
+                - paragraph [ref=f72e129]: 本赛题提供的数据是用户举报的各种垃圾短信文本内容，其中一部分恶意短信包含变体字，另一部分则没有出现变体字。变换方式包括使用发音或字形相近的变体字或繁体字，以及在文字中插入各种干扰字符进行间隔。 数据分为训练集、A榜测试集，B榜测试集。 A榜测试集均为已人工标注样本，全部样本均参与评测得分。 B榜测试集包含已人工标注样本和未人工标注样本，仅有已人工标注样本参与评测得分。 训练集数据每行数据包括三列通过\t分割：短信ID\t垃圾短信\t人工标注文本。 测试集数据每行数据包含两列通过\t分割：短信ID\t垃圾短信。
+                - heading "提交要求" [level=4] [ref=f72e130]
+                - paragraph [ref=f72e131]: 数据文件提交要求：使用推荐文件格式，文件编码为“无BOM-UTF8”，分隔符为“\t”的csv格式文件 。提交标准模型结果文件到大数据竞赛平台，平台进行在线评分，实时排名。目前平台仅支持单文件提交，即所有提交内容需要放在一个文件中； 算法模型源码提交要求：算法模型开发限定基于Tensorflow、keras或PyTorch框架。
+                - heading "提交示例" [level=4] [ref=f72e132]
+                - paragraph [ref=f72e133]:
+                  - text: 示例：Index\t还原后的正常文本短信。
+                  - img "恶意短信内容图片1.png" [ref=f72e134]
+                - heading "评测标准" [level=4] [ref=f72e135]
+                - paragraph [ref=f72e136]: 评测指标1： BLEU得分：计算参赛团队处理后的还原文本与人工标注文本的BLEU值。 具体BLEU计算公式如下：
+                - paragraph [ref=f72e137]:
+                  - generic [ref=f72e139]:
+                    - math [ref=f72e141]:
+                      - generic [ref=f72e143]:
+                        - generic [ref=f72e144]: B
+                        - generic [ref=f72e145]:
+                          - generic [ref=f72e146]: L
+                          - generic [ref=f72e147]: E
+                        - generic [ref=f72e148]: U
+                        - generic [ref=f72e149]: =
+                        - generic [ref=f72e150]:
+                          - generic [ref=f72e151]: B
+                          - generic [ref=f72e152]: P
+                        - generic [ref=f72e153]: ⋅
+                        - generic [ref=f72e154]: exp
+                        - generic: ⁡
+                        - generic [ref=f72e155]:
+                          - generic [ref=f72e156]: (
+                          - generic [ref=f72e157]:
+                            - generic [ref=f72e158]: ∑
+                            - generic [ref=f72e159]:
+                              - generic [ref=f72e160]: "n"
+                              - generic [ref=f72e161]: =
+                              - generic [ref=f72e162]: "1"
+                            - generic [ref=f72e163]: "N"
+                          - generic [ref=f72e164]:
+                            - generic [ref=f72e165]: w
+                            - generic [ref=f72e166]: "n"
+                          - generic [ref=f72e167]: log
+                          - generic: ⁡
+                          - generic [ref=f72e168]:
+                            - generic [ref=f72e169]: p
+                            - generic [ref=f72e170]: "n"
+                          - generic [ref=f72e171]: )
+                    - generic [ref=f72e172]:
+                      - generic [ref=f72e173]:
+                        - generic [ref=f72e174]: B
+                        - generic [ref=f72e175]: LE
+                        - generic [ref=f72e176]: U
+                        - text: =
+                      - generic [ref=f72e177]:
+                        - generic [ref=f72e178]: BP
+                        - text: ⋅
+                      - generic [ref=f72e179]:
+                        - text: exp
+                        - generic [ref=f72e180]:
+                          - generic [ref=f72e181]: (
+                          - generic [ref=f72e185]:
+                            - generic [ref=f72e186]: n=1
+                            - generic [ref=f72e188]: ∑
+                            - generic [ref=f72e189]: "N"
+                          - generic [ref=f72e194]:
+                            - text: w
+                            - generic [ref=f72e195]: "n"
+                          - generic [ref=f72e204]: log
+                          - generic [ref=f72e205]:
+                            - text: p
+                            - generic [ref=f72e206]: "n"
+                          - generic [ref=f72e215]: )
+                - paragraph [ref=f72e216]: N=4 其中：
+                - paragraph [ref=f72e217]:
+                  - generic [ref=f72e219]:
+                    - math [ref=f72e221]:
+                      - generic [ref=f72e223]:
+                        - generic [ref=f72e224]:
+                          - generic [ref=f72e225]: p
+                          - generic [ref=f72e226]: "n"
+                        - generic [ref=f72e227]: =
+                        - generic [ref=f72e228]:
+                          - generic [ref=f72e229]:
+                            - generic [ref=f72e230]:
+                              - generic [ref=f72e231]: ∑
+                              - generic [ref=f72e232]:
+                                - generic [ref=f72e233]: c
+                                - generic [ref=f72e234]: ∈
+                                - generic [ref=f72e235]: "{"
+                                - generic [ref=f72e236]: Candidates
+                                - generic [ref=f72e237]: "}"
+                            - generic [ref=f72e238]:
+                              - generic [ref=f72e239]: ∑
+                              - generic [ref=f72e240]:
+                                - generic [ref=f72e241]: "n"
+                                - generic [ref=f72e242]: −
+                                - generic [ref=f72e243]: g
+                                - generic [ref=f72e244]: r
+                                - generic [ref=f72e245]: a
+                                - generic [ref=f72e246]: m
+                                - generic [ref=f72e247]: ∈
+                                - generic [ref=f72e248]: C
+                            - generic [ref=f72e249]:
+                              - generic [ref=f72e250]: Count
+                              - generic [ref=f72e251]: clip
+                            - generic [ref=f72e252]: (
+                            - generic [ref=f72e253]: "n"
+                            - generic [ref=f72e254]: "-gram"
+                            - generic [ref=f72e255]: )
+                          - generic [ref=f72e256]:
+                            - generic [ref=f72e257]:
+                              - generic [ref=f72e258]: ∑
+                              - generic [ref=f72e259]:
+                                - generic [ref=f72e260]:
+                                  - generic [ref=f72e261]: C
+                                  - generic [ref=f72e262]: ′
+                                - generic [ref=f72e263]: ∈
+                                - generic [ref=f72e264]: "{"
+                                - generic [ref=f72e265]: Candidates
+                                - generic [ref=f72e266]: "}"
+                            - generic [ref=f72e267]:
+                              - generic [ref=f72e268]: ∑
+                              - generic [ref=f72e269]:
+                                - generic [ref=f72e270]: "n"
+                                - generic [ref=f72e271]: −
+                                - generic [ref=f72e272]: g
+                                - generic [ref=f72e273]: r
+                                - generic [ref=f72e274]: a
+                                - generic [ref=f72e275]:
+                                  - generic [ref=f72e276]: m
+                                  - generic [ref=f72e277]: ′
+                                - generic [ref=f72e278]: ∈
+                                - generic [ref=f72e279]:
+                                  - generic [ref=f72e280]: C
+                                  - generic [ref=f72e281]: ′
+                            - generic [ref=f72e282]: Count
+                            - generic [ref=f72e283]:
+                              - generic [ref=f72e284]: (
+                              - generic [ref=f72e285]: "n"
+                              - generic [ref=f72e286]: −
+                              - generic [ref=f72e287]: g
+                              - generic [ref=f72e288]: r
+                              - generic [ref=f72e289]: a
+                              - generic [ref=f72e290]:
+                                - generic [ref=f72e291]: m
+                                - generic [ref=f72e292]: ′
+                              - generic [ref=f72e293]: )
+                    - generic [ref=f72e294]:
+                      - generic [ref=f72e295]:
+                        - generic [ref=f72e296]:
+                          - text: p
+                          - generic [ref=f72e297]: "n"
+                        - text: =
+                      - generic [ref=f72e311]:
+                        - generic [ref=f72e312]:
+                          - generic [ref=f72e313]:
+                            - text: ∑
+                            - generic [ref=f72e319]:
+                              - generic [ref=f72e320]:
+                                - text: C
+                                - generic [ref=f72e321]: ′
+                              - text: "∈{"
+                              - generic [ref=f72e327]: Candidates
+                              - text: "}"
+                          - generic [ref=f72e331]:
+                            - text: ∑
+                            - generic [ref=f72e337]:
+                              - text: n−gra
+                              - generic [ref=f72e338]:
+                                - text: m
+                                - generic [ref=f72e339]: ′
+                              - text: ∈
+                              - generic [ref=f72e345]:
+                                - text: C
+                                - generic [ref=f72e346]: ′
+                          - generic [ref=f72e355]: Count
+                          - generic [ref=f72e356]:
+                            - text: (n − gra
+                            - generic [ref=f72e357]:
+                              - text: m
+                              - generic [ref=f72e358]: ′
+                            - text: )
+                        - generic [ref=f72e365]:
+                          - generic [ref=f72e366]:
+                            - text: ∑
+                            - generic [ref=f72e372]:
+                              - text: "c∈{"
+                              - generic [ref=f72e373]: Candidates
+                              - text: "}"
+                          - generic [ref=f72e377]:
+                            - text: ∑
+                            - generic [ref=f72e383]:
+                              - text: n−gram∈
+                              - generic [ref=f72e384]: C
+                          - generic [ref=f72e388]:
+                            - generic [ref=f72e389]: Count
+                            - generic [ref=f72e390]: clip
+                          - text: (n
+                          - generic [ref=f72e400]: "-gram"
+                          - text: )
+                - paragraph [ref=f72e404]:
+                  - generic [ref=f72e406]:
+                    - math [ref=f72e408]:
+                      - generic [ref=f72e410]:
+                        - generic [ref=f72e411]: B
+                        - generic [ref=f72e412]: P
+                        - generic [ref=f72e413]: =
+                        - generic [ref=f72e414]:
+                          - generic [ref=f72e415]: "{"
+                          - generic [ref=f72e416]:
+                            - generic [ref=f72e417]:
+                              - generic [ref=f72e418]: "1"
+                              - generic [ref=f72e423]:
+                                - generic [ref=f72e424]: if
+                                - generic [ref=f72e425]: c
+                                - generic [ref=f72e426]: ">"
+                                - generic [ref=f72e427]: r
+                            - generic [ref=f72e428]:
+                              - generic [ref=f72e431]:
+                                - generic [ref=f72e432]: e
+                                - generic [ref=f72e433]:
+                                  - generic [ref=f72e434]: "1"
+                                  - generic [ref=f72e435]: −
+                                  - generic [ref=f72e436]: r
+                                  - generic [ref=f72e437]: /
+                                  - generic [ref=f72e438]: c
+                              - generic [ref=f72e441]:
+                                - generic [ref=f72e442]: if
+                                - generic [ref=f72e443]: c
+                                - generic [ref=f72e444]: ≤
+                                - generic [ref=f72e445]: r
+                    - generic [ref=f72e446]:
+                      - generic [ref=f72e447]: BP =
+                      - generic [ref=f72e449]:
+                        - generic [ref=f72e450]: "{"
+                        - generic [ref=f72e452]:
+                          - generic [ref=f72e456]:
+                            - generic [ref=f72e457]: "1"
+                            - generic [ref=f72e459]:
+                              - text: e
+                              - generic [ref=f72e460]: 1−r/c
+                          - generic [ref=f72e472]:
+                            - generic [ref=f72e473]:
+                              - generic [ref=f72e474]: if
+                              - text: c > r
+                            - generic [ref=f72e475]:
+                              - generic [ref=f72e476]: if
+                              - text: c ≤ r
+                - paragraph [ref=f72e480]:
+                  - text: 上式中r是一个参考翻译的词数，c是一个候选翻译的词数，BP代表译句较短惩罚值。 具体评测指标计算时
+                  - generic [ref=f72e481]:
+                    - math [ref=f72e483]:
+                      - generic [ref=f72e486]:
+                        - generic [ref=f72e487]: w
+                        - generic [ref=f72e488]: "n"
+                    - generic [ref=f72e492]:
+                      - text: w
+                      - generic [ref=f72e493]: "n"
+                  - text: 会采用两组计算权重：[0.4,0,6,0,0]和[0.25,0.25,0.25,0.25]，分别计为
+                  - generic [ref=f72e501]:
+                    - math [ref=f72e503]:
+                      - generic [ref=f72e505]:
+                        - generic [ref=f72e506]: B
+                        - generic [ref=f72e507]: L
+                        - generic [ref=f72e508]: E
+                        - generic [ref=f72e509]:
+                          - generic [ref=f72e510]: U
+                          - generic [ref=f72e511]:
+                            - generic [ref=f72e512]: "1"
+                            - generic [ref=f72e513]: −
+                            - generic [ref=f72e514]: "2"
+                    - generic [ref=f72e516]:
+                      - text: BLE
+                      - generic [ref=f72e517]:
+                        - text: U
+                        - generic [ref=f72e518]: 1−2
+                  - text: 和
+                  - generic [ref=f72e527]:
+                    - math [ref=f72e529]:
+                      - generic [ref=f72e531]:
+                        - generic [ref=f72e532]: B
+                        - generic [ref=f72e533]: L
+                        - generic [ref=f72e534]: E
+                        - generic [ref=f72e535]:
+                          - generic [ref=f72e536]: U
+                          - generic [ref=f72e537]:
+                            - generic [ref=f72e538]: c
+                            - generic [ref=f72e539]: o
+                            - generic [ref=f72e540]: m
+                    - generic [ref=f72e542]:
+                      - text: BLE
+                      - generic [ref=f72e543]:
+                        - text: U
+                        - generic [ref=f72e544]: com
+                  - text: 。 最终单条样本指标得分为：
+                - paragraph [ref=f72e553]:
+                  - generic [ref=f72e555]:
+                    - math [ref=f72e557]:
+                      - generic [ref=f72e559]:
+                        - generic [ref=f72e560]:
+                          - generic [ref=f72e561]: s
+                          - generic [ref=f72e562]: i
+                        - generic [ref=f72e563]: =
+                        - generic [ref=f72e564]:
+                          - generic [ref=f72e565]:
+                            - generic [ref=f72e566]:
+                              - generic [ref=f72e567]: B
+                              - generic [ref=f72e568]: L
+                              - generic [ref=f72e569]: E
+                              - generic [ref=f72e570]: U
+                            - generic [ref=f72e571]:
+                              - generic [ref=f72e572]: "1"
+                              - generic [ref=f72e573]: −
+                              - generic [ref=f72e574]: "2"
+                          - generic [ref=f72e575]: "2"
+                        - generic [ref=f72e576]: +
+                        - generic [ref=f72e577]:
+                          - generic [ref=f72e578]:
+                            - generic [ref=f72e579]:
+                              - generic [ref=f72e580]: B
+                              - generic [ref=f72e581]: L
+                              - generic [ref=f72e582]: E
+                              - generic [ref=f72e583]: U
+                            - generic [ref=f72e584]:
+                              - generic [ref=f72e585]: c
+                              - generic [ref=f72e586]: o
+                              - generic [ref=f72e587]: m
+                          - generic [ref=f72e588]: "2"
+                    - generic [ref=f72e589]:
+                      - generic [ref=f72e590]:
+                        - generic [ref=f72e591]:
+                          - generic [ref=f72e592]: s
+                          - generic [ref=f72e593]: i
+                        - text: =
+                      - generic [ref=f72e603]:
+                        - generic [ref=f72e608]:
+                          - generic [ref=f72e609]: "2"
+                          - generic [ref=f72e612]:
+                            - generic [ref=f72e613]: BLEU
+                            - generic [ref=f72e614]: 1−2
+                        - text: +
+                      - generic [ref=f72e631]:
+                        - generic [ref=f72e632]: "2"
+                        - generic [ref=f72e635]:
+                          - generic [ref=f72e636]: BLEU
+                          - generic [ref=f72e637]: com
+                - paragraph [ref=f72e650]: 根据单条样本得分计算得到测试集总体得分作为评测指标1的最终得分：
+                - paragraph [ref=f72e651]:
+                  - generic [ref=f72e653]:
+                    - math [ref=f72e655]:
+                      - generic [ref=f72e657]:
+                        - generic [ref=f72e658]: score
+                        - generic [ref=f72e659]: =
+                        - generic [ref=f72e660]:
+                          - generic [ref=f72e661]: ∑
+                          - generic [ref=f72e662]:
+                            - generic [ref=f72e663]: i
+                            - generic [ref=f72e664]: =
+                            - generic [ref=f72e665]: "1"
+                          - generic [ref=f72e666]: "n"
+                        - generic [ref=f72e667]:
+                          - generic [ref=f72e668]: w
+                          - generic [ref=f72e669]: i
+                          - generic [ref=f72e670]: ′
+                        - generic [ref=f72e671]: ⋅
+                        - generic [ref=f72e672]:
+                          - generic [ref=f72e673]: s
+                          - generic [ref=f72e674]: i
+                    - generic [ref=f72e675]:
+                      - generic [ref=f72e676]:
+                        - generic [ref=f72e677]: score
+                        - text: =
+                      - generic [ref=f72e678]:
+                        - generic [ref=f72e682]:
+                          - generic [ref=f72e683]: i=1
+                          - generic [ref=f72e685]: ∑
+                          - generic [ref=f72e686]: "n"
+                        - generic [ref=f72e691]:
+                          - text: w
+                          - generic [ref=f72e695]:
+                            - generic [ref=f72e696]: i
+                            - generic [ref=f72e698]: ′
+                        - text: ⋅
+                      - generic [ref=f72e704]:
+                        - text: s
+                        - generic [ref=f72e705]: i
+                - paragraph [ref=f72e714]:
+                  - text: 其中n为测试样本总数，权重
+                  - generic [ref=f72e715]:
+                    - math [ref=f72e717]:
+                      - generic [ref=f72e720]:
+                        - generic [ref=f72e721]: w
+                        - generic [ref=f72e722]: i
+                        - generic [ref=f72e723]: ′
+                    - generic [ref=f72e727]:
+                      - text: w
+                      - generic [ref=f72e731]:
+                        - generic [ref=f72e732]: i
+                        - generic [ref=f72e733]: ′
+                  - text: 的计算方式如下：
+                - paragraph [ref=f72e738]:
+                  - generic [ref=f72e740]:
+                    - math [ref=f72e742]:
+                      - generic [ref=f72e744]:
+                        - generic [ref=f72e745]:
+                          - generic [ref=f72e746]: w
+                          - generic [ref=f72e747]: i
+                        - generic [ref=f72e748]: =
+                        - generic [ref=f72e749]: −
+                        - generic [ref=f72e750]:
+                          - generic [ref=f72e751]: log
+                          - generic: ⁡
+                          - generic [ref=f72e752]: b
+                    - generic [ref=f72e753]:
+                      - generic [ref=f72e754]:
+                        - generic [ref=f72e755]:
+                          - text: w
+                          - generic [ref=f72e756]: i
+                        - text: =
+                      - generic [ref=f72e765]:
+                        - text: −
+                        - generic [ref=f72e766]:
+                          - generic [ref=f72e767]: log
+                          - generic [ref=f72e768]: b
+                - paragraph [ref=f72e774]:
+                  - text: b表示人工标注文本和原始文本的bleu值。对全部样本
+                  - generic [ref=f72e775]:
+                    - math [ref=f72e777]:
+                      - generic [ref=f72e780]:
+                        - generic [ref=f72e781]: w
+                        - generic [ref=f72e782]: i
+                    - generic [ref=f72e786]:
+                      - text: w
+                      - generic [ref=f72e787]: i
+                  - text: 值做归一化得到
+                  - generic [ref=f72e795]:
+                    - math [ref=f72e797]:
+                      - generic [ref=f72e800]:
+                        - generic [ref=f72e801]: w
+                        - generic [ref=f72e802]: i
+                        - generic [ref=f72e803]: ′
+                    - generic [ref=f72e807]:
+                      - text: w
+                      - generic [ref=f72e811]:
+                        - generic [ref=f72e812]: i
+                        - generic [ref=f72e813]: ′
+                  - text: ：
+                - paragraph [ref=f72e818]:
+                  - generic [ref=f72e820]:
+                    - math [ref=f72e822]:
+                      - generic [ref=f72e824]:
+                        - generic [ref=f72e825]:
+                          - generic [ref=f72e826]: w
+                          - generic [ref=f72e827]: i
+                          - generic [ref=f72e828]: ′
+                        - generic [ref=f72e829]: =
+                        - generic [ref=f72e830]:
+                          - generic [ref=f72e831]:
+                            - generic [ref=f72e832]: w
+                            - generic [ref=f72e833]: i
+                          - generic [ref=f72e834]:
+                            - generic [ref=f72e835]:
+                              - generic [ref=f72e836]: ∑
+                              - generic [ref=f72e837]:
+                                - generic [ref=f72e838]: i
+                                - generic [ref=f72e839]: =
+                                - generic [ref=f72e840]: "1"
+                              - generic [ref=f72e841]: "n"
+                            - generic [ref=f72e842]:
+                              - generic [ref=f72e843]: w
+                              - generic [ref=f72e844]: i
+                    - generic [ref=f72e845]:
+                      - generic [ref=f72e846]:
+                        - generic [ref=f72e847]:
+                          - text: w
+                          - generic [ref=f72e851]:
+                            - generic [ref=f72e852]: i
+                            - generic [ref=f72e854]: ′
+                        - text: =
+                      - generic [ref=f72e864]:
+                        - generic [ref=f72e865]:
+                          - generic [ref=f72e866]:
+                            - text: ∑
+                            - generic [ref=f72e870]:
+                              - generic [ref=f72e871]: i=1
+                              - generic [ref=f72e873]: "n"
+                          - generic [ref=f72e878]:
+                            - text: w
+                            - generic [ref=f72e879]: i
+                        - generic [ref=f72e890]:
+                          - text: w
+                          - generic [ref=f72e891]: i
+                - paragraph [ref=f72e903]:
+                  - text: 评测指标2： f1值：指标按如下标准定义，变体字还原结果正确计为TP，变体字漏检计为FN，变体字还原错误或正常文字被错误还原计为FP，具体计算方法如下： 精确率： p=
+                  - generic [ref=f72e904]:
+                    - math [ref=f72e906]:
+                      - generic [ref=f72e909]:
+                        - generic [ref=f72e910]:
+                          - generic [ref=f72e911]: T
+                          - generic [ref=f72e912]: P
+                        - generic [ref=f72e913]:
+                          - generic [ref=f72e914]: T
+                          - generic [ref=f72e915]: P
+                          - generic [ref=f72e916]: +
+                          - generic [ref=f72e917]: F
+                          - generic [ref=f72e918]: P
+                    - generic [ref=f72e925]:
+                      - generic [ref=f72e926]: TP+FP
+                      - generic [ref=f72e929]: TP
+                  - text: 召回率： R=
+                  - generic [ref=f72e934]:
+                    - math [ref=f72e936]:
+                      - generic [ref=f72e939]:
+                        - generic [ref=f72e940]:
+                          - generic [ref=f72e941]: T
+                          - generic [ref=f72e942]: P
+                        - generic [ref=f72e943]:
+                          - generic [ref=f72e944]: T
+                          - generic [ref=f72e945]: P
+                          - generic [ref=f72e946]: +
+                          - generic [ref=f72e947]: F
+                          - generic [ref=f72e948]: "N"
+                    - generic [ref=f72e955]:
+                      - generic [ref=f72e956]: TP+FN
+                      - generic [ref=f72e959]: TP
+                  - text: F1值： F1=
+                  - generic [ref=f72e964]:
+                    - math [ref=f72e966]:
+                      - generic [ref=f72e969]:
+                        - generic [ref=f72e970]:
+                          - generic [ref=f72e971]: "2"
+                          - generic [ref=f72e972]: R
+                          - generic [ref=f72e973]: P
+                        - generic [ref=f72e974]:
+                          - generic [ref=f72e975]: P
+                          - generic [ref=f72e976]: +
+                          - generic [ref=f72e977]: R
+                    - generic [ref=f72e984]:
+                      - generic [ref=f72e985]: P+R
+                      - generic [ref=f72e988]: 2RP
+                  - text: 按照以上公式计算得到测试样本集总体F1值作为评测指标2的最终得分。 比赛中会同时计算评测指标1和评测指标2，最终结果将二者得分相加计算平均值作为最终排名的得分。考虑到模型会在移动终端上使用，所以参赛团队在做算法选择时要综合考虑模型的资源占用和推理耗时，模型大小的上限不能超过400MB，CPU（Intel® Xeon® CPU E5-2630 v4 @ 2.20GHz）上的平均单条推理耗时不能超过300ms。最终模型大小和推理耗时会做为决赛成绩的加分项决定最终排名。当出现参赛团队得分一致，我们会采用相同真实环境进行测试，模型参数越少，模型预测耗时越短者取胜。
+          - text: 
+    - text:   
+  - contentinfo [ref=f72e993]:
+    - generic [ref=f72e994]:
+      - generic [ref=f72e995]:
+        - generic [ref=f72e996]:
+          - generic [ref=f72e997]: 产品与服务
+          - link "案例学习" [ref=f72e999] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f72e1001] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f72e1003] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f72e1005] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f72e1006]:
+          - generic [ref=f72e1007]: 关于我们
+          - link "关于DF" [ref=f72e1009] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f72e1011] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f72e1013] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f72e1015] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f72e1016]:
+          - generic [ref=f72e1017]: 商务合作
+          - generic [ref=f72e1018]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f72e1020] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f72e1021]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f72e1022]: 办赛咨询微信
+        - generic [ref=f72e1025]: 官方公众号
+        - generic [ref=f72e1028]: 选手交流群
+        - generic [ref=f72e1031]:
+          - link "我要办赛" [ref=f72e1032] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f72e1034] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f72e1036]:
+        - generic [ref=f72e1037]: 合作伙伴
+        - list [ref=f72e1038]:
+          - listitem [ref=f72e1039]:
+            - generic [ref=f72e1040]: 中国计算机学会
+            - generic [ref=f72e1041]: OPPO
+          - listitem [ref=f72e1042]:
+            - generic [ref=f72e1043]: 北京市经信局
+            - generic [ref=f72e1044]: 华为
+          - listitem [ref=f72e1045]:
+            - generic [ref=f72e1046]: 国家电投
+            - generic [ref=f72e1047]: 蚂蚁金服
+          - listitem [ref=f72e1048]:
+            - generic [ref=f72e1049]: 国家电网
+            - generic [ref=f72e1050]: 腾讯
+          - listitem [ref=f72e1051]:
+            - generic [ref=f72e1052]: 中国气象局
+            - generic [ref=f72e1053]: 京东
+          - listitem [ref=f72e1054]:
+            - generic [ref=f72e1055]: 航天科工集团
+            - generic [ref=f72e1056]: 平安产险
+          - listitem [ref=f72e1057]:
+            - generic [ref=f72e1058]: 鹏城实验室
+            - generic [ref=f72e1059]: 清华大学
+          - listitem [ref=f72e1060]:
+            - generic [ref=f72e1061]: 兴业银行
+            - generic [ref=f72e1062]: 中国人民大学
+          - listitem [ref=f72e1063]:
+            - generic [ref=f72e1064]: 建设银行
+            - generic [ref=f72e1065]: 北京科技大学
+          - listitem [ref=f72e1066]:
+            - generic [ref=f72e1067]: 中原银行
+            - generic [ref=f72e1068]: 闽江学院
+      - generic [ref=f72e1069]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f72e1070] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f72e1071] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f72e1073]:
+    - listitem [ref=f72e1074] [cursor=pointer]:
+      - generic [ref=f72e1076]:
+        - generic [ref=f72e1077]: 
+        - generic [ref=f72e1078]: 关注我们
+    - listitem [ref=f72e1079] [cursor=pointer]:
+      - generic [ref=f72e1081]:
+        - generic [ref=f72e1082]: 
+        - generic [ref=f72e1083]: 联系我们
+    - listitem [ref=f72e1084] [cursor=pointer]:
+      - link " 意见反馈" [ref=f72e1085]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f72e1086]: 
+        - generic [ref=f72e1087]: 意见反馈
+    - listitem: 

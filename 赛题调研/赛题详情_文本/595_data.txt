@@ -1,0 +1,146 @@
+javascript:;
+大数据平台安全事件检测与分类识别
+中国计算机学会 & 大数据协同安全技术国家工程研究中心 & 北京科技大学网络空间安全与大数据智能应用实验室
+文本分类
+大数据
+互联网
+队伍 / 人数
+503 / 542
+￥80,000
+初赛 2022.08.20 ~ 2022.09.30
+复赛 2022.10.01 ~ 2022.10.16
+赛制规则
+数据与评测
+排行榜
+交流讨论
+邀请有礼
+数据简介
+"#_0"
+"#_10"
+提交示例
+"#_15"
+"#_25"
+限制规则
+"#_49"
+2022/08/26 22:45:12 赛题数据
+（报名后可下载数据）
+"training_dataset - MD5: 43EEC5FF493EF75DAD1D1B5BC8FF4B62"
+2022/08/26 22:46:26 提交样例
+（报名后可下载数据）
+"submit_example - MD5: 4223D4CFC2620F1072F399476DECAA22"
+数据简介
+本赛题提供大数据环境系统日志和相关编码表（角色、实体、操作行为）。 1、初赛数据集样本量：1.10GB数据量，包含正常行为日志和数据安全事件日志两类日志。 2、复赛数据集样本量：1.24GB数据量，包含正常行为日志、SQL注入攻击日志、差分攻击日志、重标识攻击日志、数据删除日志、数据泄露攻击、加密勒索攻击日志七类日志。（提示：其中2022-07-01至2022-07-12采集到数据删除和泄露攻击日志；2022-07-13至2022-07-23采集到SQL注入攻击、差分攻击和重标识攻击日志；2022-07-24到2022-07-29采集到SQL注入攻击和加密勒索攻击日志。） 3、数据格式说明
+图片1.jpg
+数据文件提交要求：使用推荐文件格式，文件编码为“无BOM-UTF8”，分隔符为“,”的csv格式文件 。提交标准模型结果文件到大数据竞赛平台，平台进行在线评分，实时排名。目前平台仅支持单文件提交，即所有提交内容需要放在一个文件中。
+提交示例
+● 初赛 提交日志审计分析预测结果A-submit.csv文件，A-submit.csv包含2个字段，初赛提交示例如下图所示。其中Time为日志的时间，label字段为参赛团队对该时间日志进行预测的标签，并且label字段要求对正常行为日志标记为normal，数据安全事件日志标记为attack（
+注：以下仅为提交示例，不为真实分类结果，且参赛选手提交的label字段需严格按照官方要求标注，否则将影响评测分数
+图片2.jpg
+● 复赛 提交日志审计分析预测结果B-submit.csv文件，B-submit.csv包含2个字段，复赛提交示例如下图所示。其中Time为日志的时间， label字段为参赛团队对该时间日志进行预测的标签，并且label字段要求对正常行为日志标记为normal，SQL注入攻击日志标记为sql_attack，差分攻击日志标记为diff_attack，重标识攻击日志标记为reident_attack，数据删除攻击日志标记为deletion_attack，数据泄露攻击标记为leakage_attack，加密勒索攻击标记为en_attack（
+注：以下仅为提交示例，不为真实分类结果，且参赛选手提交的label字段需严格按照官方要求标注，否则将影响评测分数
+图片3.jpg
+本赛题以Macro-F1为评测标准，其中精确率、召回率和F1值计算方式如下：：
+检测成攻击日志
+检测成正常日志
+攻击日志
+正常日志
+精确率计算公式：
+Precision
+召回率计算公式：
+Recall
+"N"
+Recall
+F1值计算公式：
+"1"
+"2"
+Precision
+Recall
+Precision
+Recall
+1 =
+2 ×
+Precision
+Recall
+Precision
+Recall
+Macro-F1评测标准计算过程如下： （1）分别计算第类的Precision和Recall：
+Precision
+Recall
+"N"
+Recall
+（2）对各类别的Precision和Recall求平均：
+Precision
+macro
+"1"
+"n"
+Precision
+"n"
+Precision
+macro
+"n"
+i=1
+"n"
+Precision
+Recall
+macro
+"1"
+"n"
+Recall
+"n"
+Recall
+macro
+"n"
+i=1
+"n"
+Recall
+（3）Macro-F1计算公式：
+"1"
+macro
+"2"
+Precision
+macro
+Recall
+macro
+Precision
+macro
+Recall
+macro
+"1"
+macro
+2 ×
+Precision
+macro
+Recall
+macro
+Precision
+macro
+Recall
+macro
+限制规则
+1.本赛题编程语言要求为python； 2.不允许使用第三方数据集；
+  
+商务经理 ：张老师
+邮箱 ：contact@datafountain.cn
+mailto:contact@datafountain.cn
+咨询电话：(010) 62381637 / 82249592
+中国计算机学会
+OPPO
+北京市经信局
+国家电投
+蚂蚁金服
+国家电网
+中国气象局
+航天科工集团
+平安产险
+鹏城实验室
+清华大学
+兴业银行
+中国人民大学
+建设银行
+北京科技大学
+中原银行
+闽江学院
+Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+京ICP备2024092277号-3
+京公网安备11010802025622
+ 意见反馈

@@ -1,0 +1,548 @@
+- generic [ref=f62e4]:
+  - banner [ref=f62e6]:
+    - navigation [ref=f62e7]:
+      - generic [ref=f62e8]:
+        - link [ref=f62e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f62e12]:
+            - listitem [ref=f62e13]:
+              - link "首页" [ref=f62e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f62e15]:
+              - link "竞赛" [ref=f62e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f62e17]:
+              - link "实训" [ref=f62e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f62e19]:
+              - link "社区" [ref=f62e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f62e21]:
+              - link "数据集" [ref=f62e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f62e23]:
+              - link "活动" [ref=f62e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f62e25]
+            - listitem [ref=f62e27]:
+              - link "我要办赛" [ref=f62e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f62e29]:
+            - listitem [ref=f62e31] [cursor=pointer]: 中文
+            - listitem [ref=f62e33] [cursor=pointer]: 工作台
+            - listitem [ref=f62e34]:
+              - button "登录" [ref=f62e35] [cursor=pointer]
+              - button "注册" [ref=f62e36] [cursor=pointer]
+  - generic [ref=f62e38]:
+    - generic [ref=f62e39]:
+      - generic [ref=f62e41]:
+        - generic [ref=f62e42]:
+          - generic [ref=f62e43]: 经典赛
+          - generic [ref=f62e46]:
+            - heading "大数据平台安全事件检测与分类识别" [level=2] [ref=f62e48]
+            - generic [ref=f62e49]: 中国计算机学会 & 大数据协同安全技术国家工程研究中心 & 北京科技大学网络空间安全与大数据智能应用实验室
+            - generic [ref=f62e56]:
+              - paragraph [ref=f62e58]:
+                - generic [ref=f62e59] [cursor=pointer]: 智能算法
+                - generic [ref=f62e60] [cursor=pointer]: 文本分类
+                - generic [ref=f62e61] [cursor=pointer]: 大数据
+                - generic [ref=f62e62] [cursor=pointer]: 互联网
+                - generic [ref=f62e63] [cursor=pointer]: 安全
+              - generic [ref=f62e64]:
+                - strong [ref=f62e65]: 队伍 / 人数
+                - generic [ref=f62e66]: 503 / 542
+              - generic [ref=f62e67]:
+                - strong [ref=f62e68]: 奖金
+                - generic [ref=f62e69]: ￥80,000
+        - generic [ref=f62e78]:
+          - generic:
+            - generic [ref=f62e80] [cursor=pointer]: 开赛
+            - generic [ref=f62e81] [cursor=pointer]: 初赛 2022.08.20 ~ 2022.09.30
+            - generic [ref=f62e83] [cursor=pointer]: 复赛 2022.10.01 ~ 2022.10.16
+            - generic [ref=f62e85] [cursor=pointer]: 结束
+      - generic [ref=f62e88]:
+        - generic [ref=f62e90]:
+          - generic [ref=f62e91]: 报名经典赛
+          - menubar [ref=f62e93]:
+            - menuitem "赛制规则" [ref=f62e94] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f62e95] [cursor=pointer]
+            - menuitem "排行榜" [ref=f62e96] [cursor=pointer]
+            - menuitem "交流讨论" [ref=f62e97] [cursor=pointer]
+            - menuitem "常见问题" [ref=f62e98] [cursor=pointer]
+            - menuitem "邀请有礼" [ref=f62e99] [cursor=pointer]
+        - generic [ref=f62e102]:
+          - generic [ref=f62e103]:
+            - list [ref=f62e106]:
+              - listitem "数据简介" [ref=f62e107]:
+                - link "数据简介" [ref=f62e108] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "提交要求" [ref=f62e109]:
+                - link "提交要求" [ref=f62e110] [cursor=pointer]:
+                  - /url: "#_10"
+              - listitem "提交示例" [ref=f62e111]:
+                - link "提交示例" [ref=f62e112] [cursor=pointer]:
+                  - /url: "#_15"
+              - listitem "评测标准" [ref=f62e113]:
+                - link "评测标准" [ref=f62e114] [cursor=pointer]:
+                  - /url: "#_25"
+              - listitem "限制规则" [ref=f62e115]:
+                - link "限制规则" [ref=f62e116] [cursor=pointer]:
+                  - /url: "#_49"
+            - generic [ref=f62e117]:
+              - generic [ref=f62e118]:
+                - generic [ref=f62e119]:
+                  - paragraph [ref=f62e120]: 2022/08/26 22:45:12 赛题数据
+                  - paragraph [ref=f62e121]:
+                    - generic [ref=f62e123]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f62e124]: 
+                    - text: "training_dataset - MD5: 43EEC5FF493EF75DAD1D1B5BC8FF4B62"
+                - generic [ref=f62e125]:
+                  - paragraph [ref=f62e126]: 2022/08/26 22:46:26 提交样例
+                  - paragraph [ref=f62e127]:
+                    - generic [ref=f62e129]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f62e130]: 
+                    - text: "submit_example - MD5: 4223D4CFC2620F1072F399476DECAA22"
+              - generic [ref=f62e132]:
+                - heading "数据简介" [level=4] [ref=f62e133]
+                - paragraph [ref=f62e134]:
+                  - text: 本赛题提供大数据环境系统日志和相关编码表（角色、实体、操作行为）。 1、初赛数据集样本量：1.10GB数据量，包含正常行为日志和数据安全事件日志两类日志。 2、复赛数据集样本量：1.24GB数据量，包含正常行为日志、SQL注入攻击日志、差分攻击日志、重标识攻击日志、数据删除日志、数据泄露攻击、加密勒索攻击日志七类日志。（提示：其中2022-07-01至2022-07-12采集到数据删除和泄露攻击日志；2022-07-13至2022-07-23采集到SQL注入攻击、差分攻击和重标识攻击日志；2022-07-24到2022-07-29采集到SQL注入攻击和加密勒索攻击日志。） 3、数据格式说明
+                  - img "图片1.jpg" [ref=f62e135]
+                - heading "提交要求" [level=4] [ref=f62e136]
+                - paragraph [ref=f62e137]: 数据文件提交要求：使用推荐文件格式，文件编码为“无BOM-UTF8”，分隔符为“,”的csv格式文件 。提交标准模型结果文件到大数据竞赛平台，平台进行在线评分，实时排名。目前平台仅支持单文件提交，即所有提交内容需要放在一个文件中。
+                - heading "提交示例" [level=4] [ref=f62e138]
+                - paragraph [ref=f62e139]:
+                  - text: ● 初赛 提交日志审计分析预测结果A-submit.csv文件，A-submit.csv包含2个字段，初赛提交示例如下图所示。其中Time为日志的时间，label字段为参赛团队对该时间日志进行预测的标签，并且label字段要求对正常行为日志标记为normal，数据安全事件日志标记为attack（
+                  - strong [ref=f62e140]: 注：以下仅为提交示例，不为真实分类结果，且参赛选手提交的label字段需严格按照官方要求标注，否则将影响评测分数
+                  - text: ）。
+                  - img "图片2.jpg" [ref=f62e141]
+                  - text: ● 复赛 提交日志审计分析预测结果B-submit.csv文件，B-submit.csv包含2个字段，复赛提交示例如下图所示。其中Time为日志的时间， label字段为参赛团队对该时间日志进行预测的标签，并且label字段要求对正常行为日志标记为normal，SQL注入攻击日志标记为sql_attack，差分攻击日志标记为diff_attack，重标识攻击日志标记为reident_attack，数据删除攻击日志标记为deletion_attack，数据泄露攻击标记为leakage_attack，加密勒索攻击标记为en_attack（
+                  - strong [ref=f62e142]: 注：以下仅为提交示例，不为真实分类结果，且参赛选手提交的label字段需严格按照官方要求标注，否则将影响评测分数
+                  - text: ）。
+                  - img "图片3.jpg" [ref=f62e143]
+                - heading "评测标准" [level=4] [ref=f62e144]
+                - paragraph [ref=f62e145]: 本赛题以Macro-F1为评测标准，其中精确率、召回率和F1值计算方式如下：：
+                - table [ref=f62e146]:
+                  - rowgroup [ref=f62e147]:
+                    - row [ref=f62e148]:
+                      - columnheader "标签" [ref=f62e149]
+                      - columnheader "检测成攻击日志" [ref=f62e150]
+                      - columnheader "检测成正常日志" [ref=f62e151]
+                  - rowgroup [ref=f62e152]:
+                    - row [ref=f62e153]:
+                      - cell "攻击日志" [ref=f62e154]
+                      - cell "TP" [ref=f62e155]
+                      - cell "FN" [ref=f62e156]
+                    - row [ref=f62e157]:
+                      - cell "正常日志" [ref=f62e158]
+                      - cell "FP" [ref=f62e159]
+                      - cell "TN" [ref=f62e160]
+                - paragraph [ref=f62e161]: 精确率计算公式：
+                - paragraph [ref=f62e162]:
+                  - generic [ref=f62e164]:
+                    - math [ref=f62e166]:
+                      - generic [ref=f62e168]:
+                        - generic [ref=f62e169]: Precision
+                        - generic [ref=f62e170]: =
+                        - generic [ref=f62e171]:
+                          - generic [ref=f62e172]:
+                            - generic [ref=f62e173]: T
+                            - generic [ref=f62e174]: P
+                          - generic [ref=f62e175]:
+                            - generic [ref=f62e176]:
+                              - generic [ref=f62e177]: T
+                              - generic [ref=f62e178]: P
+                            - generic [ref=f62e179]: +
+                            - generic [ref=f62e180]:
+                              - generic [ref=f62e181]: F
+                              - generic [ref=f62e182]: P
+                    - generic [ref=f62e183]:
+                      - generic [ref=f62e184]:
+                        - generic [ref=f62e185]: Precision
+                        - text: =
+                      - generic [ref=f62e191]:
+                        - generic [ref=f62e192]:
+                          - generic [ref=f62e193]: TP
+                          - text: +
+                          - generic [ref=f62e194]: FP
+                        - generic [ref=f62e196]: TP
+                - paragraph [ref=f62e201]: 召回率计算公式：
+                - paragraph [ref=f62e202]:
+                  - generic [ref=f62e204]:
+                    - math [ref=f62e206]:
+                      - generic [ref=f62e208]:
+                        - generic [ref=f62e209]: Recall
+                        - generic [ref=f62e210]: =
+                        - generic [ref=f62e211]:
+                          - generic [ref=f62e212]:
+                            - generic [ref=f62e213]: T
+                            - generic [ref=f62e214]: P
+                          - generic [ref=f62e215]:
+                            - generic [ref=f62e216]:
+                              - generic [ref=f62e217]: T
+                              - generic [ref=f62e218]: P
+                            - generic [ref=f62e219]: +
+                            - generic [ref=f62e220]:
+                              - generic [ref=f62e221]: F
+                              - generic [ref=f62e222]: "N"
+                    - generic [ref=f62e223]:
+                      - generic [ref=f62e224]:
+                        - generic [ref=f62e225]: Recall
+                        - text: =
+                      - generic [ref=f62e231]:
+                        - generic [ref=f62e232]:
+                          - generic [ref=f62e233]: TP
+                          - text: +
+                          - generic [ref=f62e234]: FN
+                        - generic [ref=f62e236]: TP
+                - paragraph [ref=f62e241]: F1值计算公式：
+                - paragraph [ref=f62e242]:
+                  - generic [ref=f62e244]:
+                    - math [ref=f62e246]:
+                      - generic [ref=f62e248]:
+                        - generic [ref=f62e249]: F
+                        - generic [ref=f62e250]: "1"
+                        - generic [ref=f62e251]: =
+                        - generic [ref=f62e252]: "2"
+                        - generic [ref=f62e253]: ×
+                        - generic [ref=f62e254]:
+                          - generic [ref=f62e255]:
+                            - generic [ref=f62e256]: Precision
+                            - generic [ref=f62e257]: ×
+                            - generic [ref=f62e258]: Recall
+                          - generic [ref=f62e259]:
+                            - generic [ref=f62e260]: Precision
+                            - generic [ref=f62e261]: +
+                            - generic [ref=f62e262]: Recall
+                    - generic [ref=f62e263]:
+                      - generic [ref=f62e264]:
+                        - generic [ref=f62e265]: F
+                        - text: 1 =
+                      - generic [ref=f62e266]: 2 ×
+                      - generic [ref=f62e272]:
+                        - generic [ref=f62e273]:
+                          - generic [ref=f62e274]: Precision
+                          - text: +
+                          - generic [ref=f62e275]: Recall
+                        - generic [ref=f62e277]:
+                          - generic [ref=f62e278]: Precision
+                          - text: ×
+                          - generic [ref=f62e279]: Recall
+                - paragraph [ref=f62e283]: Macro-F1评测标准计算过程如下： （1）分别计算第类的Precision和Recall：
+                - paragraph [ref=f62e284]:
+                  - generic [ref=f62e286]:
+                    - math [ref=f62e288]:
+                      - generic [ref=f62e290]:
+                        - generic [ref=f62e291]:
+                          - generic [ref=f62e292]: Precision
+                          - generic [ref=f62e293]: i
+                        - generic [ref=f62e294]: =
+                        - generic [ref=f62e295]:
+                          - generic [ref=f62e296]:
+                            - generic [ref=f62e297]:
+                              - generic [ref=f62e298]: T
+                              - generic [ref=f62e299]: P
+                            - generic [ref=f62e300]: i
+                          - generic [ref=f62e301]:
+                            - generic [ref=f62e302]:
+                              - generic [ref=f62e303]:
+                                - generic [ref=f62e304]: T
+                                - generic [ref=f62e305]: P
+                              - generic [ref=f62e306]: i
+                            - generic [ref=f62e307]: +
+                            - generic [ref=f62e308]:
+                              - generic [ref=f62e309]:
+                                - generic [ref=f62e310]: F
+                                - generic [ref=f62e311]: P
+                              - generic [ref=f62e312]: i
+                    - generic [ref=f62e313]:
+                      - generic [ref=f62e314]:
+                        - generic [ref=f62e315]:
+                          - generic [ref=f62e316]: Precision
+                          - generic [ref=f62e317]: i
+                        - text: =
+                      - generic [ref=f62e331]:
+                        - generic [ref=f62e332]:
+                          - generic [ref=f62e333]:
+                            - generic [ref=f62e334]: TP
+                            - generic [ref=f62e335]: i
+                          - text: +
+                          - generic [ref=f62e344]:
+                            - generic [ref=f62e345]: FP
+                            - generic [ref=f62e346]: i
+                        - generic [ref=f62e357]:
+                          - generic [ref=f62e358]: TP
+                          - generic [ref=f62e359]: i
+                - paragraph [ref=f62e371]:
+                  - generic [ref=f62e373]:
+                    - math [ref=f62e375]:
+                      - generic [ref=f62e377]:
+                        - generic [ref=f62e378]:
+                          - generic [ref=f62e379]: Recall
+                          - generic [ref=f62e380]: i
+                        - generic [ref=f62e381]: =
+                        - generic [ref=f62e382]:
+                          - generic [ref=f62e383]:
+                            - generic [ref=f62e384]:
+                              - generic [ref=f62e385]: T
+                              - generic [ref=f62e386]: P
+                            - generic [ref=f62e387]: i
+                          - generic [ref=f62e388]:
+                            - generic [ref=f62e389]:
+                              - generic [ref=f62e390]:
+                                - generic [ref=f62e391]: T
+                                - generic [ref=f62e392]: P
+                              - generic [ref=f62e393]: i
+                            - generic [ref=f62e394]: +
+                            - generic [ref=f62e395]:
+                              - generic [ref=f62e396]:
+                                - generic [ref=f62e397]: F
+                                - generic [ref=f62e398]: "N"
+                              - generic [ref=f62e399]: i
+                    - generic [ref=f62e400]:
+                      - generic [ref=f62e401]:
+                        - generic [ref=f62e402]:
+                          - generic [ref=f62e403]: Recall
+                          - generic [ref=f62e404]: i
+                        - text: =
+                      - generic [ref=f62e418]:
+                        - generic [ref=f62e419]:
+                          - generic [ref=f62e420]:
+                            - generic [ref=f62e421]: TP
+                            - generic [ref=f62e422]: i
+                          - text: +
+                          - generic [ref=f62e431]:
+                            - generic [ref=f62e432]: FN
+                            - generic [ref=f62e433]: i
+                        - generic [ref=f62e444]:
+                          - generic [ref=f62e445]: TP
+                          - generic [ref=f62e446]: i
+                - paragraph [ref=f62e458]: （2）对各类别的Precision和Recall求平均：
+                - paragraph [ref=f62e459]:
+                  - generic [ref=f62e461]:
+                    - math [ref=f62e463]:
+                      - generic [ref=f62e465]:
+                        - generic [ref=f62e466]:
+                          - generic [ref=f62e467]: Precision
+                          - generic [ref=f62e468]: macro
+                        - generic [ref=f62e469]: =
+                        - generic [ref=f62e470]:
+                          - generic [ref=f62e471]:
+                            - generic [ref=f62e472]:
+                              - generic [ref=f62e473]: ∑
+                              - generic [ref=f62e474]:
+                                - generic [ref=f62e475]: i
+                                - generic [ref=f62e476]: =
+                                - generic [ref=f62e477]: "1"
+                              - generic [ref=f62e478]: "n"
+                            - generic [ref=f62e479]:
+                              - generic [ref=f62e480]: Precision
+                              - generic [ref=f62e481]: i
+                          - generic [ref=f62e482]: "n"
+                    - generic [ref=f62e483]:
+                      - generic [ref=f62e484]:
+                        - generic [ref=f62e485]:
+                          - generic [ref=f62e486]: Precision
+                          - generic [ref=f62e487]: macro
+                        - text: =
+                      - generic [ref=f62e502]:
+                        - generic [ref=f62e503]: "n"
+                        - generic [ref=f62e505]:
+                          - generic [ref=f62e506]:
+                            - text: ∑
+                            - generic [ref=f62e510]:
+                              - generic [ref=f62e511]: i=1
+                              - generic [ref=f62e513]: "n"
+                          - generic [ref=f62e518]:
+                            - generic [ref=f62e519]: Precision
+                            - generic [ref=f62e520]: i
+                - paragraph [ref=f62e532]:
+                  - generic [ref=f62e534]:
+                    - math [ref=f62e536]:
+                      - generic [ref=f62e538]:
+                        - generic [ref=f62e539]:
+                          - generic [ref=f62e540]: Recall
+                          - generic [ref=f62e541]: macro
+                        - generic [ref=f62e542]: =
+                        - generic [ref=f62e543]:
+                          - generic [ref=f62e544]:
+                            - generic [ref=f62e545]:
+                              - generic [ref=f62e546]: ∑
+                              - generic [ref=f62e547]:
+                                - generic [ref=f62e548]: i
+                                - generic [ref=f62e549]: =
+                                - generic [ref=f62e550]: "1"
+                              - generic [ref=f62e551]: "n"
+                            - generic [ref=f62e552]:
+                              - generic [ref=f62e553]: Recall
+                              - generic: ⁡
+                              - generic [ref=f62e554]: i
+                          - generic [ref=f62e555]: "n"
+                    - generic [ref=f62e556]:
+                      - generic [ref=f62e557]:
+                        - generic [ref=f62e558]:
+                          - generic [ref=f62e559]: Recall
+                          - generic [ref=f62e560]: macro
+                        - text: =
+                      - generic [ref=f62e575]:
+                        - generic [ref=f62e576]: "n"
+                        - generic [ref=f62e578]:
+                          - generic [ref=f62e579]:
+                            - text: ∑
+                            - generic [ref=f62e583]:
+                              - generic [ref=f62e584]: i=1
+                              - generic [ref=f62e586]: "n"
+                          - generic [ref=f62e591]:
+                            - text: Recall
+                            - generic [ref=f62e592]: i
+                - paragraph [ref=f62e604]: （3）Macro-F1计算公式：
+                - paragraph [ref=f62e605]:
+                  - generic [ref=f62e607]:
+                    - math [ref=f62e609]:
+                      - generic [ref=f62e611]:
+                        - generic [ref=f62e612]: F
+                        - generic [ref=f62e613]:
+                          - generic [ref=f62e614]: "1"
+                          - generic [ref=f62e615]: macro
+                        - generic [ref=f62e616]: =
+                        - generic [ref=f62e617]: "2"
+                        - generic [ref=f62e618]: ×
+                        - generic [ref=f62e619]:
+                          - generic [ref=f62e620]:
+                            - generic [ref=f62e621]:
+                              - generic [ref=f62e622]: Precision
+                              - generic [ref=f62e623]: macro
+                            - generic [ref=f62e624]: ×
+                            - generic [ref=f62e625]:
+                              - generic [ref=f62e626]: Recall
+                              - generic [ref=f62e627]: macro
+                          - generic [ref=f62e628]:
+                            - generic [ref=f62e629]:
+                              - generic [ref=f62e630]: Precision
+                              - generic [ref=f62e631]: macro
+                            - generic [ref=f62e632]: +
+                            - generic [ref=f62e633]:
+                              - generic [ref=f62e634]: Recall
+                              - generic [ref=f62e635]: macro
+                    - generic [ref=f62e636]:
+                      - generic [ref=f62e637]:
+                        - generic [ref=f62e638]: F
+                        - generic [ref=f62e639]:
+                          - text: "1"
+                          - generic [ref=f62e640]: macro
+                        - text: =
+                      - generic [ref=f62e650]: 2 ×
+                      - generic [ref=f62e656]:
+                        - generic [ref=f62e657]:
+                          - generic [ref=f62e658]:
+                            - generic [ref=f62e659]: Precision
+                            - generic [ref=f62e660]: macro
+                          - text: +
+                          - generic [ref=f62e670]:
+                            - generic [ref=f62e671]: Recall
+                            - generic [ref=f62e672]: macro
+                        - generic [ref=f62e683]:
+                          - generic [ref=f62e684]:
+                            - generic [ref=f62e685]: Precision
+                            - generic [ref=f62e686]: macro
+                          - text: ×
+                          - generic [ref=f62e696]:
+                            - generic [ref=f62e697]: Recall
+                            - generic [ref=f62e698]: macro
+                - heading "限制规则" [level=4] [ref=f62e711]
+                - paragraph [ref=f62e712]: 1.本赛题编程语言要求为python； 2.不允许使用第三方数据集；
+          - text: 
+    - text:   
+  - contentinfo [ref=f62e713]:
+    - generic [ref=f62e714]:
+      - generic [ref=f62e715]:
+        - generic [ref=f62e716]:
+          - generic [ref=f62e717]: 产品与服务
+          - link "案例学习" [ref=f62e719] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f62e721] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f62e723] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f62e725] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f62e726]:
+          - generic [ref=f62e727]: 关于我们
+          - link "关于DF" [ref=f62e729] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f62e731] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f62e733] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f62e735] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f62e736]:
+          - generic [ref=f62e737]: 商务合作
+          - generic [ref=f62e738]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f62e740] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f62e741]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f62e742]: 办赛咨询微信
+        - generic [ref=f62e745]: 官方公众号
+        - generic [ref=f62e748]: 选手交流群
+        - generic [ref=f62e751]:
+          - link "我要办赛" [ref=f62e752] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f62e754] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f62e756]:
+        - generic [ref=f62e757]: 合作伙伴
+        - list [ref=f62e758]:
+          - listitem [ref=f62e759]:
+            - generic [ref=f62e760]: 中国计算机学会
+            - generic [ref=f62e761]: OPPO
+          - listitem [ref=f62e762]:
+            - generic [ref=f62e763]: 北京市经信局
+            - generic [ref=f62e764]: 华为
+          - listitem [ref=f62e765]:
+            - generic [ref=f62e766]: 国家电投
+            - generic [ref=f62e767]: 蚂蚁金服
+          - listitem [ref=f62e768]:
+            - generic [ref=f62e769]: 国家电网
+            - generic [ref=f62e770]: 腾讯
+          - listitem [ref=f62e771]:
+            - generic [ref=f62e772]: 中国气象局
+            - generic [ref=f62e773]: 京东
+          - listitem [ref=f62e774]:
+            - generic [ref=f62e775]: 航天科工集团
+            - generic [ref=f62e776]: 平安产险
+          - listitem [ref=f62e777]:
+            - generic [ref=f62e778]: 鹏城实验室
+            - generic [ref=f62e779]: 清华大学
+          - listitem [ref=f62e780]:
+            - generic [ref=f62e781]: 兴业银行
+            - generic [ref=f62e782]: 中国人民大学
+          - listitem [ref=f62e783]:
+            - generic [ref=f62e784]: 建设银行
+            - generic [ref=f62e785]: 北京科技大学
+          - listitem [ref=f62e786]:
+            - generic [ref=f62e787]: 中原银行
+            - generic [ref=f62e788]: 闽江学院
+      - generic [ref=f62e789]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f62e790] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f62e791] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f62e793]:
+    - listitem [ref=f62e794] [cursor=pointer]:
+      - generic [ref=f62e796]:
+        - generic [ref=f62e797]: 
+        - generic [ref=f62e798]: 关注我们
+    - listitem [ref=f62e799] [cursor=pointer]:
+      - generic [ref=f62e801]:
+        - generic [ref=f62e802]: 
+        - generic [ref=f62e803]: 联系我们
+    - listitem [ref=f62e804] [cursor=pointer]:
+      - link " 意见反馈" [ref=f62e805]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f62e806]: 
+        - generic [ref=f62e807]: 意见反馈
+    - listitem: 

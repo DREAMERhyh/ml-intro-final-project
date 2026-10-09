@@ -1,0 +1,265 @@
+- generic [ref=f6e4]:
+  - banner [ref=f6e6]:
+    - navigation [ref=f6e7]:
+      - generic [ref=f6e8]:
+        - link [ref=f6e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f6e12]:
+            - listitem [ref=f6e13]:
+              - link "首页" [ref=f6e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f6e15]:
+              - link "竞赛" [ref=f6e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f6e17]:
+              - link "实训" [ref=f6e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f6e19]:
+              - link "社区" [ref=f6e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f6e21]:
+              - link "数据集" [ref=f6e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f6e23]:
+              - link "活动" [ref=f6e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f6e25]
+            - listitem [ref=f6e27]:
+              - link "我要办赛" [ref=f6e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f6e29]:
+            - listitem [ref=f6e31] [cursor=pointer]: 中文
+            - listitem [ref=f6e33] [cursor=pointer]: 工作台
+            - listitem [ref=f6e34]:
+              - button "登录" [ref=f6e35] [cursor=pointer]
+              - button "注册" [ref=f6e36] [cursor=pointer]
+  - generic [ref=f6e38]:
+    - generic [ref=f6e39]:
+      - generic [ref=f6e41]:
+        - generic [ref=f6e42]:
+          - generic [ref=f6e43]: 经典赛
+          - generic [ref=f6e46]:
+            - heading "城市人口分析与预测" [level=2] [ref=f6e48]
+            - generic [ref=f6e49]: 中国计算机学会
+            - generic [ref=f6e56]:
+              - paragraph [ref=f6e58]:
+                - generic [ref=f6e59] [cursor=pointer]: 智能算法
+                - generic [ref=f6e60] [cursor=pointer]: 其他
+              - generic [ref=f6e61]:
+                - strong [ref=f6e62]: 队伍 / 人数
+                - generic [ref=f6e63]: 1785 / 1856
+              - generic [ref=f6e64]:
+                - strong [ref=f6e65]: 奖金
+                - generic [ref=f6e66]: ￥50,000
+        - generic [ref=f6e77]:
+          - generic:
+            - generic [ref=f6e79] [cursor=pointer]: 开赛
+            - generic [ref=f6e80] [cursor=pointer]: 初赛 2023.09.25 ~ 2023.11.28
+            - generic [ref=f6e82] [cursor=pointer]: A 榜
+            - generic [ref=f6e84] [cursor=pointer]: B 榜
+            - generic [ref=f6e86] [cursor=pointer]: 决赛 2023.12.15 ~ 2023.12.25
+            - generic [ref=f6e88] [cursor=pointer]: A 榜
+            - generic [ref=f6e90] [cursor=pointer]: B 榜
+            - generic [ref=f6e92] [cursor=pointer]: 结束
+      - generic [ref=f6e95]:
+        - generic [ref=f6e97]:
+          - generic [ref=f6e98]: 报名经典赛
+          - menubar [ref=f6e100]:
+            - menuitem "赛制规则" [ref=f6e101] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f6e102] [cursor=pointer]
+            - menuitem "排行榜" [ref=f6e103] [cursor=pointer]
+            - menuitem "常见问题" [ref=f6e104] [cursor=pointer]
+            - menuitem "邀请有礼" [ref=f6e105] [cursor=pointer]
+        - generic [ref=f6e108]:
+          - generic [ref=f6e109]:
+            - list [ref=f6e112]:
+              - listitem "赛题任务" [ref=f6e113]:
+                - link "赛题任务" [ref=f6e114] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "数据说明" [ref=f6e115]:
+                - link "数据说明" [ref=f6e116] [cursor=pointer]:
+                  - /url: "#_13"
+              - listitem "提交要求" [ref=f6e117]:
+                - link "提交要求" [ref=f6e118] [cursor=pointer]:
+                  - /url: "#_21"
+              - listitem "评测标准" [ref=f6e119]:
+                - link "评测标准" [ref=f6e120] [cursor=pointer]:
+                  - /url: "#_41"
+              - listitem "常见问题说明" [ref=f6e121]:
+                - link "常见问题说明" [ref=f6e122] [cursor=pointer]:
+                  - /url: "#_47"
+              - listitem "公平竞技" [ref=f6e123]:
+                - link "公平竞技" [ref=f6e124] [cursor=pointer]:
+                  - /url: "#_57"
+            - generic [ref=f6e125]:
+              - generic [ref=f6e126]:
+                - generic [ref=f6e127]:
+                  - paragraph [ref=f6e128]: 2023/11/08 15:29:30 赛题数据
+                  - paragraph [ref=f6e129]:
+                    - generic [ref=f6e131]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f6e132]: 
+                    - text: "数据文件夹 - MD5: B44DEA41035D129405310F0A22B8EB27"
+                - generic [ref=f6e133]:
+                  - paragraph [ref=f6e134]: 2023/11/26 16:58:28 赛题数据
+                  - paragraph [ref=f6e135]:
+                    - generic [ref=f6e137]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f6e138]: 
+                    - text: "B榜数据 - MD5: 6DC5FD08E6C8B13271521BB23122EB2C"
+                - generic [ref=f6e139]:
+                  - paragraph [ref=f6e140]: 2023/11/08 15:29:50 提交样例
+                  - paragraph [ref=f6e141]:
+                    - generic [ref=f6e143]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f6e144]: 
+                    - text: "提交样例 - MD5: 882A25A3037ABC8A5531CD0991EDBFD9"
+              - generic [ref=f6e146]:
+                - heading "赛题任务" [level=3] [ref=f6e147]
+                - paragraph [ref=f6e148]: 本次竞赛旨在通过参赛者对给定的大量人口数据进行特征工程、机器学习算法构建和模型优化，以实现人口分析和预测的任务。具体包括以下两个阶段任务：
+                - paragraph [ref=f6e149]:
+                  - strong [ref=f6e150]: 1.初赛A榜
+                  - text: 给定多个城市近几年的人口数据，包括年龄、职业、收入等特征，分析每个城市的特点和规律，利用算法构建人口预测模型，预测给定各个城市2023年的总人口数。
+                - paragraph [ref=f6e151]:
+                  - strong [ref=f6e152]: 2.初赛B榜
+                  - text: A榜评测结束后，排行榜top50%的团队晋级初赛B榜评测；给定多个城市近几年的人口数据，利用算法构建人口预测模型，预测给定各个城市2023年的总人口数，B榜TOP5团队经复现审核后入围决赛。
+                - heading "数据说明" [level=3] [ref=f6e153]
+                - paragraph [ref=f6e154]:
+                  - text: 数据文件夹包含7个文件，依次为：
+                  - img "表1.png" [ref=f6e155]
+                  - img "表2.png" [ref=f6e156]
+                - paragraph [ref=f6e157]:
+                  - strong [ref=f6e159]: 本赛题禁止使用外部数据
+                - heading "提交要求" [level=3] [ref=f6e160]
+                - paragraph [ref=f6e161]:
+                  - strong [ref=f6e163]: 模型结果提交
+                  - text: 参赛者以csv文件格式提交到大数据竞赛平台，平台进行在线评分，实时排名。目前平台仅支持单文件提交，即所有提交内容需要放在一个文件中； submission.csv文件，字段如下：
+                - table [ref=f6e164]:
+                  - rowgroup [ref=f6e165]:
+                    - row [ref=f6e166]:
+                      - columnheader "字段名" [ref=f6e167]
+                      - columnheader "类型" [ref=f6e168]
+                      - columnheader "取值范围" [ref=f6e169]
+                      - columnheader "字段解释" [ref=f6e170]
+                  - rowgroup [ref=f6e171]:
+                    - row [ref=f6e172]:
+                      - cell "city_id" [ref=f6e173]
+                      - cell "str" [ref=f6e174]
+                      - cell "-" [ref=f6e175]
+                      - cell "城市编码" [ref=f6e176]
+                    - row [ref=f6e177]:
+                      - cell "year" [ref=f6e178]
+                      - cell "Num" [ref=f6e179]
+                      - cell "-" [ref=f6e180]
+                      - cell "年份" [ref=f6e181]
+                    - row [ref=f6e182]:
+                      - cell "pred" [ref=f6e183]
+                      - cell "Num" [ref=f6e184]
+                      - cell "-" [ref=f6e185]
+                      - cell "人口数据值" [ref=f6e186]
+                - paragraph [ref=f6e187]:
+                  - strong [ref=f6e189]: 算法源程序提交
+                  - text: 参赛者需要以docker、压缩包等方式封装源代码、模型、数据进行提交，提交文件命名：Dockerfile。
+                - paragraph [ref=f6e190]:
+                  - strong [ref=f6e192]: 决赛阶段方案压缩包提交
+                  - text: 参赛者将所需要的各类文档、源代码等压缩打包后，通过大数据竞赛平台提交，主办方进行下载后评审，或者通过平台分发给各位专家进行评审。
+                - heading "评测标准" [level=3] [ref=f6e193]
+                - paragraph [ref=f6e194]: 采用均方误差（mean squared error）评估模型的预测精度，均方误差越小表示预测效果越好。 MSE为本赛题的评测参考标准，排行榜的分数计算依据为：score =1/(1+MSE)
+                - heading "常见问题说明" [level=3] [ref=f6e195]
+                - paragraph [ref=f6e196]: 1、数据预处理：赛题提供的数据来自多个数据表格，需要进行数据预处理和清洗，以方便后续的特征工程、建模和评估。可以使用 Pandas 等库对数据进行读取、合并、过滤、填充、转换等操作。 2、特征工程：赛题中的数据包含多种不同类型的特征，例如数值型、分类型、时间序列型等。选手可以根据业务理解和数据探索的结果，构建新的特征或对现有特征进行组合、聚合、编码等处理，以提高模型的预测能力。 3、模型选择：赛题要求参赛选手构建一个预测模型，可以选择多种机器学习算法或深度学习网络来实现。选手应该了解各种算法的优缺点、适用场景和参数设置等信息，综合考虑模型的复杂度和泛化能力，并根据赛题评分标准选择最合适的模型。 4、模型训练：在构建好模型之后，选手需要对模型进行训练和调优，以获得最佳的性能表现。可以使用交叉验证、网格搜索等技术进行模型选择和参数优化，同时要注意防止过拟合或欠拟合的情况。 5、模型评估：赛题要求选手使用均方根误差（RMSE）作为评价指标，可以使用 Sklearn 等库来计算 RMSE。此外，选手还可以使用其他评价指标来全面评估模型的性能，例如平均绝对误差、R2 分数、分类准确率等。 6、提交格式：在提交结果时，参赛选手需要按照赛题要求将模型预测结果保存为 CSV 文件，并按照指定的格式进行命名和打包。此外，还需要遵守提交时间、文件大小和提交次数等限制，提前做好规划和时间安排。 7、其他建议：建议选手在参赛之前先阅读赛题说明、数据描述、评分标准等内容，对赛题有一个初步的了解和认识。在比赛过程中，选手应该注意数据的质量、特征的重要性、模型的可解释性等问题，及时反馈和调整。同时，也可以积极参与赛题讨论、组队合作、经验分享等活动，以提高自身的素质和水平。
+                - heading "公平竞技" [level=3] [ref=f6e197]
+                - paragraph [ref=f6e198]: 1.参赛团队需共同维护竞赛环境的公平公正，禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩与排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，一经发现将取消比赛成绩并严肃处理。 2.DataFountain基于自动化反作弊系统、结合人工审核，赛中动态反违规、反作弊，若收到团队封禁通知，可在指定页面申诉。
+          - text: 
+    - text:   
+  - contentinfo [ref=f6e199]:
+    - generic [ref=f6e200]:
+      - generic [ref=f6e201]:
+        - generic [ref=f6e202]:
+          - generic [ref=f6e203]: 产品与服务
+          - link "案例学习" [ref=f6e205] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f6e207] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f6e209] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f6e211] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f6e212]:
+          - generic [ref=f6e213]: 关于我们
+          - link "关于DF" [ref=f6e215] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f6e217] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f6e219] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f6e221] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f6e222]:
+          - generic [ref=f6e223]: 商务合作
+          - generic [ref=f6e224]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f6e226] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f6e227]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f6e228]: 办赛咨询微信
+        - generic [ref=f6e231]: 官方公众号
+        - generic [ref=f6e234]: 选手交流群
+        - generic [ref=f6e237]:
+          - link "我要办赛" [ref=f6e238] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f6e240] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f6e242]:
+        - generic [ref=f6e243]: 合作伙伴
+        - list [ref=f6e244]:
+          - listitem [ref=f6e245]:
+            - generic [ref=f6e246]: 中国计算机学会
+            - generic [ref=f6e247]: OPPO
+          - listitem [ref=f6e248]:
+            - generic [ref=f6e249]: 北京市经信局
+            - generic [ref=f6e250]: 华为
+          - listitem [ref=f6e251]:
+            - generic [ref=f6e252]: 国家电投
+            - generic [ref=f6e253]: 蚂蚁金服
+          - listitem [ref=f6e254]:
+            - generic [ref=f6e255]: 国家电网
+            - generic [ref=f6e256]: 腾讯
+          - listitem [ref=f6e257]:
+            - generic [ref=f6e258]: 中国气象局
+            - generic [ref=f6e259]: 京东
+          - listitem [ref=f6e260]:
+            - generic [ref=f6e261]: 航天科工集团
+            - generic [ref=f6e262]: 平安产险
+          - listitem [ref=f6e263]:
+            - generic [ref=f6e264]: 鹏城实验室
+            - generic [ref=f6e265]: 清华大学
+          - listitem [ref=f6e266]:
+            - generic [ref=f6e267]: 兴业银行
+            - generic [ref=f6e268]: 中国人民大学
+          - listitem [ref=f6e269]:
+            - generic [ref=f6e270]: 建设银行
+            - generic [ref=f6e271]: 北京科技大学
+          - listitem [ref=f6e272]:
+            - generic [ref=f6e273]: 中原银行
+            - generic [ref=f6e274]: 闽江学院
+      - generic [ref=f6e275]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f6e276] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f6e277] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f6e279]:
+    - listitem [ref=f6e280] [cursor=pointer]:
+      - generic [ref=f6e282]:
+        - generic [ref=f6e283]: 
+        - generic [ref=f6e284]: 关注我们
+    - listitem [ref=f6e285] [cursor=pointer]:
+      - generic [ref=f6e287]:
+        - generic [ref=f6e288]: 
+        - generic [ref=f6e289]: 联系我们
+    - listitem [ref=f6e290] [cursor=pointer]:
+      - link " 意见反馈" [ref=f6e291]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f6e292]: 
+        - generic [ref=f6e293]: 意见反馈
+    - listitem: 

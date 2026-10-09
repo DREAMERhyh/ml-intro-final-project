@@ -1,0 +1,354 @@
+- generic [ref=f39e4]:
+  - banner [ref=f39e6]:
+    - navigation [ref=f39e7]:
+      - generic [ref=f39e8]:
+        - link [ref=f39e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f39e12]:
+            - listitem [ref=f39e13]:
+              - link "首页" [ref=f39e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f39e15]:
+              - link "竞赛" [ref=f39e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f39e17]:
+              - link "实训" [ref=f39e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f39e19]:
+              - link "社区" [ref=f39e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f39e21]:
+              - link "数据集" [ref=f39e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f39e23]:
+              - link "活动" [ref=f39e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f39e25]
+            - listitem [ref=f39e27]:
+              - link "我要办赛" [ref=f39e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f39e29]:
+            - listitem [ref=f39e31] [cursor=pointer]: 中文
+            - listitem [ref=f39e33] [cursor=pointer]: 工作台
+            - listitem [ref=f39e34]:
+              - button "登录" [ref=f39e35] [cursor=pointer]
+              - button "注册" [ref=f39e36] [cursor=pointer]
+  - generic [ref=f39e38]:
+    - generic [ref=f39e39]:
+      - generic [ref=f39e41]:
+        - generic [ref=f39e42]:
+          - generic [ref=f39e43]: 大奖赛
+          - generic [ref=f39e46]:
+            - heading "供应链需求预测" [level=2] [ref=f39e48]
+            - generic [ref=f39e49]: 中国计算机学会 & 执御
+            - generic [ref=f39e56]:
+              - paragraph [ref=f39e58]:
+                - generic [ref=f39e59] [cursor=pointer]: 智能算法
+                - generic [ref=f39e60] [cursor=pointer]: 文本分类
+                - generic [ref=f39e61] [cursor=pointer]: 零售
+              - generic [ref=f39e62]:
+                - strong [ref=f39e63]: 队伍 / 人数
+                - generic [ref=f39e64]: 1505 / 1711
+              - generic [ref=f39e65]:
+                - strong [ref=f39e66]: 奖金
+                - generic [ref=f39e67]: ￥1,000,000
+        - generic [ref=f39e80]:
+          - generic:
+            - generic [ref=f39e82] [cursor=pointer]: 开赛
+            - generic [ref=f39e83] [cursor=pointer]: 初赛 2018.08.28 ~ 2018.10.21
+            - generic [ref=f39e85] [cursor=pointer]: A 榜
+            - generic [ref=f39e87] [cursor=pointer]: B 榜
+            - generic [ref=f39e89] [cursor=pointer]: 复赛 2018.10.26 ~ 2018.11.11
+            - generic [ref=f39e91] [cursor=pointer]: A 榜
+            - generic [ref=f39e93] [cursor=pointer]: B 榜
+            - generic [ref=f39e95] [cursor=pointer]: 审核 2018.11.14 ~ 2018.11.17
+            - generic [ref=f39e97] [cursor=pointer]: 结束
+      - generic [ref=f39e100]:
+        - generic [ref=f39e102]:
+          - generic [ref=f39e103]: 不可报名
+          - menubar [ref=f39e104]:
+            - menuitem "赛制规则" [ref=f39e105] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f39e106] [cursor=pointer]
+            - menuitem "排行榜" [ref=f39e107] [cursor=pointer]
+            - menuitem "常见问题" [ref=f39e108] [cursor=pointer]
+        - generic [ref=f39e111]:
+          - list [ref=f39e114]:
+            - listitem "大赛介绍" [ref=f39e115]:
+              - link "大赛介绍" [ref=f39e116] [cursor=pointer]:
+                - /url: "#_1"
+            - listitem "赛题名称" [ref=f39e117]:
+              - link "赛题名称" [ref=f39e118] [cursor=pointer]:
+                - /url: "#_7"
+            - listitem "赛题背景" [ref=f39e119]:
+              - link "赛题背景" [ref=f39e120] [cursor=pointer]:
+                - /url: "#_11"
+            - listitem "赛题任务" [ref=f39e121]:
+              - link "赛题任务" [ref=f39e122] [cursor=pointer]:
+                - /url: "#_15"
+            - listitem "大赛赛程" [ref=f39e123]:
+              - link "大赛赛程" [ref=f39e124] [cursor=pointer]:
+                - /url: "#_19"
+            - listitem "奖池奖项" [ref=f39e125]:
+              - link "奖池奖项" [ref=f39e126] [cursor=pointer]:
+                - /url: "#_60"
+            - listitem "交流QQ群" [ref=f39e127]:
+              - link "交流QQ群" [ref=f39e128] [cursor=pointer]:
+                - /url: "#QQ_93"
+            - listitem "大赛活动" [ref=f39e129]:
+              - link "大赛活动" [ref=f39e130] [cursor=pointer]:
+                - /url: "#_97"
+            - listitem "大赛规则" [ref=f39e131]:
+              - link "大赛规则" [ref=f39e132] [cursor=pointer]:
+                - /url: "#_113"
+            - listitem "组织单位" [ref=f39e133]:
+              - link "组织单位" [ref=f39e134] [cursor=pointer]:
+                - /url: "#_127"
+            - listitem "出题单位介绍" [ref=f39e135]:
+              - link "出题单位介绍" [ref=f39e136] [cursor=pointer]:
+                - /url: "#_145"
+          - generic [ref=f39e139]:
+            - heading "大赛介绍" [level=4] [ref=f39e140]
+            - paragraph [ref=f39e141]: 2018 CCF大数据与计算智能大赛（BDCI 2018 )由教育部高等学校计算机类专业教学指导委员会、沈阳市人民政府指导共同指导，中国计算机学会主办，以前沿技术与应用为导向, 汇聚政产学研用智慧。
+            - paragraph [ref=f39e142]: BDCI大赛通过连续五年举办，累计吸引来自25个国家、1000余所科高校、1200余家企事业单位、80余所科研机构的30000余人参与，已成为最具影响力的大数据赛事品牌之一。BDCI 2018立足国际化、产业化、规模化、普及化，面向金融、电信、汽车等方向，发布算法赛、系统赛、方案赛10道赛题，面向全球开放报名。数据驱动，智见未来！
+            - heading "赛题名称" [level=4] [ref=f39e143]
+            - paragraph [ref=f39e144]: 供应链需求预测
+            - heading "赛题背景" [level=4] [ref=f39e145]
+            - paragraph [ref=f39e146]: 浙江执御信息技术有限公司是一家专注出海的跨境电商企业，利用移动互联网创新和大数据应用，助力中国制造升级，将中国和全球的优质品牌、设计、产品输送到“一带一路”沿线国家和地区。在电商产业链中，为提升用户物流服务体验，供应链协同将货品提前准备在全球各个市场的本地仓，可有效降低物流时间，极大提升用户体验。不同于国内电商物流情况，出海电商的产品生产和销售地区是全球化的，商品的采购，运输，海关质检等，整个商品准备链路需要更长的时间。在大数据和人工智能技术快速发展的新时代背景下，运用大数据分析和算法技术，精准预测远期的商品销售，为供应链提供数据基础，将能够为出海企业建立全球化供应链方案提供关键的技术支持。
+            - heading "赛题任务" [level=4] [ref=f39e147]
+            - paragraph [ref=f39e148]: 供应链需求预测，对原问题做建模问题简化。考虑商品在制造，国际航运，海关清关，商品入仓的供应链过程，实际的产品准备时长不同。这里将问题简化，统一在45天内完成，供应链预测目标市场为沙特阿拉伯。赛题为运用平台积累最近1年多的商品数据预测45天后5周每周（week1~week5）的销量。
+            - heading "大赛赛程" [level=4] [ref=f39e149]
+            - paragraph [ref=f39e150]: BDCI 2018 分第一、第二共2个赛道进行，第一赛道为算法题、方案题共6道，由优秀企业组织出题，分初赛、复赛、决赛；第二赛道为系统题、算法题、方案题共4道，由CCF专家组织出题，分初赛、决赛。两个赛道各自独立，参赛者可以选择多个赛道多个题目研究，可进入多个赛题决赛，以下为本赛题赛程：
+            - paragraph [ref=f39e151]: 2018年8月29日，12:00:00-2018年9月5日，12:00:00【赛题发布】
+            - blockquote [ref=f39e152]:
+              - paragraph [ref=f39e153]: 可查看赛题信息，开放报名组队
+            - paragraph [ref=f39e154]: 2018年9月5日，12:00:00【数据发布】
+            - blockquote [ref=f39e155]:
+              - paragraph [ref=f39e156]: 可下载赛题数据，开放作品评测
+            - paragraph [ref=f39e157]: 2018年9月5日，12:00:00-2018年10月18日，23:59:59【大赛初赛-A榜】
+            - blockquote [ref=f39e158]:
+              - paragraph [ref=f39e159]: 可持续报名，作品实时评测
+            - paragraph [ref=f39e160]: 2018年10月19日，00:00:01-2018年10月21日，23:59:59【大赛初赛-B榜】
+            - blockquote [ref=f39e161]:
+              - paragraph [ref=f39e162]: 报名截止，作品定时评测
+            - paragraph [ref=f39e163]: 2018年10月22日，00:00:01-2018年10月24日，23:59:59【复赛入围审核】
+            - blockquote [ref=f39e164]:
+              - paragraph [ref=f39e165]: 反作弊工作展开，复核后每道题Top50入围
+            - paragraph [ref=f39e166]: 2018年10月26日，14:00:00-2018年11月8日，23:59:59【大赛复赛-A榜】
+            - blockquote [ref=f39e167]:
+              - paragraph [ref=f39e168]: 作品实时评测
+            - paragraph [ref=f39e169]: 2018年11月9日，00:00:01-2018年11月11日，23:59:59【大赛复赛-B榜】
+            - blockquote [ref=f39e170]:
+              - paragraph [ref=f39e171]: 作品定时评测
+            - paragraph [ref=f39e172]: 2018年11月12日，00:00:01-2018年11月15日，23:59:59【决赛入围审核】
+            - blockquote [ref=f39e173]:
+              - paragraph [ref=f39e174]: 反作弊工作展开，复核后每道题Top5入围决赛
+            - paragraph [ref=f39e175]: 2018年12月1日-2018年12月2日【大赛决赛】
+            - blockquote [ref=f39e176]:
+              - paragraph [ref=f39e177]: 数据科学家论坛，答辩评审，颁奖典礼
+            - heading "奖池奖项" [level=4] [ref=f39e178]
+            - paragraph [ref=f39e179]: （1）单赛题奖（本赛题）
+            - table [ref=f39e180]:
+              - rowgroup [ref=f39e181]:
+                - row [ref=f39e182]:
+                  - columnheader "奖项" [ref=f39e183]
+                  - columnheader "数量" [ref=f39e184]
+                  - columnheader "奖金（¥）" [ref=f39e185]
+              - rowgroup [ref=f39e186]:
+                - row [ref=f39e187]:
+                  - cell "一等奖" [ref=f39e188]
+                  - cell "本赛题1支团队" [ref=f39e189]
+                  - cell "每支队伍2万元" [ref=f39e190]
+                - row [ref=f39e191]:
+                  - cell "二等奖" [ref=f39e192]
+                  - cell "本赛题2支团队" [ref=f39e193]
+                  - cell "每支队伍1万元" [ref=f39e194]
+                - row [ref=f39e195]:
+                  - cell "三等奖" [ref=f39e196]
+                  - cell "本赛题2支团队" [ref=f39e197]
+                  - cell "每支队伍5千元" [ref=f39e198]
+                - row [ref=f39e199]:
+                  - cell "复赛入围奖" [ref=f39e200]
+                  - cell "本赛题TOP50团队" [ref=f39e201]
+                  - cell "每支队伍1份精美礼品" [ref=f39e202]
+                - row [ref=f39e203]:
+                  - cell "周冠军" [ref=f39e204]
+                  - cell "本赛题每周榜冠军团队" [ref=f39e205]
+                  - cell "每支队伍1个硬盘 / kindle" [ref=f39e206]
+                - row [ref=f39e207]:
+                  - cell "幸运星" [ref=f39e208]
+                  - cell "本赛题每周幸运团队" [ref=f39e209]
+                  - cell "每个成员1件纪念T恤" [ref=f39e210]
+            - paragraph [ref=f39e211]: （2）CCF特别奖
+            - table [ref=f39e212]:
+              - rowgroup [ref=f39e213]:
+                - row [ref=f39e214]:
+                  - columnheader "奖项" [ref=f39e215]
+                  - columnheader "数量" [ref=f39e216]
+                  - columnheader "奖金（¥）" [ref=f39e217]
+              - rowgroup [ref=f39e218]:
+                - row [ref=f39e219]:
+                  - cell "综合特等奖" [ref=f39e220]
+                  - cell "1支团队" [ref=f39e221]
+                  - cell "每支队伍3万元" [ref=f39e222]
+                - row [ref=f39e223]:
+                  - cell "最佳算法能力奖" [ref=f39e224]
+                  - cell "1支团队" [ref=f39e225]
+                  - cell "每支队伍1万元" [ref=f39e226]
+                - row [ref=f39e227]:
+                  - cell "最佳商业价值奖" [ref=f39e228]
+                  - cell "1支团队" [ref=f39e229]
+                  - cell "每支队伍1万元" [ref=f39e230]
+                - row [ref=f39e231]:
+                  - cell "最佳商业探索奖" [ref=f39e232]
+                  - cell "1支团队" [ref=f39e233]
+                  - cell "每支队伍1万元" [ref=f39e234]
+                - row [ref=f39e235]:
+                  - cell "优秀指导老师奖" [ref=f39e236]
+                  - cell / [ref=f39e237]
+                  - cell "每位老师5千元" [ref=f39e238]
+                - row [ref=f39e239]:
+                  - cell "特别贡献奖" [ref=f39e240]
+                  - cell / [ref=f39e241]
+                  - cell / [ref=f39e242]
+            - paragraph [ref=f39e243]: （3）权威证书 单赛题奖一二三等奖，及CCF特别奖获奖团队，都可以获得由中国计算机学会颁发的权威纸质证书，每道赛题复赛入围团队成员，都可获得电子版证书。
+            - paragraph [ref=f39e244]: （4）绿色通道 每道赛题复赛入围团队，经评审考核后，可优先获得出题单位入职及实习机会绿色通道。
+            - paragraph [ref=f39e245]: （5）创投孵化 每道赛题决赛入围团队，经评审考核后，可获得创投孵化机会。
+            - heading "交流QQ群" [level=4] [ref=f39e246]
+            - paragraph [ref=f39e247]: BDCI 2018-供应链需求预测：870645790
+            - heading "大赛活动" [level=4] [ref=f39e248]
+            - paragraph [ref=f39e249]: 【 排行榜彩蛋计划 – 每周Top120有奖 】
+            - blockquote [ref=f39e250]:
+              - paragraph [ref=f39e251]: 活动时间
+            - paragraph [ref=f39e252]: 2018年9月5日-2018年10月18日（初赛A榜期间）
+            - blockquote [ref=f39e253]:
+              - paragraph [ref=f39e254]: 活动规则
+            - paragraph [ref=f39e255]: （1）活动期间内当本赛题排行榜有120个有效成绩时触发本活动，同步开启周排行榜，每周一上午，公布本周一0点时排行榜Top120信息；
+            - paragraph [ref=f39e256]: （2）Top1团队即为“周冠军团队”，Top30团队与Top60团队最高得分提交时间的秒位数字（00计为60）相加之和，所得数字即为“周幸运团队”相应排名；
+            - paragraph [ref=f39e257]: （3）经代码及方案审核后，每周“周冠军团队”可获得2T移动硬盘、240G固态硬盘或Kindle中任意1个，每周“周幸运团队”每个成员可获得纪念T恤一件。本活动单个团队最多领取2次奖品。
+            - heading "大赛规则" [level=4] [ref=f39e258]
+            - paragraph [ref=f39e259]: （1）大赛以团队形式报名，参赛团队成员人数为1-5名，报名时所有成员需提供个人基本信息，并通过报名平台实名认证，参赛者应当保证所提供信息的真实性；
+            - paragraph [ref=f39e260]: （2）大赛面向全球开放，高校（本科生、硕士生、博士生）、科研院所、企业从业人员及技术研究者，均可以个人身份组队报名参加。大赛合作和技术支持单位能接触到相关数据的人员禁止参赛；
+            - paragraph [ref=f39e261]: （3）参赛团队必须有一个合适的“团队名称”，并建议有一位指导老师做赛题相关辅导。参赛团队报名之后，若有人员变动，团队可在报名平台自行调整，但报名截止之后，不允许再变更成员；
+            - paragraph [ref=f39e262]: （4）初赛阶段，每道赛题成绩排名前50支团队，经审核后，进入复赛；复赛阶段，每道赛题成绩排名前5支团队，经审核后，进入决赛；
+            - paragraph [ref=f39e263]: （5）参赛者禁止注册多账户报名比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品，经发现将取消比赛成绩并严肃处理；
+            - paragraph [ref=f39e264]: （6）组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。
+            - heading "组织单位" [level=4] [ref=f39e265]
+            - paragraph [ref=f39e266]:
+              - strong [ref=f39e267]: 指导单位
+              - text: ：教育部高等学校计算机类专业教学指导委员会、沈阳市人民政府
+            - paragraph [ref=f39e268]:
+              - strong [ref=f39e269]: 主办单位
+              - text: ：中国计算机学会
+            - paragraph [ref=f39e270]:
+              - strong [ref=f39e271]: 承办单位
+              - text: ：中共沈阳市浑南区委员会、沈阳市浑南区人民政府、教育部易班发展中心、CCF大数据专家委员会、教育部信息技术新工科联盟、中国工业与应用数学学会大数据与人工智能专委会、CCF中文信息技术专业委员会、CCF数据库专业委员会、CCF高性能计算专业委员会、数联众创
+            - paragraph [ref=f39e272]:
+              - strong [ref=f39e273]: 战略合作
+              - text: ：百分点
+            - paragraph [ref=f39e274]:
+              - strong [ref=f39e275]: 合作单位
+              - text: ：阿里巴巴集团、百度、中国联通研究院、中科天玑、宜信大数据、艾普深瞳、执御、深鉴科技、零点有数、费马科技
+            - paragraph [ref=f39e276]:
+              - strong [ref=f39e277]: 支持单位
+              - text: ：清华大学、北京大学、中国科学院大学、北京理工大学、中关村大数据产业联盟、中国大数据产业应用协同创新联盟、清数大数据产业联盟、沈阳国家大学科技城管委会
+            - paragraph [ref=f39e278]:
+              - strong [ref=f39e279]: 合作媒体
+              - text: ：中央广播电视总台、人民日报、新华社、中青报、光明网、凤凰网、中华网、香港卫视、中国国际教育电视台、腾讯媒体、搜狐媒体、网易媒体、优酷视频
+            - paragraph [ref=f39e280]:
+              - strong [ref=f39e281]: 官方竞赛平台
+              - text: ：DataFountain
+            - heading "出题单位介绍" [level=4] [ref=f39e282]
+            - paragraph [ref=f39e283]: 浙江执御信息技术有限公司（简称“执御”）是专注于 “一带一路” 市场的全品类跨境电商平台，C轮融资估值10亿美金，旗下应用JollyChic是中东地区综合排名第一的移动端购物应用。“执御”取自老子《道德经》——“执古之道，以御今之有”。自2012年成立以来，执御已在中国、美国、沙特、阿联酋等7个国家地区设有分支机构，全球员工3500人，其中海外员工1000余人。在执御，大数据和AI是企业增长及决策的核心引擎，通过海量数据的整合及挖掘，构建了一套基于DT/AI的底层引擎，支撑着集团包括电商、广告、支付、物流等在内数以百计的商业场景，自主研发的“数据大脑”拥有21项完整自主知识产权。执御拥有数百人的技术智能团队，总部杭州，并在硅谷、克利夫兰、新加坡等地设有研发中心，常年与Princeton、HKU、KSU、UTS等院校实验室保持项目合作。团队核心成员包括原阿里云Founding Member，原KPMG Australia数据科学总监，肯特州立大学和悉尼科技大学教授等。（http://www.jollycorp.com/）
+    - text:  
+  - contentinfo [ref=f39e284]:
+    - generic [ref=f39e285]:
+      - generic [ref=f39e286]:
+        - generic [ref=f39e287]:
+          - generic [ref=f39e288]: 产品与服务
+          - link "案例学习" [ref=f39e290] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f39e292] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f39e294] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f39e296] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f39e297]:
+          - generic [ref=f39e298]: 关于我们
+          - link "关于DF" [ref=f39e300] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f39e302] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f39e304] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f39e306] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f39e307]:
+          - generic [ref=f39e308]: 商务合作
+          - generic [ref=f39e309]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f39e311] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f39e312]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f39e313]: 办赛咨询微信
+        - generic [ref=f39e316]: 官方公众号
+        - generic [ref=f39e319]: 选手交流群
+        - generic [ref=f39e322]:
+          - link "我要办赛" [ref=f39e323] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f39e325] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f39e327]:
+        - generic [ref=f39e328]: 合作伙伴
+        - list [ref=f39e329]:
+          - listitem [ref=f39e330]:
+            - generic [ref=f39e331]: 中国计算机学会
+            - generic [ref=f39e332]: OPPO
+          - listitem [ref=f39e333]:
+            - generic [ref=f39e334]: 北京市经信局
+            - generic [ref=f39e335]: 华为
+          - listitem [ref=f39e336]:
+            - generic [ref=f39e337]: 国家电投
+            - generic [ref=f39e338]: 蚂蚁金服
+          - listitem [ref=f39e339]:
+            - generic [ref=f39e340]: 国家电网
+            - generic [ref=f39e341]: 腾讯
+          - listitem [ref=f39e342]:
+            - generic [ref=f39e343]: 中国气象局
+            - generic [ref=f39e344]: 京东
+          - listitem [ref=f39e345]:
+            - generic [ref=f39e346]: 航天科工集团
+            - generic [ref=f39e347]: 平安产险
+          - listitem [ref=f39e348]:
+            - generic [ref=f39e349]: 鹏城实验室
+            - generic [ref=f39e350]: 清华大学
+          - listitem [ref=f39e351]:
+            - generic [ref=f39e352]: 兴业银行
+            - generic [ref=f39e353]: 中国人民大学
+          - listitem [ref=f39e354]:
+            - generic [ref=f39e355]: 建设银行
+            - generic [ref=f39e356]: 北京科技大学
+          - listitem [ref=f39e357]:
+            - generic [ref=f39e358]: 中原银行
+            - generic [ref=f39e359]: 闽江学院
+      - generic [ref=f39e360]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f39e361] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f39e362] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f39e364]:
+    - listitem [ref=f39e365] [cursor=pointer]:
+      - generic [ref=f39e367]:
+        - generic [ref=f39e368]: 
+        - generic [ref=f39e369]: 关注我们
+    - listitem [ref=f39e370] [cursor=pointer]:
+      - generic [ref=f39e372]:
+        - generic [ref=f39e373]: 
+        - generic [ref=f39e374]: 联系我们
+    - listitem [ref=f39e375] [cursor=pointer]:
+      - link " 意见反馈" [ref=f39e376]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f39e377]: 
+        - generic [ref=f39e378]: 意见反馈
+    - listitem: 

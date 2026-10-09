@@ -1,0 +1,266 @@
+- generic [ref=f70e4]:
+  - banner [ref=f70e6]:
+    - navigation [ref=f70e7]:
+      - generic [ref=f70e8]:
+        - link [ref=f70e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f70e12]:
+            - listitem [ref=f70e13]:
+              - link "首页" [ref=f70e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f70e15]:
+              - link "竞赛" [ref=f70e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f70e17]:
+              - link "实训" [ref=f70e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f70e19]:
+              - link "社区" [ref=f70e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f70e21]:
+              - link "数据集" [ref=f70e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f70e23]:
+              - link "活动" [ref=f70e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f70e25]
+            - listitem [ref=f70e27]:
+              - link "我要办赛" [ref=f70e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f70e29]:
+            - listitem [ref=f70e31] [cursor=pointer]: 中文
+            - listitem [ref=f70e33] [cursor=pointer]: 工作台
+            - listitem [ref=f70e34]:
+              - button "登录" [ref=f70e35] [cursor=pointer]
+              - button "注册" [ref=f70e36] [cursor=pointer]
+  - generic [ref=f70e38]:
+    - generic [ref=f70e39]:
+      - generic [ref=f70e41]:
+        - generic [ref=f70e42]:
+          - generic [ref=f70e43]: 经典赛
+          - generic [ref=f70e46]:
+            - heading "【首届】工业安全生产环境违规使用手机的识别" [level=2] [ref=f70e48]
+            - generic [ref=f70e49]: 中国计算机学会 & 大数据协同安全技术国家工程研究中心 & 360集团
+            - generic [ref=f70e56]:
+              - paragraph [ref=f70e58]:
+                - generic [ref=f70e59] [cursor=pointer]: 智能算法
+                - generic [ref=f70e60] [cursor=pointer]: 异常检测
+                - generic [ref=f70e61] [cursor=pointer]: 互联网
+              - generic [ref=f70e62]:
+                - strong [ref=f70e63]: 队伍 / 人数
+                - generic [ref=f70e64]: 755 / 811
+              - generic [ref=f70e65]:
+                - strong [ref=f70e66]: 奖励
+                - generic [ref=f70e67]: CCF会员名额&平台电子
+        - generic [ref=f70e73]:
+          - generic:
+            - generic [ref=f70e75] [cursor=pointer]: 开赛
+            - generic [ref=f70e76] [cursor=pointer]: 初赛 2022.06.06 ~ 2022.08.20
+            - generic [ref=f70e78] [cursor=pointer]: 结束
+      - generic [ref=f70e81]:
+        - generic [ref=f70e83]:
+          - generic [ref=f70e84]: 报名经典赛
+          - menubar [ref=f70e86]:
+            - menuitem "赛制规则" [ref=f70e87] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f70e88] [cursor=pointer]
+            - menuitem "排行榜" [ref=f70e89] [cursor=pointer]
+            - menuitem "交流讨论" [ref=f70e90] [cursor=pointer]
+            - menuitem "常见问题" [ref=f70e91] [cursor=pointer]
+        - generic [ref=f70e93]:
+          - generic [ref=f70e94]:
+            - list [ref=f70e97]:
+              - listitem "数据简介" [ref=f70e98]:
+                - link "数据简介" [ref=f70e99] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "数据说明" [ref=f70e100]:
+                - link "数据说明" [ref=f70e101] [cursor=pointer]:
+                  - /url: "#_4"
+              - listitem "提交要求" [ref=f70e102]:
+                - link "提交要求" [ref=f70e103] [cursor=pointer]:
+                  - /url: "#_19"
+              - listitem "提交示例" [ref=f70e104]:
+                - link "提交示例" [ref=f70e105] [cursor=pointer]:
+                  - /url: "#_32"
+              - listitem "评测标准" [ref=f70e106]:
+                - link "评测标准" [ref=f70e107] [cursor=pointer]:
+                  - /url: "#_51"
+            - generic [ref=f70e108]:
+              - generic [ref=f70e109]:
+                - generic [ref=f70e110]:
+                  - paragraph [ref=f70e111]: 2022/06/06 14:48:54 赛题数据
+                  - paragraph [ref=f70e112]:
+                    - generic [ref=f70e114]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f70e115]: 
+                    - text: "training_dataset - MD5: 32f7aa6529ae962b9b238e24565d24a7"
+                - generic [ref=f70e116]:
+                  - paragraph [ref=f70e117]: 2022/06/06 14:50:44 赛题数据
+                  - paragraph [ref=f70e118]:
+                    - generic [ref=f70e120]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f70e121]: 
+                    - text: "test_dataset - MD5: 4f7d8d688968f9f291c1ab114bec4b68"
+                - generic [ref=f70e122]:
+                  - paragraph [ref=f70e123]: 2022/06/06 14:54:06 提交样例
+                  - paragraph [ref=f70e124]:
+                    - generic [ref=f70e126]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f70e127]: 
+                    - text: "submit_example - MD5: f876828c92396b27428a24d87ba8d586"
+              - generic [ref=f70e129]:
+                - heading "数据简介" [level=4] [ref=f70e130]
+                - paragraph [ref=f70e131]: 训练集和测试集，有含手机或不含手机的图片。
+                - heading "数据说明" [level=4] [ref=f70e132]
+                - paragraph [ref=f70e133]:
+                  - strong [ref=f70e134]: train.zip：
+                  - text: 训练集图片，包含正例和反例数据。0_phone表示正例图片目录，1_no_phone表示反例图片目录，详细数据说明参考压缩包内的readme.txt文件
+                  - strong [ref=f70e135]: "test1.zip:"
+                  - text: 初赛A榜测试集，主要包含以下文件 1.images:测试集原图片 2.readme.txt 测试集说明文件
+                  - strong [ref=f70e136]: test2.zip：
+                  - text: 初赛B榜测试集，目录结构同test1。 对训练数据和预训练模型的说明： 1：禁止使用比赛数据以外的其他手机相关数据 2：可以使用预训练模型，预训练模型只能使用基于coco，ImageNet等公开数据集的预训练模型。
+                - heading "提交要求" [level=4] [ref=f70e137]
+                - paragraph [ref=f70e138]: 初赛A，B榜提交测试结果csv文件,csv文件提交格式如下 predict_result.csv
+                - code [ref=f70e141]: image_name,class_id yRjeNfUoIzhDQlvq6n1tiFd0Gr3MB2Sb.jpg,1 QPbpKEvtqY5GNnWf41ZVTljkihamzLU.jpg,0
+                - paragraph [ref=f70e142]: 1.第1列对应测试数据的样本图片名称，第2该图片对应的分类id，其中phone（0），no_phone(1) 2.文件名格式和内容格式不符合格式、测试样本条数不全的测试结果视作无效结果。
+                - heading "提交示例" [level=4] [ref=f70e143]
+                - table [ref=f70e144]:
+                  - rowgroup [ref=f70e145]:
+                    - row [ref=f70e146]:
+                      - columnheader "image_name" [ref=f70e147]
+                      - columnheader "class_id" [ref=f70e148]
+                  - rowgroup [ref=f70e149]:
+                    - row [ref=f70e150]:
+                      - cell "yRjeNfUoIzhDQlvq6n1tiFd0Gr3MB2Sb.jpg" [ref=f70e151]
+                      - cell "1" [ref=f70e152]
+                    - row [ref=f70e153]:
+                      - cell "JQPbpKEvtqY5GNnWf41ZVTljkihamzLU.jpg" [ref=f70e154]
+                      - cell "0" [ref=f70e155]
+                    - row [ref=f70e156]:
+                      - cell "5qzOcoIJuYUE0baWVTmX2KpRgHBsiC8L.jpg" [ref=f70e157]
+                      - cell "1" [ref=f70e158]
+                    - row [ref=f70e159]:
+                      - cell "TaPJ2sLQ9EdBt5nqxFgphcirj6fumIbR.jpg" [ref=f70e160]
+                      - cell "0" [ref=f70e161]
+                    - row [ref=f70e162]:
+                      - cell "kzxJUfHnRo1hSV0vs2TZAc9bIPeq8gy5.jpg" [ref=f70e163]
+                      - cell "1" [ref=f70e164]
+                    - row [ref=f70e165]:
+                      - cell "hmsuAMwbW7fB2vgKoSOtTCkLQNGx3Xay.jpg" [ref=f70e166]
+                      - cell "1" [ref=f70e167]
+                    - row [ref=f70e168]:
+                      - cell "dv8JClyRcoOHT5NubZzL3KIrh07kAG2q.jpg" [ref=f70e169]
+                      - cell "0" [ref=f70e170]
+                    - row [ref=f70e171]:
+                      - cell "NuSCgX7hTUEincvpzyBs98653jWPamJx.jpg" [ref=f70e172]
+                      - cell "1" [ref=f70e173]
+                    - row [ref=f70e174]:
+                      - cell "7GzFBeO3hogsQbPTdSEip6j0xNWZ1KDL.jpg" [ref=f70e175]
+                      - cell "1" [ref=f70e176]
+                    - row [ref=f70e177]:
+                      - cell "gOaFowlzj6TsQkHqudUJcMtvIGNh5m4b.jpg" [ref=f70e178]
+                      - cell "1" [ref=f70e179]
+                    - row [ref=f70e180]:
+                      - cell "JTL8fkeYpEFCuwVnj0SaH4t2dMKDRZBv.jpg" [ref=f70e181]
+                      - cell "1" [ref=f70e182]
+                    - row [ref=f70e183]:
+                      - cell "uATWlzdpFne8trID6EiJyo2ZMPSgmQ3R.jpg" [ref=f70e184]
+                      - cell "0" [ref=f70e185]
+                    - row [ref=f70e186]:
+                      - cell "UTyDlj8MhBNWkpZFw2exXuO9vzscKGiY.jpg" [ref=f70e187]
+                      - cell "1" [ref=f70e188]
+                - heading "评测标准" [level=4] [ref=f70e189]
+                - paragraph [ref=f70e190]: 精度说明： TP：正例预测正确的个数 FP：负例预测错误的个数 TN：负例预测正确的个数 FN：正例预测错误的个数 精确率：Precision=TP/(TP+FP) 召回率：Recall=TP/(TP+FN) F1 score：F1=2 * Precision * Recall/(Precision+Recall) 评估玩手机类F1 score 和非玩手机类F1 score,按照一定权重进行综合计算，计算公式如下 F1 score = 0.6 * phone_f1_score + 0.4 * no_phone_f1_score 按照分数进行排序。 考虑到模型会在边缘设备端应用的适用性，所以参赛团队在做算法选择时要综合考虑模型的资源占用和推理耗时，模型大小的上限不能超过300MB，平均推理耗时不能超过700ms。最终模型大小和推理耗时会做为决赛成绩的加分项决定最终排名。当出现参赛团队得分一致，我们会采用相同真实环境进行测试，模型参数越少，模型预测耗时越短者取胜。
+          - text: 
+    - text:   
+  - contentinfo [ref=f70e191]:
+    - generic [ref=f70e192]:
+      - generic [ref=f70e193]:
+        - generic [ref=f70e194]:
+          - generic [ref=f70e195]: 产品与服务
+          - link "案例学习" [ref=f70e197] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f70e199] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f70e201] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f70e203] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f70e204]:
+          - generic [ref=f70e205]: 关于我们
+          - link "关于DF" [ref=f70e207] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f70e209] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f70e211] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f70e213] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f70e214]:
+          - generic [ref=f70e215]: 商务合作
+          - generic [ref=f70e216]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f70e218] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f70e219]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f70e220]: 办赛咨询微信
+        - generic [ref=f70e223]: 官方公众号
+        - generic [ref=f70e226]: 选手交流群
+        - generic [ref=f70e229]:
+          - link "我要办赛" [ref=f70e230] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f70e232] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f70e234]:
+        - generic [ref=f70e235]: 合作伙伴
+        - list [ref=f70e236]:
+          - listitem [ref=f70e237]:
+            - generic [ref=f70e238]: 中国计算机学会
+            - generic [ref=f70e239]: OPPO
+          - listitem [ref=f70e240]:
+            - generic [ref=f70e241]: 北京市经信局
+            - generic [ref=f70e242]: 华为
+          - listitem [ref=f70e243]:
+            - generic [ref=f70e244]: 国家电投
+            - generic [ref=f70e245]: 蚂蚁金服
+          - listitem [ref=f70e246]:
+            - generic [ref=f70e247]: 国家电网
+            - generic [ref=f70e248]: 腾讯
+          - listitem [ref=f70e249]:
+            - generic [ref=f70e250]: 中国气象局
+            - generic [ref=f70e251]: 京东
+          - listitem [ref=f70e252]:
+            - generic [ref=f70e253]: 航天科工集团
+            - generic [ref=f70e254]: 平安产险
+          - listitem [ref=f70e255]:
+            - generic [ref=f70e256]: 鹏城实验室
+            - generic [ref=f70e257]: 清华大学
+          - listitem [ref=f70e258]:
+            - generic [ref=f70e259]: 兴业银行
+            - generic [ref=f70e260]: 中国人民大学
+          - listitem [ref=f70e261]:
+            - generic [ref=f70e262]: 建设银行
+            - generic [ref=f70e263]: 北京科技大学
+          - listitem [ref=f70e264]:
+            - generic [ref=f70e265]: 中原银行
+            - generic [ref=f70e266]: 闽江学院
+      - generic [ref=f70e267]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f70e268] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f70e269] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f70e271]:
+    - listitem [ref=f70e272] [cursor=pointer]:
+      - generic [ref=f70e274]:
+        - generic [ref=f70e275]: 
+        - generic [ref=f70e276]: 关注我们
+    - listitem [ref=f70e277] [cursor=pointer]:
+      - generic [ref=f70e279]:
+        - generic [ref=f70e280]: 
+        - generic [ref=f70e281]: 联系我们
+    - listitem [ref=f70e282] [cursor=pointer]:
+      - link " 意见反馈" [ref=f70e283]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f70e284]: 
+        - generic [ref=f70e285]: 意见反馈
+    - listitem: 

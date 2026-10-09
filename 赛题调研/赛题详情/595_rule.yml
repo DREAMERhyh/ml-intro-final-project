@@ -1,0 +1,278 @@
+- generic [ref=f61e4]:
+  - banner [ref=f61e6]:
+    - navigation [ref=f61e7]:
+      - generic [ref=f61e8]:
+        - link [ref=f61e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f61e12]:
+            - listitem [ref=f61e13]:
+              - link "首页" [ref=f61e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f61e15]:
+              - link "竞赛" [ref=f61e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f61e17]:
+              - link "实训" [ref=f61e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f61e19]:
+              - link "社区" [ref=f61e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f61e21]:
+              - link "数据集" [ref=f61e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f61e23]:
+              - link "活动" [ref=f61e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f61e25]
+            - listitem [ref=f61e27]:
+              - link "我要办赛" [ref=f61e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f61e29]:
+            - listitem [ref=f61e31] [cursor=pointer]: 中文
+            - listitem [ref=f61e33] [cursor=pointer]: 工作台
+            - listitem [ref=f61e34]:
+              - button "登录" [ref=f61e35] [cursor=pointer]
+              - button "注册" [ref=f61e36] [cursor=pointer]
+  - generic [ref=f61e38]:
+    - generic [ref=f61e39]:
+      - generic [ref=f61e41]:
+        - generic [ref=f61e42]:
+          - generic [ref=f61e43]: 经典赛
+          - generic [ref=f61e46]:
+            - heading "大数据平台安全事件检测与分类识别" [level=2] [ref=f61e48]
+            - generic [ref=f61e49]: 中国计算机学会 & 大数据协同安全技术国家工程研究中心 & 北京科技大学网络空间安全与大数据智能应用实验室
+            - generic [ref=f61e56]:
+              - paragraph [ref=f61e58]:
+                - generic [ref=f61e59] [cursor=pointer]: 智能算法
+                - generic [ref=f61e60] [cursor=pointer]: 文本分类
+                - generic [ref=f61e61] [cursor=pointer]: 大数据
+                - generic [ref=f61e62] [cursor=pointer]: 互联网
+                - generic [ref=f61e63] [cursor=pointer]: 安全
+              - generic [ref=f61e64]:
+                - strong [ref=f61e65]: 队伍 / 人数
+                - generic [ref=f61e66]: 503 / 542
+              - generic [ref=f61e67]:
+                - strong [ref=f61e68]: 奖金
+                - generic [ref=f61e69]: ￥80,000
+        - generic [ref=f61e78]:
+          - generic:
+            - generic [ref=f61e80] [cursor=pointer]: 开赛
+            - generic [ref=f61e81] [cursor=pointer]: 初赛 2022.08.20 ~ 2022.09.30
+            - generic [ref=f61e83] [cursor=pointer]: 复赛 2022.10.01 ~ 2022.10.16
+            - generic [ref=f61e85] [cursor=pointer]: 结束
+      - generic [ref=f61e88]:
+        - generic [ref=f61e90]:
+          - generic [ref=f61e91]: 报名经典赛
+          - menubar [ref=f61e93]:
+            - menuitem "赛制规则" [ref=f61e94] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f61e95] [cursor=pointer]
+            - menuitem "排行榜" [ref=f61e96] [cursor=pointer]
+            - menuitem "交流讨论" [ref=f61e97] [cursor=pointer]
+            - menuitem "常见问题" [ref=f61e98] [cursor=pointer]
+            - menuitem "邀请有礼" [ref=f61e99] [cursor=pointer]
+        - generic [ref=f61e103]:
+          - list [ref=f61e106]:
+            - listitem "大赛背景" [ref=f61e107]:
+              - link "大赛背景" [ref=f61e108] [cursor=pointer]:
+                - /url: "#_0"
+            - listitem "赛题介绍" [ref=f61e109]:
+              - link "赛题介绍" [ref=f61e110] [cursor=pointer]:
+                - /url: "#_9"
+            - listitem "本赛题赛程及规则" [ref=f61e111]:
+              - link "本赛题赛程及规则" [ref=f61e112] [cursor=pointer]:
+                - /url: "#_34"
+            - listitem "奖池奖项" [ref=f61e113]:
+              - link "奖池奖项" [ref=f61e114] [cursor=pointer]:
+                - /url: "#_53"
+            - listitem "参赛交流" [ref=f61e115]:
+              - link "参赛交流" [ref=f61e116] [cursor=pointer]:
+                - /url: "#_63"
+            - listitem "参赛规则" [ref=f61e117]:
+              - link "参赛规则" [ref=f61e118] [cursor=pointer]:
+                - /url: "#_67"
+          - generic [ref=f61e121]:
+            - heading "大赛背景" [level=4] [ref=f61e122]
+            - paragraph [ref=f61e123]: CCF大数据与计算智能大赛（CCF Big Data & Computing Intelligence Contest，简称CCF BDCI）由中国计算机学会于2013年创办，迄今已成功举办九届，累计吸引全球1500余所高校、1800家企事业单位及80余所科研机构的15万余人参与，已成为中国大数据与人工智能领域最具影响力的活动之一，是中国大数据综合赛事第一品牌。 数字化时代，网络安全、数据安全体现在个人工作生活、企业运营周转、社会常态运行等方方面面中，“大安全”问题日益凸显。数字安全的虚拟性、多变性和复杂性为守护时代安全带来了更大的挑战和风险。为应对安全领域中的真实风险与问题，发挥数据、智能、网络三大基本要素的价值作用，群策群力，革故鼎新，中国计算机学会大数据与计算智能大赛（CCF BDCI）组委会、大数据协同安全技术国家工程研究中心再度联手开设大安全领域的专题赛道——“CCF大数据与计算智能大赛·第二届数字安全公开赛”。赛道依旧以“悬赏未来安全最优解”为主题，提出软件安全、工业互联网安全、数据安全和网络安全等数字化场景中的新型风险问题，设置更丰富的数据算法赛题，促进安全数据开源共享，广邀各路英雄揭榜挂帅，探索应对“大安全”风险的最优解！ 大赛所产生的公开数据集、优秀解题思路、相关学术成果将同步沉淀在安全大脑国家新一代人工智能开放创新平台上。
+            - paragraph [ref=f61e124]: “CCF BDCI大数据与计算智能大赛·【首届】数字安全公开赛”回顾： 历时103天，集结1604支战队，覆盖全国31个省级行政地区200+高校，见证3759次算法模型提交，沉淀数据9w+，15支战队入围决赛，方案反哺业务一线，呈现出典型的学科融合与产业融合特点。
+            - heading "赛题介绍" [level=4] [ref=f61e125]
+            - paragraph [ref=f61e126]:
+              - strong [ref=f61e127]: 赛题名称
+              - text: ： 大数据平台安全事件检测与分类识别
+            - paragraph [ref=f61e128]:
+              - strong [ref=f61e129]: 赛程规划
+              - text: ： 参赛报名：2022年8月20日（10点）-9月26日（24点） 线上初赛：2022年8月27日（10点）-9月29日（24点） 线上复赛：2022年10月1日（10点）-10月16日（24点） 复现提交：2022年10月23日（16点前） 代码审核：2022年10月24日-2022年11月2日 公布晋级：2022年11月3日-2022年11月6日 决赛答辩：2022年11月（暂定）
+            - paragraph [ref=f61e130]:
+              - strong [ref=f61e131]: 赛题背景
+              - text: ： 大数据平台由于管理复杂、安全机制不健全导致平台上的大数据面临相当大的安全风险。近年来SQL注入攻击、差分攻击、重标识攻击、数据删除、数据泄露、加密勒索攻击等多种安全威胁，导致的数据泄露、滥用或不可用等数据安全事件不断涌现。 针对数据安全问题，日志审计分析是一种非常有效的风险应对手段，基于大数据平台日志、安全设备日志和平台网络流量等多源异构数据进行分析，可有效实现攻击行为的发现或预测，并进行溯源，保护企业或组织内部数据安全。
+            - paragraph [ref=f61e132]:
+              - strong [ref=f61e133]: 赛题任务
+              - text: ： 根据赛题提供的
+              - strong [ref=f61e134]: 无标签
+              - text: 大数据平台日志数据，参赛队利用机器学习、深度学习，UEBA等人工智能方法，构建系统用户使用大数据平台的行为基线和数据安全事件识别及分类模型。 （1）本赛题初赛任务中，参赛团队将设计算法对大数据平台日志正常行为和数据安全事件进行分类。 （2）本赛题复赛任务中，参赛团队将进一步设计算法对大数据平台日志正常行为和六类安全事件（SQL注入攻击、差分攻击、重标识攻击、数据删除、数据泄露、加密勒索攻击）进行分类。
+            - heading "本赛题赛程及规则" [level=4] [ref=f61e135]
+            - paragraph [ref=f61e136]:
+              - strong [ref=f61e137]: 初赛：
+              - text: 初赛阶段，参赛队伍每日最多在竞赛平台提交2次初赛数据集的输出结果，各队伍作品由队长进行统一提交，测评系统自动评测得分。初赛排行榜始终展示各队伍的最高成绩，排名前40的队伍将会复权进入复赛阶段。 初赛阶段： 2022年8月27日（10点）-9月29日（24点）
+            - paragraph [ref=f61e138]:
+              - strong [ref=f61e139]: 复赛：
+              - text: 复赛阶段，参赛队伍每日最多在竞赛平台提交2 次复赛数据集的输出结果，各参赛团队作品由队长进行统一提交，测评系统自动评测得分，最终成绩以复赛阶段最高一次提交成绩为准。最终选择复赛评测得分前10名进入复现、决赛资格审核。 复赛阶段： 2022年10月1日（10点）-10月16日（24点）
+            - paragraph [ref=f61e140]:
+              - strong [ref=f61e141]: 入围决赛资格审核（代码复现）：
+              - text: 复赛最终排名前10支名参赛团队于2022年10月23日16点前提交作品复现资料，包括说明文档、代码两部分，其中代码以docker镜像方式进行提交包含训练过程和预测过程，复现完整运行时间不超过48小时（参考NVIDIA v100 * 1配置）。 资格审核阶段会对参赛队伍提交的作品进行代码复现、得分验证、性能测试，模型大小审核。参赛团队需保证代码复现结果与复赛 成绩的一致性，允许参赛团队代码复现结果在不影响排名的前提下有适量波动，如果出现复现成绩排名下降情况，最终排名以代码复现结果为准；我们会采用相同真实环境进行测试，模型大小和性能在同一标准范围内按照评测得分进行排名。当出现模型大小和性能超出标准要求范围则降档排名。当参赛团队评测得分一致，模型参数越少，模型预测耗时越短者取胜。
+            - paragraph [ref=f61e142]:
+              - strong [ref=f61e143]: 决赛答辩：
+              - text: 参赛团队需在决赛前一周提交参赛项目答辩PPT。包括：团队简介、算法实现详情、技术架构等内容。 决赛答辩中，评审专家将根据答辩作品的创新性、可用性等进行打分；最终成绩将综合考虑初复赛成绩、创新性、可用性等方面确定最终排名，最终成绩 = 初赛成绩 * 30% + 复赛成绩 * 50% + 决赛成绩 * 20%。
+            - heading "奖池奖项" [level=4] [ref=f61e144]
+            - paragraph [ref=f61e145]:
+              - strong [ref=f61e146]: 奖金特指本赛题
+            - table [ref=f61e147]:
+              - rowgroup [ref=f61e148]:
+                - row [ref=f61e149]:
+                  - columnheader "奖项" [ref=f61e150]
+                  - columnheader "数量" [ref=f61e151]
+                  - columnheader "奖金（¥）" [ref=f61e152]
+              - rowgroup [ref=f61e153]:
+                - row [ref=f61e154]:
+                  - cell "一等奖" [ref=f61e155]
+                  - cell "本赛题1支团队" [ref=f61e156]
+                  - cell "每支队伍￥50,000.00元" [ref=f61e157]
+                - row [ref=f61e158]:
+                  - cell "二等奖" [ref=f61e159]
+                  - cell "本赛题2支团队" [ref=f61e160]
+                  - cell "每支队伍￥10,000.00元" [ref=f61e161]
+                - row [ref=f61e162]:
+                  - cell "三等奖" [ref=f61e163]
+                  - cell "本赛题2支团队" [ref=f61e164]
+                  - cell "每支队伍￥5,000.00元" [ref=f61e165]
+            - heading "参赛交流" [level=4] [ref=f61e166]
+            - paragraph [ref=f61e167]:
+              - img "DF运营小姐姐.jpg" [ref=f61e168]
+              - text: 请添加DF运营微信，通过好友后直接私信回复工作人员“595”三位数字，即可直接邀请你进群。
+            - heading "参赛规则" [level=4] [ref=f61e169]
+            - paragraph [ref=f61e170]:
+              - strong [ref=f61e171]: 【大赛规则】
+              - text: ●
+              - strong [ref=f61e172]: 参赛人群
+              - text: ：大赛面向社会各界开放不限年龄、国籍等，高校人员、科研院所人员、企业从业人员均可登录官网报名参赛。为确保比赛公平公正，出题单位，直接或间接参与赛题策划、制作、测评、评审的个人或团队不得参赛。 ●
+              - strong [ref=f61e173]: 报名要求
+              - text: ：参赛者以团队（1-5人）为单位进行报名（
+              - strong [ref=f61e174]: “参赛团队”
+              - text: ），同一赛题内，选手不可同时加入两支或以上参赛队伍，但可同时报名参加多个赛题的比赛。报名时所有团队成员需提供个人基本信息，并通过实名认证，大赛组委会将严格保护参赛者个人信息；比赛开始后组队信息不可修改。 ●
+              - strong [ref=f61e175]: 作品提交
+              - text: ：初赛期间，线上测评系统将对参赛团队提交的结果进行自动评测，最终成绩以初赛最后一次提交（或最高）成绩为准（详见各赛题具体规则）。参赛作品必须保证原创性，不违反任何中华人民共和国有关法律法规，不侵犯任何第三方知识产权或其他权利。大赛决赛获奖名单将在相关网站公示1个月，如有证据表明参赛团队提交的参赛作品非原创、侵犯任何第三方知识产权或其他权利、虚假提交报名信息、提交非由参赛团队创作的作品或在参赛期间有其他违法或违规行为的，大赛组委会将取消相关参赛者比赛资格与成绩，并且列入大赛组委会参赛者黑名单，视情节严重程度在一定期限内禁止参赛者参加由大赛组委会举办的一切赛事。如涉及违法、犯罪的，将移交相关部门处理。 ●
+              - strong [ref=f61e176]: 获奖条件
+              - text: ：参赛者应当详细阅读每道赛题的晋级规定，若出现参赛团队主动弃赛情况（大赛组委会按照参赛团队注册时提供的联系方式连续三天未能取得联系，或该参赛团队主动向大赛组委会提出弃赛），获奖名单递补。参赛团队须自行检查提交作品的正确性，确认无误后再进行提交，一旦提交不得更改和调整，并需进一步配合大赛组委会对比赛作品的有效性与真实性进行验证（提交代码、模型），如经评审发现作品有效性或真实性无法查验，组委会有权依次递补晋级或获奖团队。 ●
+              - strong [ref=f61e177]: 公平竞技
+              - text: ：禁止参赛团队在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等非正常途径与手段提高成绩排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，一经发现大赛组委会有权按照前述第3条处理。 ●
+              - strong [ref=f61e178]: 组织声明
+              - text: ：大赛组委会保留对比赛规则进行调整修改的权利、对比赛作弊行为的判定权利和处置权利、对影响组织及公平性的参赛团队的收回或拒绝授予奖项的权利； ●
+              - strong [ref=f61e179]: 竞赛资料
+              - text: ：赛事平台提供的任何资料（
+              - strong [ref=f61e180]: “竞赛资料”
+              - text: ）仅限参赛者用于指定赛题的模型训练，参赛团队不得直接或间接将竞赛资料对外宣传、公开、披露、泄露、或者用于任何商业或非商业用途。否则一经查实，大赛组委会有权按照前述第3条处理。 ●
+              - strong [ref=f61e181]: 知识产权：由于参赛作品(包含但不限于算法、模型等)基于出题单位提供的要求、数据而生产，参赛作品的知识产权（包括但不限于著作权、专利、商标权、商业秘密等）归大赛组委会和参赛者共有。作为共有方，大赛组委会和参赛者可无条件无限制使用（包括授权大赛组委会成员单位或其他第三方使用，但不包括一切商用目的的使用，下同）参赛作品并进行后续开发，均可将参赛作品、比赛信息、参赛团队信息用于宣传品、相关出版物、制定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目；如因法律或法院判决知识产权仅归参赛者所有，参赛者同意免费授权大赛组委会无条件无限制使用其参赛作品的知识产权，即不限制使用方式、产品、渠道等，且授权期间为自参赛作品相关知识产权产生之日至其法定保护期间届满之日。
+              - text: ●
+              - strong [ref=f61e182]: 团队信息
+              - text: ：参赛者在此不可撤销地无偿授权大赛组委会使用参赛者的相关信息，可用于宣传品、相关出版物、指定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目。 ●
+              - strong [ref=f61e183]: 作品优先合作
+              - text: ：大赛组委会指定的第三方可优先就参赛作品的投资、后续开发、报酬支付及其他商务合作展开沟通并签署相关合作协议。 ●
+              - strong [ref=f61e184]: 通知沟通
+              - text: ：大赛组委会将通过参赛团队预留的联系方式邀请参赛团队参与线下分享、颁奖典礼等活动。若参赛团队在上述相关通知发出后3日内未答复则视为自动放弃相应机会，大赛组委会有权顺位递补其他参赛团队。
+              - strong [ref=f61e185]: 【权责说明】
+              - text: ● 大赛组委会保留对比赛规则进行调整修改的权利，并拥有对大赛规则的最终解释权； ● 大赛组委会拥有比赛作弊行为的判定权利和处置权利； ● 大赛组委会保留修改比赛作品提交截止日期、答辩日期和颁奖日期的权利，大赛组委会有权在特殊条件下暂停或终止比赛； ● 若出现不可控因素，大赛组委会保留调整比赛各阶段入选团队数量以及奖项设置的权利； ● 对影响比赛组织及比赛公平性的参赛团队，大赛组委会保留收回或拒绝授予其奖项的权利； ● 若因故出现数据更新、评审代码更新、作弊检查等原因，大赛组委会有权对参赛结果进行重新测评并更新排行榜。 ●
+              - strong [ref=f61e186]: 参赛者保证其所提交给赛事平台的任何及全部资料均不不会侵犯任何第三方的知识产权，包括但不限于著作权、商标权、专利、商业秘密等。否则，如给赛事平台或出题单位造成任何损失的，参赛者应赔偿给赛事平台及出题单位造成的全部损失。
+              - text: ●
+              - strong [ref=f61e187]: 参赛者确认知悉并同意，其以参赛团队成员身份参加比赛的，获奖团队奖励将归参赛团队共有。如因前述奖励，参赛者之间产生争议的，应自行协商解决，与赛事平台及出题单位无关。
+    - text:   
+  - contentinfo [ref=f61e188]:
+    - generic [ref=f61e189]:
+      - generic [ref=f61e190]:
+        - generic [ref=f61e191]:
+          - generic [ref=f61e192]: 产品与服务
+          - link "案例学习" [ref=f61e194] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f61e196] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f61e198] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f61e200] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f61e201]:
+          - generic [ref=f61e202]: 关于我们
+          - link "关于DF" [ref=f61e204] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f61e206] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f61e208] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f61e210] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f61e211]:
+          - generic [ref=f61e212]: 商务合作
+          - generic [ref=f61e213]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f61e215] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f61e216]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f61e217]: 办赛咨询微信
+        - generic [ref=f61e220]: 官方公众号
+        - generic [ref=f61e223]: 选手交流群
+        - generic [ref=f61e226]:
+          - link "我要办赛" [ref=f61e227] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f61e229] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f61e231]:
+        - generic [ref=f61e232]: 合作伙伴
+        - list [ref=f61e233]:
+          - listitem [ref=f61e234]:
+            - generic [ref=f61e235]: 中国计算机学会
+            - generic [ref=f61e236]: OPPO
+          - listitem [ref=f61e237]:
+            - generic [ref=f61e238]: 北京市经信局
+            - generic [ref=f61e239]: 华为
+          - listitem [ref=f61e240]:
+            - generic [ref=f61e241]: 国家电投
+            - generic [ref=f61e242]: 蚂蚁金服
+          - listitem [ref=f61e243]:
+            - generic [ref=f61e244]: 国家电网
+            - generic [ref=f61e245]: 腾讯
+          - listitem [ref=f61e246]:
+            - generic [ref=f61e247]: 中国气象局
+            - generic [ref=f61e248]: 京东
+          - listitem [ref=f61e249]:
+            - generic [ref=f61e250]: 航天科工集团
+            - generic [ref=f61e251]: 平安产险
+          - listitem [ref=f61e252]:
+            - generic [ref=f61e253]: 鹏城实验室
+            - generic [ref=f61e254]: 清华大学
+          - listitem [ref=f61e255]:
+            - generic [ref=f61e256]: 兴业银行
+            - generic [ref=f61e257]: 中国人民大学
+          - listitem [ref=f61e258]:
+            - generic [ref=f61e259]: 建设银行
+            - generic [ref=f61e260]: 北京科技大学
+          - listitem [ref=f61e261]:
+            - generic [ref=f61e262]: 中原银行
+            - generic [ref=f61e263]: 闽江学院
+      - generic [ref=f61e264]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f61e265] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f61e266] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f61e268]:
+    - listitem [ref=f61e269] [cursor=pointer]:
+      - generic [ref=f61e271]:
+        - generic [ref=f61e272]: 
+        - generic [ref=f61e273]: 关注我们
+    - listitem [ref=f61e274] [cursor=pointer]:
+      - generic [ref=f61e276]:
+        - generic [ref=f61e277]: 
+        - generic [ref=f61e278]: 联系我们
+    - listitem [ref=f61e279] [cursor=pointer]:
+      - link " 意见反馈" [ref=f61e280]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f61e281]: 
+        - generic [ref=f61e282]: 意见反馈
+    - listitem: 

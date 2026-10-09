@@ -1,0 +1,236 @@
+- generic [ref=f76e4]:
+  - banner [ref=f76e6]:
+    - navigation [ref=f76e7]:
+      - generic [ref=f76e8]:
+        - link [ref=f76e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f76e12]:
+            - listitem [ref=f76e13]:
+              - link "首页" [ref=f76e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f76e15]:
+              - link "竞赛" [ref=f76e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f76e17]:
+              - link "实训" [ref=f76e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f76e19]:
+              - link "社区" [ref=f76e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f76e21]:
+              - link "数据集" [ref=f76e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f76e23]:
+              - link "活动" [ref=f76e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f76e25]
+            - listitem [ref=f76e27]:
+              - link "我要办赛" [ref=f76e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f76e29]:
+            - listitem [ref=f76e31] [cursor=pointer]: 中文
+            - listitem [ref=f76e33] [cursor=pointer]: 工作台
+            - listitem [ref=f76e34]:
+              - button "登录" [ref=f76e35] [cursor=pointer]
+              - button "注册" [ref=f76e36] [cursor=pointer]
+  - generic [ref=f76e38]:
+    - generic [ref=f76e39]:
+      - generic [ref=f76e41]:
+        - generic [ref=f76e42]:
+          - generic [ref=f76e43]: 经典赛
+          - generic [ref=f76e46]:
+            - heading "中文命名实体识别算法鲁棒性评测" [level=2] [ref=f76e48]
+            - generic [ref=f76e49]: 中国计算机学会 & 中国中文信息学会 & 复旦大学 & TextFlint
+            - generic [ref=f76e56]:
+              - paragraph [ref=f76e58]:
+                - generic [ref=f76e59] [cursor=pointer]: 智能算法
+                - generic [ref=f76e60] [cursor=pointer]: 文本预处理
+                - generic [ref=f76e61] [cursor=pointer]: 互联网
+              - generic [ref=f76e62]:
+                - strong [ref=f76e63]: 队伍 / 人数
+                - generic [ref=f76e64]: 586 / 641
+              - generic [ref=f76e65]:
+                - strong [ref=f76e66]: 奖金
+                - generic [ref=f76e67]: ￥25,000
+        - generic [ref=f76e75]:
+          - generic:
+            - generic [ref=f76e77] [cursor=pointer]: 开赛
+            - generic [ref=f76e78] [cursor=pointer]: 初赛 2021.07.19 ~ 2021.09.24
+            - generic [ref=f76e80] [cursor=pointer]: A 榜
+            - generic [ref=f76e82] [cursor=pointer]: B 榜
+            - generic [ref=f76e84] [cursor=pointer]: 结束
+      - generic [ref=f76e87]:
+        - generic [ref=f76e89]:
+          - generic [ref=f76e90]: 报名经典赛
+          - menubar [ref=f76e92]:
+            - menuitem "赛制规则" [ref=f76e93] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f76e94] [cursor=pointer]
+            - menuitem "排行榜" [ref=f76e95] [cursor=pointer]
+            - menuitem "交流讨论" [ref=f76e96] [cursor=pointer]
+            - menuitem "常见问题" [ref=f76e97] [cursor=pointer]
+        - generic [ref=f76e99]:
+          - generic [ref=f76e100]:
+            - list [ref=f76e103]:
+              - listitem "数据简介" [ref=f76e104]:
+                - link "数据简介" [ref=f76e105] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "数据说明" [ref=f76e106]:
+                - link "数据说明" [ref=f76e107] [cursor=pointer]:
+                  - /url: "#_19"
+              - listitem "提交示例" [ref=f76e108]:
+                - link "提交示例" [ref=f76e109] [cursor=pointer]:
+                  - /url: "#_31"
+              - listitem "评测标准" [ref=f76e110]:
+                - link "评测标准" [ref=f76e111] [cursor=pointer]:
+                  - /url: "#_46"
+            - generic [ref=f76e112]:
+              - generic [ref=f76e113]:
+                - generic [ref=f76e114]:
+                  - paragraph [ref=f76e115]: 2021/07/19 12:25:23 赛题数据
+                  - paragraph [ref=f76e116]:
+                    - generic [ref=f76e118]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f76e119]: 
+                    - text: "测试集 - MD5: 9C66923A71890FFD2C148116EE8D7FE6"
+                - generic [ref=f76e120]:
+                  - paragraph [ref=f76e121]: 2021/07/19 12:25:56 赛题数据
+                  - paragraph [ref=f76e122]:
+                    - generic [ref=f76e124]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f76e125]: 
+                    - text: "训练集 - MD5: 4C2949A7C7BA5653613CAD93469D36B1"
+                - generic [ref=f76e126]:
+                  - paragraph [ref=f76e127]: 2021/07/19 12:26:32 提交样例
+                  - paragraph [ref=f76e128]:
+                    - generic [ref=f76e130]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f76e131]: 
+                    - text: "提交样例 - MD5: DA8DF5757AB54C7ACD4DB78FBA4C2CAF"
+              - generic [ref=f76e133]:
+                - heading "数据简介" [level=4] [ref=f76e134]
+                - paragraph [ref=f76e135]: 数据集采用OntoNotes 4.0 数据集 (Weischedel et al., 2011)，数据集未分词，标签为(B,M,E,S)-(PER,LOC,ORG,GPE)的组合。评测所用的验证集和测试集中部分句子由鲁棒性验证工具 TextFlint 产生，共有11种变形方式：
+                - code [ref=f76e138]: 在句中随机加入标点符号，两阶段均使用； 对句中任意单词做同义词替换，两阶段均使用； 对句中任意单词做反义词替换，两阶段均使用； 将句中可缩写的词语替换为缩写词，两阶段均使用； 将句中数字随机变为其他数值，两阶段均使用； 在句中随机插入语义无关的句子，两阶段均使用； 将句中部分汉字换为同音字，仅第二阶段使用； 在句中合适位置插入副词，仅第二阶段使用； 将句中实体换为同类型的、出现频率较低的实体，仅第二阶段使用； 将句中实体换为交叉类型词（如将渥太华ORG换为华盛顿ORG&PER），仅第二阶段使用； 将句中实体换为训练集中不曾出现过的实体，仅第二阶段使用。
+                - heading "数据说明" [level=4] [ref=f76e139]
+                - paragraph [ref=f76e140]: 数据集包含4个文件，依次为：
+                - table [ref=f76e141]:
+                  - rowgroup [ref=f76e142]:
+                    - row [ref=f76e143]:
+                      - columnheader "文件类别" [ref=f76e144]
+                      - columnheader "文件名" [ref=f76e145]
+                      - columnheader "文件内容" [ref=f76e146]
+                  - rowgroup [ref=f76e147]:
+                    - row [ref=f76e148]:
+                      - cell "训练集" [ref=f76e149]
+                      - cell "char_ner_train.csv" [ref=f76e150]
+                      - cell "字符，NER标签" [ref=f76e151]
+                    - row [ref=f76e152]:
+                      - cell "测试集" [ref=f76e153]
+                      - cell "evaluation_public.csv" [ref=f76e154]
+                      - cell "序号，字符" [ref=f76e155]
+                    - row [ref=f76e156]:
+                      - cell "提交示例" [ref=f76e157]
+                      - cell "example.csv" [ref=f76e158]
+                      - cell "序号，NER标签" [ref=f76e159]
+                - paragraph [ref=f76e160]: 在训练集中，首行为[character, tag]，其后每个字或标点占一行，每行内为字符及对应NER标签，以逗号分隔，两句之间以空行分隔。 在测试集中，首行为[id, character]，其后每个字或标点占一行，每行内为序号及对应字符，以逗号分隔，两句之间以空行分隔。
+                - heading "提交示例" [level=4] [ref=f76e161]
+                - paragraph [ref=f76e162]: 按行输出各字符预测结果，输出文件编码为 “UTF8”、分隔符为英文半角逗号“,”的标准 csv 格式文件，包含id以及tag字段。 首行为[id, tag]，其后每行两列，分别为序号和对应NER标签，亦即将原evaluation_public.csv文件中第二列换成对应的NER标签。 样例：
+                - code [ref=f76e165]: id, tag …… 126,O 127,O 128,B-ORG ……
+                - heading "评测标准" [level=4] [ref=f76e166]
+                - paragraph [ref=f76e167]:
+                  - text: 本赛题采用Macro-F1值进行评价。详细评分算法如下：
+                  - img "公式上传1.png" [ref=f76e168]
+                  - text: 其中，TP是真阳性，FP是假阳性，FN是假阴性。 首先对(PER,LOC,ORG,GPE)中的每一类实体求得该类的F1值，再对所有的F1值求平均，即得到Macro-F1值。 注意：请不要使用OntoNotes 4.0数据集的验证集和测试集进行训练，主办方最终会根据提交的代码重新在训练集上验证作为真实成绩。
+          - text: 
+    - text:   
+  - contentinfo [ref=f76e169]:
+    - generic [ref=f76e170]:
+      - generic [ref=f76e171]:
+        - generic [ref=f76e172]:
+          - generic [ref=f76e173]: 产品与服务
+          - link "案例学习" [ref=f76e175] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f76e177] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f76e179] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f76e181] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f76e182]:
+          - generic [ref=f76e183]: 关于我们
+          - link "关于DF" [ref=f76e185] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f76e187] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f76e189] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f76e191] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f76e192]:
+          - generic [ref=f76e193]: 商务合作
+          - generic [ref=f76e194]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f76e196] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f76e197]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f76e198]: 办赛咨询微信
+        - generic [ref=f76e201]: 官方公众号
+        - generic [ref=f76e204]: 选手交流群
+        - generic [ref=f76e207]:
+          - link "我要办赛" [ref=f76e208] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f76e210] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f76e212]:
+        - generic [ref=f76e213]: 合作伙伴
+        - list [ref=f76e214]:
+          - listitem [ref=f76e215]:
+            - generic [ref=f76e216]: 中国计算机学会
+            - generic [ref=f76e217]: OPPO
+          - listitem [ref=f76e218]:
+            - generic [ref=f76e219]: 北京市经信局
+            - generic [ref=f76e220]: 华为
+          - listitem [ref=f76e221]:
+            - generic [ref=f76e222]: 国家电投
+            - generic [ref=f76e223]: 蚂蚁金服
+          - listitem [ref=f76e224]:
+            - generic [ref=f76e225]: 国家电网
+            - generic [ref=f76e226]: 腾讯
+          - listitem [ref=f76e227]:
+            - generic [ref=f76e228]: 中国气象局
+            - generic [ref=f76e229]: 京东
+          - listitem [ref=f76e230]:
+            - generic [ref=f76e231]: 航天科工集团
+            - generic [ref=f76e232]: 平安产险
+          - listitem [ref=f76e233]:
+            - generic [ref=f76e234]: 鹏城实验室
+            - generic [ref=f76e235]: 清华大学
+          - listitem [ref=f76e236]:
+            - generic [ref=f76e237]: 兴业银行
+            - generic [ref=f76e238]: 中国人民大学
+          - listitem [ref=f76e239]:
+            - generic [ref=f76e240]: 建设银行
+            - generic [ref=f76e241]: 北京科技大学
+          - listitem [ref=f76e242]:
+            - generic [ref=f76e243]: 中原银行
+            - generic [ref=f76e244]: 闽江学院
+      - generic [ref=f76e245]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f76e246] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f76e247] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f76e249]:
+    - listitem [ref=f76e250] [cursor=pointer]:
+      - generic [ref=f76e252]:
+        - generic [ref=f76e253]: 
+        - generic [ref=f76e254]: 关注我们
+    - listitem [ref=f76e255] [cursor=pointer]:
+      - generic [ref=f76e257]:
+        - generic [ref=f76e258]: 
+        - generic [ref=f76e259]: 联系我们
+    - listitem [ref=f76e260] [cursor=pointer]:
+      - link " 意见反馈" [ref=f76e261]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f76e262]: 
+        - generic [ref=f76e263]: 意见反馈
+    - listitem: 

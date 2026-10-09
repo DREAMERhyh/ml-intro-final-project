@@ -1,0 +1,268 @@
+- generic [ref=f34e4]:
+  - banner [ref=f34e6]:
+    - navigation [ref=f34e7]:
+      - generic [ref=f34e8]:
+        - link [ref=f34e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f34e12]:
+            - listitem [ref=f34e13]:
+              - link "首页" [ref=f34e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f34e15]:
+              - link "竞赛" [ref=f34e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f34e17]:
+              - link "实训" [ref=f34e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f34e19]:
+              - link "社区" [ref=f34e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f34e21]:
+              - link "数据集" [ref=f34e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f34e23]:
+              - link "活动" [ref=f34e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f34e25]
+            - listitem [ref=f34e27]:
+              - link "我要办赛" [ref=f34e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f34e29]:
+            - listitem [ref=f34e31] [cursor=pointer]: 中文
+            - listitem [ref=f34e33] [cursor=pointer]: 工作台
+            - listitem [ref=f34e34]:
+              - button "登录" [ref=f34e35] [cursor=pointer]
+              - button "注册" [ref=f34e36] [cursor=pointer]
+  - generic [ref=f34e38]:
+    - generic [ref=f34e39]:
+      - generic [ref=f34e41]:
+        - generic [ref=f34e42]:
+          - generic [ref=f34e43]: 大奖赛
+          - generic [ref=f34e46]:
+            - heading "基于GPU服务器的图数据三角形计数算法设计与性能优化" [level=2] [ref=f34e48]
+            - generic [ref=f34e49]: 中国计算机学会 & 费马科技
+            - generic [ref=f34e56]:
+              - paragraph [ref=f34e58]:
+                - generic [ref=f34e59] [cursor=pointer]: 方案应用
+                - generic [ref=f34e60] [cursor=pointer]: 性能优化
+                - generic [ref=f34e61] [cursor=pointer]: 其他
+              - generic [ref=f34e62]:
+                - strong [ref=f34e63]: 队伍 / 人数
+                - generic [ref=f34e64]: 533 / 569
+              - generic [ref=f34e65]:
+                - strong [ref=f34e66]: 奖金
+                - generic [ref=f34e67]: ￥1,000,000
+        - generic [ref=f34e74]:
+          - generic:
+            - generic [ref=f34e76] [cursor=pointer]: 开赛
+            - generic [ref=f34e77] [cursor=pointer]: 初赛 2018.09.25 ~ 2018.11.11
+            - generic [ref=f34e79] [cursor=pointer]: 结束
+      - generic [ref=f34e82]:
+        - generic [ref=f34e84]:
+          - generic [ref=f34e85]: 不可报名
+          - menubar [ref=f34e86]:
+            - menuitem "赛制规则" [ref=f34e87] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f34e88] [cursor=pointer]
+            - menuitem "排行榜" [ref=f34e89] [cursor=pointer]
+            - menuitem "常见问题" [ref=f34e90] [cursor=pointer]
+        - generic [ref=f34e92]:
+          - generic [ref=f34e93]:
+            - list [ref=f34e96]:
+              - listitem "赛题数据" [ref=f34e97]:
+                - link "赛题数据" [ref=f34e98] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "作品要求" [ref=f34e99]:
+                - link "作品要求" [ref=f34e100] [cursor=pointer]:
+                  - /url: "#_60"
+              - listitem "评分方式" [ref=f34e101]:
+                - link "评分方式" [ref=f34e102] [cursor=pointer]:
+                  - /url: "#_69"
+            - generic [ref=f34e103]:
+              - generic [ref=f34e104]:
+                - generic [ref=f34e105]:
+                  - paragraph [ref=f34e106]: 2018/09/26 12:05:07 赛题数据
+                  - paragraph [ref=f34e107]:
+                    - generic [ref=f34e109]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f34e110]: 
+                    - text: "BDCI 2018-训练数据1 MD5: 0134CFCF04FCC9D207569432719D67B5"
+                - generic [ref=f34e111]:
+                  - paragraph [ref=f34e112]: 2018/09/26 12:05:47 赛题数据
+                  - paragraph [ref=f34e113]:
+                    - generic [ref=f34e115]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f34e116]: 
+                    - text: "BDCI 2018-训练数据2 MD5: DCF2EE02B4CD425986ABB71354F017C9"
+              - generic [ref=f34e118]:
+                - heading "赛题数据" [level=4] [ref=f34e119]
+                - paragraph [ref=f34e120]: （1）预赛阶段
+                - paragraph [ref=f34e121]: 本阶段要求参赛队在Linux环境下，开发采用OpenMP运行时的TC算法。所开发的算法能够充分利用多核资源，以完成给定格式的图数据中三角形的计数。
+                - paragraph [ref=f34e122]: 参赛队需在本阶段结束前提交各自作品（提交格式见“提交材料”部分以及“赛题测评”的说明），此阶段提交的作品要求满足基本功能（能够正确统计图数据中三角形的个数、能够使用多核资源）即通过预赛阶段，进入正式比赛阶段。
+                - paragraph [ref=f34e123]:
+                  - strong [ref=f34e124]: 预赛开发环境
+                - paragraph [ref=f34e125]: ● 操作系统：ubuntu 14.04或16.04 ● 编译器：gcc或者g++ 4.8以上 ● Make：GNU make 4.0以上 ● 运行时：OpenMP
+                - paragraph [ref=f34e126]:
+                  - strong [ref=f34e127]: 预赛测试数据
+                - table [ref=f34e128]:
+                  - rowgroup [ref=f34e129]:
+                    - row [ref=f34e130]:
+                      - columnheader "数据集" [ref=f34e131]
+                      - columnheader "说明" [ref=f34e132]
+                  - rowgroup [ref=f34e133]:
+                    - row [ref=f34e134]:
+                      - cell "soc-LiveJournal1.bin" [ref=f34e135]
+                      - cell "顶点数：4.8 million,边数：69 million,来源：https://snap.stanford.edu/data/" [ref=f34e136]
+                    - row [ref=f34e137]:
+                      - cell "s24.kron.edgelist" [ref=f34e138]
+                      - cell "顶点数：16 million ,边数：256 million,来源：Kronecker" [ref=f34e139]
+                - paragraph [ref=f34e140]: 注： 1）以上文件皆为二进制文件，为顺序存放的边表。每条边包含两个顶点（源顶点和目的顶点，各占4个字节），边的存储长度为8个字节，文件的存储格式为： 源顶点（4字节，无符号整型）目的顶点（4字节，无符号整型）源顶点（4字节，无符号整型）目的顶点（4字节，无符号整型）……[EOF] 2）由于TC算法要求输入的图为无向图，所以算法应将以上表格中所列出的图均为（应视为）无向图处理。 3）以上数据可在竞赛网站上下载获得。 4）不遵照所提供的文件格式的作品将直接视为不满足基本要求，从而无法进入复赛阶段。
+                - paragraph [ref=f34e141]: （2）正式比赛阶段
+                - paragraph [ref=f34e142]: 本阶段要求参赛队在主办方所提供的环境下，开发更高效的TC算法。所开发的算法能够充分利用CPU和GPU资源，以完成给定格式的图数据中三角形的计数。
+                - paragraph [ref=f34e143]: 参赛队需在本阶段结束前提交各自作品（提交格式见“提交材料”部分以及“赛题测评”的说明），此阶段提交的作品要求在满足基本功能的前提下，获得尽量高的性能。参赛队的最终得分，由其提供的算法的性能最终决定。
+                - paragraph [ref=f34e144]:
+                  - strong [ref=f34e145]: 正式比赛开发环境
+                - paragraph [ref=f34e146]: 该平台由阿里云提供，服务器配置如下：
+                - table [ref=f34e147]:
+                  - rowgroup [ref=f34e148]:
+                    - row [ref=f34e149]:
+                      - columnheader "实例规格" [ref=f34e150]
+                      - columnheader "vCPU" [ref=f34e151]
+                      - columnheader "内存" [ref=f34e152]
+                      - columnheader "本地存储" [ref=f34e153]
+                      - columnheader "CPU" [ref=f34e154]
+                      - columnheader "网络带宽" [ref=f34e155]
+                  - rowgroup [ref=f34e156]:
+                    - row [ref=f34e157]:
+                      - cell "ecs.gn5-c8g1.2xlarge" [ref=f34e158]
+                      - cell "8" [ref=f34e159]
+                      - cell "60GB" [ref=f34e160]
+                      - cell "440GB" [ref=f34e161]
+                      - cell "1*NVIDIA P100" [ref=f34e162]
+                      - cell "3.0Gbits/s" [ref=f34e163]
+                - paragraph [ref=f34e164]: 服务器的软件配置（注：具体的配置以阿里云提供的为准）为： ● 操作系统：ubuntu 14.04或者16.04 ● 编译器：gcc或者g++ 4.8以上 ● cuda：8.0以上：
+                - paragraph [ref=f34e165]:
+                  - strong [ref=f34e166]: 复赛测试数据
+                - table [ref=f34e167]:
+                  - rowgroup [ref=f34e168]:
+                    - row [ref=f34e169]:
+                      - columnheader "数据集" [ref=f34e170]
+                      - columnheader "说明" [ref=f34e171]
+                  - rowgroup [ref=f34e172]:
+                    - row [ref=f34e173]:
+                      - cell "twitter_rv.bin" [ref=f34e174]
+                      - cell "顶点数：61.6 million，边数：1.47 billion，来源：http://an.kaist.ac.kr/traces/WWW2010.html" [ref=f34e175]
+                    - row [ref=f34e176]:
+                      - cell "s26.kron.edgelist" [ref=f34e177]
+                      - cell "顶点数：64 million ,边数：1.0 billion,来源：Kronecker" [ref=f34e178]
+                    - row [ref=f34e179]:
+                      - cell "s27.kron.edgelist" [ref=f34e180]
+                      - cell "顶点数：128 million ,边数：2.0 billion,来源：Kronecker" [ref=f34e181]
+                - paragraph [ref=f34e182]: 注： 1）以上文件格式与前表相同。 2）数据将放置在正式比赛阶段的开发/测试平台系统镜像内。
+                - heading "作品要求" [level=4] [ref=f34e183]
+                - paragraph [ref=f34e184]: 请参赛选手提交如下材料：
+                - list [ref=f34e185]:
+                  - listitem [ref=f34e186]: 程序源代码，要求提供包含完整目录结构的源代码，make文件（基于模板所提供的Makefile改写，采用GNU make编译），必要时提供编译方法说明。
+                  - listitem [ref=f34e187]: 技术报告文档。报告内容包括但不局限于基本算法介绍、并行化设计思路和方法、算法优化、详细算法设计与实现、实验结果与分析、程序代码模块说明、程序代码编译说明、程序代码运行使用说明等。
+                - paragraph [ref=f34e188]: 注：请打包一起提交。
+                - heading "评分方式" [level=4] [ref=f34e189]
+                - paragraph [ref=f34e190]: 1.测评标准 本赛题旨在考察对所输入的图数据中的三角形个数的统计。评测时将综合考虑输出的正确性，计算的速度等因素，原则上选手输出的三角形个数统计正确才可以得分。
+                - paragraph [ref=f34e191]: 2.测评软件环境 本赛题在正式比赛阶段测评时将会在阿里云所提供的服务器上运行参赛队所提交的作品（配置及环境以阿里云提供的为准）。
+                - paragraph [ref=f34e192]: 3.程序运行方式 每个参赛组提交的程序将会以如下格式的命令运行、进行评测（请按照题目要求的环境来编写和测试程序！）。 程序输入：-f 图数据文件（格式见表1和表2） 程序输出：
+                - paragraph [ref=f34e193]: 1）必须输出图数据文件中三角形个数的统计结果 输出格式：
+                - paragraph [ref=f34e194]:
+                  - img "15378739231.png" [ref=f34e195]
+                - paragraph [ref=f34e196]: 如果程序运行中出现异常退出的情况，或不包含以上格式输出的，将没有分数。
+          - text: 
+    - text:  
+  - contentinfo [ref=f34e197]:
+    - generic [ref=f34e198]:
+      - generic [ref=f34e199]:
+        - generic [ref=f34e200]:
+          - generic [ref=f34e201]: 产品与服务
+          - link "案例学习" [ref=f34e203] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f34e205] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f34e207] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f34e209] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f34e210]:
+          - generic [ref=f34e211]: 关于我们
+          - link "关于DF" [ref=f34e213] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f34e215] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f34e217] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f34e219] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f34e220]:
+          - generic [ref=f34e221]: 商务合作
+          - generic [ref=f34e222]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f34e224] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f34e225]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f34e226]: 办赛咨询微信
+        - generic [ref=f34e229]: 官方公众号
+        - generic [ref=f34e232]: 选手交流群
+        - generic [ref=f34e235]:
+          - link "我要办赛" [ref=f34e236] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f34e238] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f34e240]:
+        - generic [ref=f34e241]: 合作伙伴
+        - list [ref=f34e242]:
+          - listitem [ref=f34e243]:
+            - generic [ref=f34e244]: 中国计算机学会
+            - generic [ref=f34e245]: OPPO
+          - listitem [ref=f34e246]:
+            - generic [ref=f34e247]: 北京市经信局
+            - generic [ref=f34e248]: 华为
+          - listitem [ref=f34e249]:
+            - generic [ref=f34e250]: 国家电投
+            - generic [ref=f34e251]: 蚂蚁金服
+          - listitem [ref=f34e252]:
+            - generic [ref=f34e253]: 国家电网
+            - generic [ref=f34e254]: 腾讯
+          - listitem [ref=f34e255]:
+            - generic [ref=f34e256]: 中国气象局
+            - generic [ref=f34e257]: 京东
+          - listitem [ref=f34e258]:
+            - generic [ref=f34e259]: 航天科工集团
+            - generic [ref=f34e260]: 平安产险
+          - listitem [ref=f34e261]:
+            - generic [ref=f34e262]: 鹏城实验室
+            - generic [ref=f34e263]: 清华大学
+          - listitem [ref=f34e264]:
+            - generic [ref=f34e265]: 兴业银行
+            - generic [ref=f34e266]: 中国人民大学
+          - listitem [ref=f34e267]:
+            - generic [ref=f34e268]: 建设银行
+            - generic [ref=f34e269]: 北京科技大学
+          - listitem [ref=f34e270]:
+            - generic [ref=f34e271]: 中原银行
+            - generic [ref=f34e272]: 闽江学院
+      - generic [ref=f34e273]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f34e274] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f34e275] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f34e277]:
+    - listitem [ref=f34e278] [cursor=pointer]:
+      - generic [ref=f34e280]:
+        - generic [ref=f34e281]: 
+        - generic [ref=f34e282]: 关注我们
+    - listitem [ref=f34e283] [cursor=pointer]:
+      - generic [ref=f34e285]:
+        - generic [ref=f34e286]: 
+        - generic [ref=f34e287]: 联系我们
+    - listitem [ref=f34e288] [cursor=pointer]:
+      - link " 意见反馈" [ref=f34e289]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f34e290]: 
+        - generic [ref=f34e291]: 意见反馈
+    - listitem: 

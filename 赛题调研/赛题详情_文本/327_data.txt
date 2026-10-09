@@ -1,0 +1,167 @@
+javascript:;
+训练赛-供应链需求预测
+中国计算机学会 & DataFountain & 执御
+回归预测
+队伍 / 人数
+315 / 329
+训练赛 2018.10.23 ~ 2018.12.31
+赛制规则
+数据与评测
+排行榜
+数据背景
+"#_2"
+"#_8"
+作品要求
+"#_75"
+评分方式
+"#_87"
+2018/10/24 17:57:01 赛题数据
+javascript:;
+"训练赛-BDCI 2018-供应链需求预测-数据集-MD5: EA6ECA4EF9434C9E1324D28BA9F270D7"
+2018/10/24 17:56:23 提交样例
+javascript:;
+"训练赛-BDCI 2018-供应链需求预测-提交样例-MD5: B01673C3AE819089D35DC6B75E388CD9"
+注：成功报名本赛题后才可以下载数据。
+数据背景
+数据来源于平台沙特阿拉伯市场的历史数据积累，数据时间跨度为2017年3月1日至2018年3月16日数据。预测2018年5月1日，5月8日，5月15日，5月22日，5月29日起5周的销量。
+整个需求预测过程，可以参考商品属性数据，商品的市场表现数据，营销信息数据。参赛选手可以使用上述信息外，鼓励使用外部信息，考虑沙特阿拉伯地区的气候，宗教可能会对比赛有帮助，爬取数据希望共享给所有参赛人员使用。
+（1）商品在用户的表现数据，包含点击，加购，收藏等数据。数据集名称：ccf_jolly_goodsdaily.csv
+字段名称
+字段意义
+data_date
+时间yyyyMMdd
+goods_id
+商品id
+goods_click
+商品点击次数
+cart_click
+商品加购次数
+favorites_click
+商品收藏次数
+sales_uv
+商品购买人数
+onsale_days
+在售天数
+（2）商品信息，包含类目层级，季节属性，品牌id。数据名称：ccf_jolly_goodsinfo.csv
+字段名称
+字段意义
+goods_id
+商品id
+cat_level1_id
+一级类目id
+cat_level2_id
+二级类目id
+cat_level3_id
+三级类目id
+cat_level4_id
+四级类目id
+cat_level5_id
+五级类目id
+cat_level6_id
+六级类目id
+cat_level7_id
+七级类目id
+goods_season
+商品季节属性
+brand_id
+品牌id
+（3）商品销售数据，包含每日商品销量，平均价格，吊牌价格。数据名称：ccf_jolly_goodsale.csv
+字段名称
+字段意义
+data_date
+日期yyyyMMdd
+goods_id
+商品id
+sku_id
+skuid
+goods_num
+sku销售量
+goods_price
+商品平均价格
+orginal_shop_price
+商品吊牌价格
+（4）商品sku映射表，goods_id对应sku_id映射关系。数据名称：ccf_jolly_goods_sku_relation.csv
+字段名称
+字段意义
+goods_id
+商品id
+sku_id
+skuid
+（5）商品促销价格表，包含商品标价，促销价，促销日期。数据名称：ccf_jolly_goods_promote_price.csv
+字段名称
+字段意义
+data_date
+日期yyyyMMdd
+goods_id
+商品id
+shop_price
+商品标价
+promote_price
+商品促销价
+promote_start_time
+促销开始时间
+promote_end_time
+促销结束时间
+（6）平台活动时间表，包含活动类型，节奏类型。数据集名称：ccf_jolly_marketing.csv
+字段名称
+字段意义
+data_date
+日期yyyyMMdd
+marketing
+活动类型id
+plan
+活动节奏id
+作品要求
+根据提供的sku顺序，预测5月1日起，5周的数据。
+sku_id
+week1
+week2
+week3
+week4
+week5
+100
+评分方式
+评估方式：均方根误差
+"1"
+"n"
+"1"
+"n"
+"y"
+"2"
+RMSE =
+"n"
+"1"
+i=1
+"n"
+"y"
+"2"
+"1"
+score =
+1 + RMSE
+"1"
+  
+商务经理 ：张老师
+邮箱 ：contact@datafountain.cn
+mailto:contact@datafountain.cn
+咨询电话：(010) 62381637 / 82249592
+中国计算机学会
+OPPO
+北京市经信局
+国家电投
+蚂蚁金服
+国家电网
+中国气象局
+航天科工集团
+平安产险
+鹏城实验室
+清华大学
+兴业银行
+中国人民大学
+建设银行
+北京科技大学
+中原银行
+闽江学院
+Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+京ICP备2024092277号-3
+京公网安备11010802025622
+ 意见反馈

@@ -1,0 +1,290 @@
+- generic [ref=f24e4]:
+  - banner [ref=f24e6]:
+    - navigation [ref=f24e7]:
+      - generic [ref=f24e8]:
+        - link [ref=f24e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f24e12]:
+            - listitem [ref=f24e13]:
+              - link "首页" [ref=f24e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f24e15]:
+              - link "竞赛" [ref=f24e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f24e17]:
+              - link "实训" [ref=f24e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f24e19]:
+              - link "社区" [ref=f24e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f24e21]:
+              - link "数据集" [ref=f24e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f24e23]:
+              - link "活动" [ref=f24e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f24e25]
+            - listitem [ref=f24e27]:
+              - link "我要办赛" [ref=f24e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f24e29]:
+            - listitem [ref=f24e31] [cursor=pointer]: 中文
+            - listitem [ref=f24e33] [cursor=pointer]: 工作台
+            - listitem [ref=f24e34]:
+              - button "登录" [ref=f24e35] [cursor=pointer]
+              - button "注册" [ref=f24e36] [cursor=pointer]
+  - generic [ref=f24e38]:
+    - generic [ref=f24e39]:
+      - generic [ref=f24e42]:
+        - generic [ref=f24e43]: 训练赛
+        - generic [ref=f24e46]:
+          - heading "基于书籍文本属性与链接关系的类别预测信息收集" [level=2] [ref=f24e48]
+          - generic [ref=f24e49]: 中国计算机学会
+          - generic [ref=f24e56]:
+            - paragraph [ref=f24e58]:
+              - generic [ref=f24e59] [cursor=pointer]: 智能算法
+              - generic [ref=f24e60] [cursor=pointer]: 分类问题
+              - generic [ref=f24e61] [cursor=pointer]: 大数据
+            - generic [ref=f24e62]:
+              - strong [ref=f24e63]: 队伍 / 人数
+              - generic [ref=f24e64]: 343 / 421
+            - generic [ref=f24e65]:
+              - strong [ref=f24e66]: 奖励
+              - generic [ref=f24e67]: CCF权威证书
+      - generic [ref=f24e69]:
+        - generic [ref=f24e71]:
+          - generic [ref=f24e72]: 报名参赛
+          - menubar [ref=f24e74]:
+            - menuitem "赛制规则" [ref=f24e75] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f24e76] [cursor=pointer]
+            - menuitem "排行榜" [ref=f24e77] [cursor=pointer]
+            - menuitem "常见问题" [ref=f24e78] [cursor=pointer]
+            - menuitem "邀请有礼" [ref=f24e79] [cursor=pointer]
+        - generic [ref=f24e82]:
+          - generic [ref=f24e83]:
+            - list [ref=f24e86]:
+              - listitem "数据简介" [ref=f24e87]:
+                - link "数据简介" [ref=f24e88] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "数据说明" [ref=f24e89]:
+                - link "数据说明" [ref=f24e90] [cursor=pointer]:
+                  - /url: "#_5"
+              - listitem "提交要求" [ref=f24e91]:
+                - link "提交要求" [ref=f24e92] [cursor=pointer]:
+                  - /url: "#_18"
+              - listitem "提交示例" [ref=f24e93]:
+                - link "提交示例" [ref=f24e94] [cursor=pointer]:
+                  - /url: "#_27"
+              - listitem "评测标准" [ref=f24e95]:
+                - link "评测标准" [ref=f24e96] [cursor=pointer]:
+                  - /url: "#_36"
+            - generic [ref=f24e97]:
+              - generic [ref=f24e98]:
+                - generic [ref=f24e99]:
+                  - paragraph [ref=f24e100]: 2023/10/14 18:08:41 赛题数据
+                  - paragraph [ref=f24e101]:
+                    - generic [ref=f24e103]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f24e104]: 
+                    - text: "children - MD5: 1EE36D7FF56A6B0E256BF4520F964349"
+                - generic [ref=f24e105]:
+                  - paragraph [ref=f24e106]: 2023/10/14 18:09:08 赛题数据
+                  - paragraph [ref=f24e107]:
+                    - generic [ref=f24e109]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f24e110]: 
+                    - text: "train - MD5: 0E050FA9BAFAD4D885EB8AF2C358A4BF"
+                - generic [ref=f24e111]:
+                  - paragraph [ref=f24e112]: 2023/10/14 18:09:28 赛题数据
+                  - paragraph [ref=f24e113]:
+                    - generic [ref=f24e115]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f24e116]: 
+                    - text: "test - MD5: 013E3AD8FB3547BAB0864E4F43B0F994"
+                - generic [ref=f24e117]:
+                  - paragraph [ref=f24e118]: 2023/10/14 18:10:02 赛题数据
+                  - paragraph [ref=f24e119]:
+                    - generic [ref=f24e121]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f24e122]: 
+                    - text: "文本说明 - MD5: 855F2E9DCEBE39F97CB9CD77BE63C5B7"
+                - generic [ref=f24e123]:
+                  - paragraph [ref=f24e124]: 2023/10/18 17:56:40 赛题数据
+                  - paragraph [ref=f24e125]:
+                    - generic [ref=f24e127]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f24e128]: 
+                    - text: "children.pt - MD5: 6DA3FF71F77173C1A163DE090901AF48"
+              - generic [ref=f24e130]:
+                - heading "数据简介" [level=3] [ref=f24e131]
+                - paragraph [ref=f24e132]: 本数据集从Amazon-Books数据集的二级子类“Children”中提取得到，其中记录了亚马逊网站上的儿童类书籍信息，通过数据清洗之后，保留了书名和描述作为文本属性信息，总共包括了近八万条数据。
+                - heading "数据说明" [level=3] [ref=f24e133]
+                - paragraph [ref=f24e134]: 数据文件夹包含5个文件，依次为：
+                - table [ref=f24e135]:
+                  - rowgroup [ref=f24e136]:
+                    - row [ref=f24e137]:
+                      - columnheader "文件类别" [ref=f24e138]
+                      - columnheader "文件名" [ref=f24e139]
+                      - columnheader "文件内容" [ref=f24e140]
+                  - rowgroup [ref=f24e141]:
+                    - row [ref=f24e142]:
+                      - cell "文本数据集" [ref=f24e143]
+                      - cell "Children.csv" [ref=f24e144]
+                      - cell "完整数据集，训练集含标签，测试集不含" [ref=f24e145]
+                    - row [ref=f24e146]:
+                      - cell "训练集" [ref=f24e147]
+                      - cell "train.csv" [ref=f24e148]
+                      - cell "训练集，含标签" [ref=f24e149]
+                    - row [ref=f24e150]:
+                      - cell "测试集" [ref=f24e151]
+                      - cell "test.csv" [ref=f24e152]
+                      - cell "测试集，无标签" [ref=f24e153]
+                    - row [ref=f24e154]:
+                      - cell "文本说明" [ref=f24e155]
+                      - cell "文本说明.xlsx" [ref=f24e156]
+                      - cell "文本属性、书籍类别的具体说明" [ref=f24e157]
+                    - row [ref=f24e158]:
+                      - cell "图数据集" [ref=f24e159]
+                      - cell "Children.pt" [ref=f24e160]
+                      - cell "完整图数据集，无标签" [ref=f24e161]
+                - paragraph [ref=f24e162]: 注：图数据集需要用到dgl库里专门的读取函数，选手可在网上自行搜索读取方式。
+                - heading "提交要求" [level=3] [ref=f24e163]
+                - paragraph [ref=f24e164]: 建议提交方式： csv/json结果提交：针对算法竞赛，参赛者以csv/json等文件格式，结果文件提交格式应符合评测程序读取文件要求，提交模型结果到大数据竞赛平台，平台进行在线评分，实时排名。目前平台仅支持单文件提交，即所有提交内容需要放在一个文件中；submission.csv文件字段如下：
+                - table [ref=f24e165]:
+                  - rowgroup [ref=f24e166]:
+                    - row [ref=f24e167]:
+                      - columnheader "字段名" [ref=f24e168]
+                      - columnheader "类型" [ref=f24e169]
+                      - columnheader "取值范围" [ref=f24e170]
+                      - columnheader "字段解释" [ref=f24e171]
+                  - rowgroup [ref=f24e172]:
+                    - row [ref=f24e173]:
+                      - cell "node_id" [ref=f24e174]
+                      - cell "Int" [ref=f24e175]
+                      - cell "0-76874" [ref=f24e176]
+                      - cell "书籍ID" [ref=f24e177]
+                    - row [ref=f24e178]:
+                      - cell "label" [ref=f24e179]
+                      - cell "Int" [ref=f24e180]
+                      - cell "0-23" [ref=f24e181]
+                      - cell "书籍对应的类别" [ref=f24e182]
+                - heading "提交示例" [level=3] [ref=f24e183]
+                - paragraph [ref=f24e184]: 示例如下：
+                - table [ref=f24e185]:
+                  - rowgroup [ref=f24e186]:
+                    - row [ref=f24e187]:
+                      - columnheader "node_id" [ref=f24e188]
+                      - columnheader "label" [ref=f24e189]
+                  - rowgroup [ref=f24e190]:
+                    - row [ref=f24e191]:
+                      - cell "59822" [ref=f24e192]
+                      - cell "5" [ref=f24e193]
+                    - row [ref=f24e194]:
+                      - cell "68433" [ref=f24e195]
+                      - cell "14" [ref=f24e196]
+                - heading "评测标准" [level=3] [ref=f24e197]
+                - paragraph [ref=f24e198]:
+                  - text: 本赛题采用准确率Acc值进行评价，详细评分算法如下：
+                  - math [ref=f24e199]:
+                    - generic [ref=f24e200]: A
+                    - generic [ref=f24e201]: c
+                    - generic [ref=f24e202]: c
+                    - generic [ref=f24e203]: =
+                    - generic [ref=f24e204]:
+                      - generic [ref=f24e205]: "n"
+                      - generic [ref=f24e206]: "N"
+                - paragraph [ref=f24e207]: 其中，n是模型预测对的样本数量（注意：这里是指所有类别模型预测对的数量，要与 precision 区分开），N是模型预测的总数量，通过以上公式得到Acc值。
+          - text: 
+    - text:   
+  - contentinfo [ref=f24e208]:
+    - generic [ref=f24e209]:
+      - generic [ref=f24e210]:
+        - generic [ref=f24e211]:
+          - generic [ref=f24e212]: 产品与服务
+          - link "案例学习" [ref=f24e214] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f24e216] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f24e218] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f24e220] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f24e221]:
+          - generic [ref=f24e222]: 关于我们
+          - link "关于DF" [ref=f24e224] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f24e226] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f24e228] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f24e230] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f24e231]:
+          - generic [ref=f24e232]: 商务合作
+          - generic [ref=f24e233]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f24e235] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f24e236]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f24e237]: 办赛咨询微信
+        - generic [ref=f24e240]: 官方公众号
+        - generic [ref=f24e243]: 选手交流群
+        - generic [ref=f24e246]:
+          - link "我要办赛" [ref=f24e247] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f24e249] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f24e251]:
+        - generic [ref=f24e252]: 合作伙伴
+        - list [ref=f24e253]:
+          - listitem [ref=f24e254]:
+            - generic [ref=f24e255]: 中国计算机学会
+            - generic [ref=f24e256]: OPPO
+          - listitem [ref=f24e257]:
+            - generic [ref=f24e258]: 北京市经信局
+            - generic [ref=f24e259]: 华为
+          - listitem [ref=f24e260]:
+            - generic [ref=f24e261]: 国家电投
+            - generic [ref=f24e262]: 蚂蚁金服
+          - listitem [ref=f24e263]:
+            - generic [ref=f24e264]: 国家电网
+            - generic [ref=f24e265]: 腾讯
+          - listitem [ref=f24e266]:
+            - generic [ref=f24e267]: 中国气象局
+            - generic [ref=f24e268]: 京东
+          - listitem [ref=f24e269]:
+            - generic [ref=f24e270]: 航天科工集团
+            - generic [ref=f24e271]: 平安产险
+          - listitem [ref=f24e272]:
+            - generic [ref=f24e273]: 鹏城实验室
+            - generic [ref=f24e274]: 清华大学
+          - listitem [ref=f24e275]:
+            - generic [ref=f24e276]: 兴业银行
+            - generic [ref=f24e277]: 中国人民大学
+          - listitem [ref=f24e278]:
+            - generic [ref=f24e279]: 建设银行
+            - generic [ref=f24e280]: 北京科技大学
+          - listitem [ref=f24e281]:
+            - generic [ref=f24e282]: 中原银行
+            - generic [ref=f24e283]: 闽江学院
+      - generic [ref=f24e284]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f24e285] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f24e286] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f24e288]:
+    - listitem [ref=f24e289] [cursor=pointer]:
+      - generic [ref=f24e291]:
+        - generic [ref=f24e292]: 
+        - generic [ref=f24e293]: 关注我们
+    - listitem [ref=f24e294] [cursor=pointer]:
+      - generic [ref=f24e296]:
+        - generic [ref=f24e297]: 
+        - generic [ref=f24e298]: 联系我们
+    - listitem [ref=f24e299] [cursor=pointer]:
+      - link " 意见反馈" [ref=f24e300]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f24e301]: 
+        - generic [ref=f24e302]: 意见反馈
+    - listitem: 

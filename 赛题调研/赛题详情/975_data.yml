@@ -1,0 +1,307 @@
+- generic [ref=f10e4]:
+  - banner [ref=f10e6]:
+    - navigation [ref=f10e7]:
+      - generic [ref=f10e8]:
+        - link [ref=f10e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f10e12]:
+            - listitem [ref=f10e13]:
+              - link "首页" [ref=f10e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f10e15]:
+              - link "竞赛" [ref=f10e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f10e17]:
+              - link "实训" [ref=f10e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f10e19]:
+              - link "社区" [ref=f10e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f10e21]:
+              - link "数据集" [ref=f10e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f10e23]:
+              - link "活动" [ref=f10e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f10e25]
+            - listitem [ref=f10e27]:
+              - link "我要办赛" [ref=f10e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f10e29]:
+            - listitem [ref=f10e31] [cursor=pointer]: 中文
+            - listitem [ref=f10e33] [cursor=pointer]: 工作台
+            - listitem [ref=f10e34]:
+              - button "登录" [ref=f10e35] [cursor=pointer]
+              - button "注册" [ref=f10e36] [cursor=pointer]
+  - generic [ref=f10e38]:
+    - generic [ref=f10e39]:
+      - generic [ref=f10e41]:
+        - generic [ref=f10e42]:
+          - generic [ref=f10e43]: 经典赛
+          - generic [ref=f10e46]:
+            - heading "基于TuGraph Analytics的⾼性能图模式匹配算法设计" [level=2] [ref=f10e48]
+            - generic [ref=f10e49]: 中国计算机学会 & 蚂蚁技术研究院
+            - generic [ref=f10e56]:
+              - paragraph [ref=f10e58]:
+                - generic [ref=f10e59] [cursor=pointer]: 智能算法
+                - generic [ref=f10e60] [cursor=pointer]: 连接分析
+                - generic [ref=f10e61] [cursor=pointer]: 图计算
+                - generic [ref=f10e62] [cursor=pointer]: 安全
+              - generic [ref=f10e63]:
+                - strong [ref=f10e64]: 队伍 / 人数
+                - generic [ref=f10e65]: 480 / 534
+              - generic [ref=f10e66]:
+                - strong [ref=f10e67]: 奖金
+                - generic [ref=f10e68]: ￥50,000
+        - generic [ref=f10e77]:
+          - generic:
+            - generic [ref=f10e79] [cursor=pointer]: 开赛
+            - generic [ref=f10e80] [cursor=pointer]: 初赛 2023.09.25 ~ 2023.11.27
+            - generic [ref=f10e82] [cursor=pointer]: 决赛 2023.12.15 ~ 2023.12.17
+            - generic [ref=f10e84] [cursor=pointer]: 结束
+      - generic [ref=f10e87]:
+        - generic [ref=f10e89]:
+          - generic [ref=f10e90]: 报名经典赛
+          - menubar [ref=f10e92]:
+            - menuitem "赛制规则" [ref=f10e93] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f10e94] [cursor=pointer]
+            - menuitem "排行榜" [ref=f10e95] [cursor=pointer]
+            - menuitem "常见问题" [ref=f10e96] [cursor=pointer]
+            - menuitem "邀请有礼" [ref=f10e97] [cursor=pointer]
+        - generic [ref=f10e100]:
+          - generic [ref=f10e101]:
+            - list [ref=f10e104]:
+              - listitem "赛题任务" [ref=f10e105]:
+                - link "赛题任务" [ref=f10e106] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "数据简介" [ref=f10e107]:
+                - link "数据简介" [ref=f10e108] [cursor=pointer]:
+                  - /url: "#_4"
+              - listitem "数据资料" [ref=f10e109]:
+                - link "数据资料" [ref=f10e110] [cursor=pointer]:
+                  - /url: "#_8"
+              - listitem "数据格式" [ref=f10e111]:
+                - link "数据格式" [ref=f10e112] [cursor=pointer]:
+                  - /url: "#_16"
+              - listitem "数据文件" [ref=f10e113]:
+                - link "数据文件" [ref=f10e114] [cursor=pointer]:
+                  - /url: "#_22"
+              - listitem "图模式简介" [ref=f10e115]:
+                - link "图模式简介" [ref=f10e116] [cursor=pointer]:
+                  - /url: "#_30"
+              - listitem "Case1：个人贷款统计" [ref=f10e117]:
+                - link "Case1：个人贷款统计" [ref=f10e118] [cursor=pointer]:
+                  - /url: "#Case1_33"
+              - listitem "Case2：交易闭环搜索" [ref=f10e119]:
+                - link "Case2：交易闭环搜索" [ref=f10e120] [cursor=pointer]:
+                  - /url: "#Case2_46"
+              - listitem "Case3：资金快进快出" [ref=f10e121]:
+                - link "Case3：资金快进快出" [ref=f10e122] [cursor=pointer]:
+                  - /url: "#Case3_59"
+              - listitem "Case4：担保金额汇总" [ref=f10e123]:
+                - link "Case4：担保金额汇总" [ref=f10e124] [cursor=pointer]:
+                  - /url: "#Case4_73"
+              - listitem "结果格式" [ref=f10e125]:
+                - link "结果格式" [ref=f10e126] [cursor=pointer]:
+                  - /url: "#_86"
+              - listitem "提交评测" [ref=f10e127]:
+                - link "提交评测" [ref=f10e128] [cursor=pointer]:
+                  - /url: "#_95"
+              - listitem "测试环境" [ref=f10e129]:
+                - link "测试环境" [ref=f10e130] [cursor=pointer]:
+                  - /url: "#_104"
+              - listitem "评分规则" [ref=f10e131]:
+                - link "评分规则" [ref=f10e132] [cursor=pointer]:
+                  - /url: "#_109"
+              - listitem "公平竞技" [ref=f10e133]:
+                - link "公平竞技" [ref=f10e134] [cursor=pointer]:
+                  - /url: "#_115"
+            - generic [ref=f10e137]:
+              - heading "赛题任务" [level=3] [ref=f10e138]
+              - paragraph [ref=f10e139]:
+                - text: 基于蚂蚁开源的分布式实时图计算引擎
+                - link "TuGraph Analytics" [ref=f10e140] [cursor=pointer]:
+                  - /url: https://github.com/TuGraph-family/tugraph-analytics
+                - text: 提供的⾼阶API编程接口，在LDBC FinBench测试数据集上，完成赛题指定的图模式匹配算法的实现，并尽可能提升算法的整体性能（包含构图、匹配、输出全部过程）。
+              - heading "数据简介" [level=3] [ref=f10e141]
+              - paragraph [ref=f10e142]: 基于TuGraph Analytics的⾼阶API进⾏构图操作，将《FinBench数据集》转换为以下图数据格式。
+              - heading "数据资料" [level=3] [ref=f10e143]
+              - paragraph [ref=f10e144]:
+                - text: 《LDBC FinBench数据集》：FinBench SF1数据集【暂定】 •
+                - link "数据集" [ref=f10e145] [cursor=pointer]:
+                  - /url: https://tugraph-web.oss-cn-beijing.aliyuncs.com/tugraph/datasets/finbench/v0.1.0/sf1.tar.gz
+                - text: •
+                - link "MD5" [ref=f10e146] [cursor=pointer]:
+                  - /url: https://tugraph-web.oss-cn-beijing.aliyuncs.com/tugraph/datasets/finbench/v0.1.0/sf1.tar.gz.md5sum
+                - link "《LDBC FinBench⽂档》" [ref=f10e147] [cursor=pointer]:
+                  - /url: https://arxiv.org/pdf/2306.15975.pdf
+                - link "《TuGraph任务能⼒增强：通过API定制流图计算逻辑》" [ref=f10e148] [cursor=pointer]:
+                  - /url: https://zhuanlan.zhihu.com/p/650101776
+              - heading "数据格式" [level=3] [ref=f10e149]
+              - paragraph [ref=f10e150]:
+                - text: 具体数据格式信息可参考
+                - link "《LDBC FinBench⽂档》" [ref=f10e151] [cursor=pointer]:
+                  - /url: https://arxiv.org/pdf/2306.15975.pdf
+                - text: Data Definition章节：
+                - img "蚂蚁21.png" [ref=f10e152]
+              - heading "数据文件" [level=3] [ref=f10e153]
+              - paragraph [ref=f10e154]:
+                - text: 解压《FinBench数据集》⽂件，获取snapshot⽬录下数据⽂件：
+                - strong [ref=f10e155]: • 点数据文件
+                - img "蚂蚁改1.png" [ref=f10e156]
+              - paragraph [ref=f10e157]:
+                - strong [ref=f10e158]: • 边数据文件
+                - img "蚂蚁改2.png" [ref=f10e159]
+              - heading "图模式简介" [level=3] [ref=f10e160]
+              - paragraph [ref=f10e161]:
+                - text: 基于TuGraph Analytics的迭代计算接⼝（推荐VertexCentricCompute）实现以下图模式匹配算法的实现。算法开发可以参考：
+                - link "《TuGraph任务能⼒增强：通过API定制流图计算逻辑》" [ref=f10e162] [cursor=pointer]:
+                  - /url: https://zhuanlan.zhihu.com/p/650101776
+                - text: 。
+              - heading "Case1：个人贷款统计" [level=3] [ref=f10e163]
+              - paragraph [ref=f10e164]:
+                - img "蚂蚁改4.png" [ref=f10e165]
+              - paragraph [ref=f10e166]:
+                - strong [ref=f10e167]: • 目标
+                - text: 匹配满⾜以下条件的所有person： 1、找到person拥有的账户account（edge1:own）。 2、账户account从其他账户other转⼊资⾦（edge2:transfer）。 3、账户other从贷款loan中存⼊资⾦（edge3:deposit），⾄少⼀条。
+              - paragraph [ref=f10e168]:
+                - strong [ref=f10e169]: • 输出
+                - text: • id：满足目标条件的persion.id。 • value：贷款金额（loan.loanAmount）的总和，单位（亿），⼩数点后保留2位有效数字。
+              - heading "Case2：交易闭环搜索" [level=3] [ref=f10e170]
+              - paragraph [ref=f10e171]:
+                - img "蚂蚁改5.png" [ref=f10e172]
+              - paragraph [ref=f10e173]:
+                - strong [ref=f10e174]: • 目标
+                - text: 匹配满⾜以下条件的所有账户src： 1、src向账户dst发起过转账（edge1:transfer）。 2、dst向另⼀个账户other发起过转账（edge2:transfer）。 3、other向src发起过转账（edge3:transfer）。
+              - paragraph [ref=f10e175]:
+                - strong [ref=f10e176]: • 输出
+                - text: ● id：满⾜⽬标条件的src.id。 ● value：交易闭环（序列<edge1, edge2, edge3>）中的数量。
+              - heading "Case3：资金快进快出" [level=3] [ref=f10e177]
+              - paragraph [ref=f10e178]:
+                - img "蚂蚁改6.png" [ref=f10e179]
+              - paragraph [ref=f10e180]:
+                - strong [ref=f10e181]: • 目标
+                - text: 匹配满⾜以下条件的所有账户mid： 1、找到所有向mid发起的转账边（edge1:transfer），⾄少⼀条。 2、找到所有mid发起的转账边（edge2:transfer），⾄少⼀条。
+              - paragraph [ref=f10e182]:
+                - strong [ref=f10e183]: • 输出
+                - text: ● id：满⾜⽬标条件的mid.id。 ● value：交易流⼊流出⽐，SUM(edge1.amount) / SUM(edge2.amount)，⼩数点后保留2位有效数 字。
+              - heading "Case4：担保金额汇总" [level=3] [ref=f10e184]
+              - paragraph [ref=f10e185]:
+                - img "蚂蚁改7.png" [ref=f10e186]
+              - paragraph [ref=f10e187]:
+                - strong [ref=f10e188]: • 目标
+                - text: 匹配满⾜以下条件的所有⼈p1：
+              - list [ref=f10e189]:
+                - listitem [ref=f10e190]: 找到p1下游担保链上的所有⼈p，⾄少⼀级，⾄多3级。
+                - listitem [ref=f10e191]: 找到p申请的贷款信息，汇总贷款⾦额。
+              - paragraph [ref=f10e192]:
+                - strong [ref=f10e193]: • 输出
+                - text: ● id：满⾜⽬标条件的p1.id。 ● value：汇总贷款，SUM(loan.loanAmount)，单位（亿），小数点后保留2位有效数字。
+              - heading "结果格式" [level=3] [ref=f10e194]
+              - paragraph [ref=f10e195]:
+                - text: "● 每个Case的结果写到单独的CSV⽂件，⽂件名为：“result” + ${Case编号} + “.csv”，如result1.csv。 ● ⽂件内容格式为： ○ 分隔符统⼀使⽤：| ○ ⾸⾏必须是：id|value ○ 其中id要保证⾃增顺序"
+                - img "蚂蚁改3.png" [ref=f10e196]
+              - heading "提交评测" [level=3] [ref=f10e197]
+              - paragraph [ref=f10e198]: ● 提交程序评测时，需要把JAR包和启动脚本（统⼀命名为run.sh）打包成zip⽂件。 ○ zip your.zip your.jar run.sh
+              - paragraph [ref=f10e199]: ● 评测程序会⾃动解压your.zip，并执⾏run.sh对结果准确性和性能进⾏评测。 ○ ./run.sh [数据集snapshot目录] [结果目录]
+              - paragraph [ref=f10e200]: ● 测试数据⽂件路径由参数 [数据集snapshot目录] 指定，所有的Case结果⽂件必须写⼊到参数 [结果目录]。
+              - heading "测试环境" [level=3] [ref=f10e201]
+              - paragraph [ref=f10e202]: ● CPU：16vCPU ● 内存：64GiB ● 硬盘规格：⾃定，满⾜需求即可
+              - heading "评分规则" [level=3] [ref=f10e203]
+              - paragraph [ref=f10e204]: 基本原则：在正确实现Case的基础上，进⼀步⽐较算法性能。 ● Case基础分20分，完成Case数越多，得分越⾼，未通过结果测试不加分。 ● 程序性能分20分，执⾏时间越短，得分越⾼。
+              - heading "公平竞技" [level=3] [ref=f10e205]
+              - paragraph [ref=f10e206]: 1.参赛团队需共同维护竞赛环境的公平公正，禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩与排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，一经发现将取消比赛成绩并严肃处理。 2.DataFountain基于自动化反作弊系统、结合人工审核，赛中动态反违规、反作弊，若收到团队封禁通知，可在指定页面申诉。
+          - text: 
+    - text:   
+  - contentinfo [ref=f10e207]:
+    - generic [ref=f10e208]:
+      - generic [ref=f10e209]:
+        - generic [ref=f10e210]:
+          - generic [ref=f10e211]: 产品与服务
+          - link "案例学习" [ref=f10e213] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f10e215] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f10e217] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f10e219] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f10e220]:
+          - generic [ref=f10e221]: 关于我们
+          - link "关于DF" [ref=f10e223] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f10e225] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f10e227] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f10e229] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f10e230]:
+          - generic [ref=f10e231]: 商务合作
+          - generic [ref=f10e232]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f10e234] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f10e235]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f10e236]: 办赛咨询微信
+        - generic [ref=f10e239]: 官方公众号
+        - generic [ref=f10e242]: 选手交流群
+        - generic [ref=f10e245]:
+          - link "我要办赛" [ref=f10e246] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f10e248] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f10e250]:
+        - generic [ref=f10e251]: 合作伙伴
+        - list [ref=f10e252]:
+          - listitem [ref=f10e253]:
+            - generic [ref=f10e254]: 中国计算机学会
+            - generic [ref=f10e255]: OPPO
+          - listitem [ref=f10e256]:
+            - generic [ref=f10e257]: 北京市经信局
+            - generic [ref=f10e258]: 华为
+          - listitem [ref=f10e259]:
+            - generic [ref=f10e260]: 国家电投
+            - generic [ref=f10e261]: 蚂蚁金服
+          - listitem [ref=f10e262]:
+            - generic [ref=f10e263]: 国家电网
+            - generic [ref=f10e264]: 腾讯
+          - listitem [ref=f10e265]:
+            - generic [ref=f10e266]: 中国气象局
+            - generic [ref=f10e267]: 京东
+          - listitem [ref=f10e268]:
+            - generic [ref=f10e269]: 航天科工集团
+            - generic [ref=f10e270]: 平安产险
+          - listitem [ref=f10e271]:
+            - generic [ref=f10e272]: 鹏城实验室
+            - generic [ref=f10e273]: 清华大学
+          - listitem [ref=f10e274]:
+            - generic [ref=f10e275]: 兴业银行
+            - generic [ref=f10e276]: 中国人民大学
+          - listitem [ref=f10e277]:
+            - generic [ref=f10e278]: 建设银行
+            - generic [ref=f10e279]: 北京科技大学
+          - listitem [ref=f10e280]:
+            - generic [ref=f10e281]: 中原银行
+            - generic [ref=f10e282]: 闽江学院
+      - generic [ref=f10e283]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f10e284] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f10e285] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f10e287]:
+    - listitem [ref=f10e288] [cursor=pointer]:
+      - generic [ref=f10e290]:
+        - generic [ref=f10e291]: 
+        - generic [ref=f10e292]: 关注我们
+    - listitem [ref=f10e293] [cursor=pointer]:
+      - generic [ref=f10e295]:
+        - generic [ref=f10e296]: 
+        - generic [ref=f10e297]: 联系我们
+    - listitem [ref=f10e298] [cursor=pointer]:
+      - link " 意见反馈" [ref=f10e299]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f10e300]: 
+        - generic [ref=f10e301]: 意见反馈
+    - listitem: 

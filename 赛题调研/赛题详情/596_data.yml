@@ -1,0 +1,237 @@
+- generic [ref=f64e4]:
+  - banner [ref=f64e6]:
+    - navigation [ref=f64e7]:
+      - generic [ref=f64e8]:
+        - link [ref=f64e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f64e12]:
+            - listitem [ref=f64e13]:
+              - link "首页" [ref=f64e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f64e15]:
+              - link "竞赛" [ref=f64e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f64e17]:
+              - link "实训" [ref=f64e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f64e19]:
+              - link "社区" [ref=f64e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f64e21]:
+              - link "数据集" [ref=f64e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f64e23]:
+              - link "活动" [ref=f64e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f64e25]
+            - listitem [ref=f64e27]:
+              - link "我要办赛" [ref=f64e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f64e29]:
+            - listitem [ref=f64e31] [cursor=pointer]: 中文
+            - listitem [ref=f64e33] [cursor=pointer]: 工作台
+            - listitem [ref=f64e34]:
+              - button "登录" [ref=f64e35] [cursor=pointer]
+              - button "注册" [ref=f64e36] [cursor=pointer]
+  - generic [ref=f64e38]:
+    - generic [ref=f64e39]:
+      - generic [ref=f64e41]:
+        - generic [ref=f64e42]:
+          - generic [ref=f64e43]: 经典赛
+          - generic [ref=f64e46]:
+            - heading "Web攻击检测与分类识别" [level=2] [ref=f64e48]
+            - generic [ref=f64e49]: 中国计算机学会 & 大数据协同安全技术国家工程研究中心 & 清华大学网络研究院-北京奇虎科技有限公司网络空间测绘联合研究中心 & 360信息安全中心
+            - generic [ref=f64e56]:
+              - paragraph [ref=f64e58]:
+                - generic [ref=f64e59] [cursor=pointer]: 智能算法
+                - generic [ref=f64e60] [cursor=pointer]: 文本分类
+                - generic [ref=f64e61] [cursor=pointer]: 大数据
+                - generic [ref=f64e62] [cursor=pointer]: 互联网
+                - generic [ref=f64e63] [cursor=pointer]: 安全
+              - generic [ref=f64e64]:
+                - strong [ref=f64e65]: 队伍 / 人数
+                - generic [ref=f64e66]: 812 / 869
+              - generic [ref=f64e67]:
+                - strong [ref=f64e68]: 奖金
+                - generic [ref=f64e69]: ￥60,000
+        - generic [ref=f64e76]:
+          - generic:
+            - generic [ref=f64e78] [cursor=pointer]: 开赛
+            - generic [ref=f64e79] [cursor=pointer]: 初赛 2022.08.20 ~ 2022.11.30
+            - generic [ref=f64e81] [cursor=pointer]: 结束
+      - generic [ref=f64e84]:
+        - generic [ref=f64e86]:
+          - generic [ref=f64e87]: 报名经典赛
+          - menubar [ref=f64e89]:
+            - menuitem "赛制规则" [ref=f64e90] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f64e91] [cursor=pointer]
+            - menuitem "排行榜" [ref=f64e92] [cursor=pointer]
+            - menuitem "交流讨论" [ref=f64e93] [cursor=pointer]
+            - menuitem "常见问题" [ref=f64e94] [cursor=pointer]
+            - menuitem "邀请有礼" [ref=f64e95] [cursor=pointer]
+        - generic [ref=f64e98]:
+          - generic [ref=f64e99]:
+            - list [ref=f64e102]:
+              - listitem "数据简介" [ref=f64e103]:
+                - link "数据简介" [ref=f64e104] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "提交要求" [ref=f64e105]:
+                - link "提交要求" [ref=f64e106] [cursor=pointer]:
+                  - /url: "#_9"
+              - listitem "提交示例" [ref=f64e107]:
+                - link "提交示例" [ref=f64e108] [cursor=pointer]:
+                  - /url: "#_16"
+              - listitem "评测标准" [ref=f64e109]:
+                - link "评测标准" [ref=f64e110] [cursor=pointer]:
+                  - /url: "#_23"
+              - listitem "限制规则" [ref=f64e111]:
+                - link "限制规则" [ref=f64e112] [cursor=pointer]:
+                  - /url: "#_37"
+            - generic [ref=f64e113]:
+              - generic [ref=f64e114]:
+                - generic [ref=f64e115]:
+                  - paragraph [ref=f64e116]: 2022/08/26 22:39:29 赛题数据
+                  - paragraph [ref=f64e117]:
+                    - generic [ref=f64e119]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f64e120]: 
+                    - text: "training_dataset - MD5: BBA55272F97F3F510E8BE6869F7E66C6"
+                - generic [ref=f64e121]:
+                  - paragraph [ref=f64e122]: 2022/08/26 22:39:57 赛题数据
+                  - paragraph [ref=f64e123]:
+                    - generic [ref=f64e125]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f64e126]: 
+                    - text: "test_dataset - MD5: D836347D3946D687CB349A07A45C5B5E"
+                - generic [ref=f64e127]:
+                  - paragraph [ref=f64e128]: 2022/08/26 22:40:28 提交样例
+                  - paragraph [ref=f64e129]:
+                    - generic [ref=f64e131]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f64e132]: 
+                    - text: "submit_example - MD5: ED812A095DE4D9BC2AF6172633D8363E"
+              - generic [ref=f64e134]:
+                - heading "数据简介" [level=4] [ref=f64e135]
+                - paragraph [ref=f64e136]: 赛题训练集分为6种不同标签，共计约3.5万条数据。训练数据集字段内容主要包括： ● ID：样本编号 ● label：攻击类型编号 ● 其他：HTTP协议内容
+                - heading "提交要求" [level=4] [ref=f64e137]
+                - paragraph [ref=f64e138]:
+                  - text: 按照当前测试集格式，增加一个字段predict，predict字段表示模型预测结果，predict值与训练集中的label字段值的含义一致。提交的文件名为predict.csv。 测试集格式：包含id,method,user_agent,url,refer和body
+                  - img "图片1.jpg" [ref=f64e139]
+                - heading "提交示例" [level=4] [ref=f64e140]
+                - paragraph [ref=f64e141]:
+                  - text: 如图：增加了predict字段，对id=117的样本预测类别为0。注意提交的id编号不允许改变。
+                  - img "图片2.jpg" [ref=f64e142]
+                - heading "评测标准" [level=4] [ref=f64e143]
+                - paragraph [ref=f64e144]: 评比期间将提供无标签测试集，参赛团队需提交对该测试集每条数据的模型分类结果，即每条数据中增加一个predict字段（模型分类结果），与训练集label字段含义保持一致。 评估程序将模型预测结果predict与标准答案label对比，统计精确率、召回率和F1，最终以F1为准。
+                - table [ref=f64e145]:
+                  - rowgroup [ref=f64e146]:
+                    - row [ref=f64e147]:
+                      - columnheader "标签" [ref=f64e148]
+                      - columnheader "分类为正标签" [ref=f64e149]
+                      - columnheader "分类为负标签" [ref=f64e150]
+                  - rowgroup [ref=f64e151]:
+                    - row [ref=f64e152]:
+                      - cell "正标签" [ref=f64e153]
+                      - cell "TP" [ref=f64e154]
+                      - cell "FN" [ref=f64e155]
+                    - row [ref=f64e156]:
+                      - cell "负标签" [ref=f64e157]
+                      - cell "FP" [ref=f64e158]
+                      - cell "TN" [ref=f64e159]
+                - paragraph [ref=f64e160]: 精确率计算公式：Precision = TP/(TP + FP) 召回率计算公式：Recall = TP/(TP + FN) F1计算公式：F1 = 2 * Precision * Recall/(Precision + Recall) 注：该F1为 macro F1
+                - heading "限制规则" [level=4] [ref=f64e161]
+                - paragraph [ref=f64e162]: ● 禁止多模型融合 ● 本赛题编程语言要求为python ● 数据禁止外泄用作其他用途，只限于本赛题使用
+          - text: 
+    - text:   
+  - contentinfo [ref=f64e163]:
+    - generic [ref=f64e164]:
+      - generic [ref=f64e165]:
+        - generic [ref=f64e166]:
+          - generic [ref=f64e167]: 产品与服务
+          - link "案例学习" [ref=f64e169] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f64e171] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f64e173] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f64e175] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f64e176]:
+          - generic [ref=f64e177]: 关于我们
+          - link "关于DF" [ref=f64e179] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f64e181] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f64e183] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f64e185] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f64e186]:
+          - generic [ref=f64e187]: 商务合作
+          - generic [ref=f64e188]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f64e190] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f64e191]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f64e192]: 办赛咨询微信
+        - generic [ref=f64e195]: 官方公众号
+        - generic [ref=f64e198]: 选手交流群
+        - generic [ref=f64e201]:
+          - link "我要办赛" [ref=f64e202] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f64e204] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f64e206]:
+        - generic [ref=f64e207]: 合作伙伴
+        - list [ref=f64e208]:
+          - listitem [ref=f64e209]:
+            - generic [ref=f64e210]: 中国计算机学会
+            - generic [ref=f64e211]: OPPO
+          - listitem [ref=f64e212]:
+            - generic [ref=f64e213]: 北京市经信局
+            - generic [ref=f64e214]: 华为
+          - listitem [ref=f64e215]:
+            - generic [ref=f64e216]: 国家电投
+            - generic [ref=f64e217]: 蚂蚁金服
+          - listitem [ref=f64e218]:
+            - generic [ref=f64e219]: 国家电网
+            - generic [ref=f64e220]: 腾讯
+          - listitem [ref=f64e221]:
+            - generic [ref=f64e222]: 中国气象局
+            - generic [ref=f64e223]: 京东
+          - listitem [ref=f64e224]:
+            - generic [ref=f64e225]: 航天科工集团
+            - generic [ref=f64e226]: 平安产险
+          - listitem [ref=f64e227]:
+            - generic [ref=f64e228]: 鹏城实验室
+            - generic [ref=f64e229]: 清华大学
+          - listitem [ref=f64e230]:
+            - generic [ref=f64e231]: 兴业银行
+            - generic [ref=f64e232]: 中国人民大学
+          - listitem [ref=f64e233]:
+            - generic [ref=f64e234]: 建设银行
+            - generic [ref=f64e235]: 北京科技大学
+          - listitem [ref=f64e236]:
+            - generic [ref=f64e237]: 中原银行
+            - generic [ref=f64e238]: 闽江学院
+      - generic [ref=f64e239]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f64e240] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f64e241] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f64e243]:
+    - listitem [ref=f64e244] [cursor=pointer]:
+      - generic [ref=f64e246]:
+        - generic [ref=f64e247]: 
+        - generic [ref=f64e248]: 关注我们
+    - listitem [ref=f64e249] [cursor=pointer]:
+      - generic [ref=f64e251]:
+        - generic [ref=f64e252]: 
+        - generic [ref=f64e253]: 联系我们
+    - listitem [ref=f64e254] [cursor=pointer]:
+      - link " 意见反馈" [ref=f64e255]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f64e256]: 
+        - generic [ref=f64e257]: 意见反馈
+    - listitem: 

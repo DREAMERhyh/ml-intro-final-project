@@ -1,0 +1,462 @@
+- generic [ref=f48e4]:
+  - banner [ref=f48e6]:
+    - navigation [ref=f48e7]:
+      - generic [ref=f48e8]:
+        - link [ref=f48e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f48e12]:
+            - listitem [ref=f48e13]:
+              - link "首页" [ref=f48e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f48e15]:
+              - link "竞赛" [ref=f48e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f48e17]:
+              - link "实训" [ref=f48e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f48e19]:
+              - link "社区" [ref=f48e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f48e21]:
+              - link "数据集" [ref=f48e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f48e23]:
+              - link "活动" [ref=f48e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f48e25]
+            - listitem [ref=f48e27]:
+              - link "我要办赛" [ref=f48e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f48e29]:
+            - listitem [ref=f48e31] [cursor=pointer]: 中文
+            - listitem [ref=f48e33] [cursor=pointer]: 工作台
+            - listitem [ref=f48e34]:
+              - button "登录" [ref=f48e35] [cursor=pointer]
+              - button "注册" [ref=f48e36] [cursor=pointer]
+  - generic [ref=f48e38]:
+    - generic [ref=f48e39]:
+      - generic [ref=f48e41]:
+        - generic [ref=f48e42]:
+          - generic [ref=f48e43]: 大奖赛
+          - generic [ref=f48e46]:
+            - heading "自动驾驶三维点云分割" [level=2] [ref=f48e48]
+            - generic [ref=f48e49]: 中国计算机学会 & 阿里巴巴集团
+            - generic [ref=f48e56]:
+              - paragraph [ref=f48e58]:
+                - generic [ref=f48e59] [cursor=pointer]: 智能算法
+                - generic [ref=f48e60] [cursor=pointer]: 图像分类
+                - generic [ref=f48e61] [cursor=pointer]: 图像分割
+                - generic [ref=f48e62] [cursor=pointer]: 汽车
+              - generic [ref=f48e63]:
+                - strong [ref=f48e64]: 队伍 / 人数
+                - generic [ref=f48e65]: 1422 / 1681
+              - generic [ref=f48e66]:
+                - strong [ref=f48e67]: 奖金
+                - generic [ref=f48e68]: ￥1,000,000
+        - generic [ref=f48e79]:
+          - generic:
+            - generic [ref=f48e81] [cursor=pointer]: 开赛
+            - generic [ref=f48e82] [cursor=pointer]: 初赛 2018.08.28 ~ 2018.10.21
+            - generic [ref=f48e84] [cursor=pointer]: A 榜
+            - generic [ref=f48e86] [cursor=pointer]: B 榜
+            - generic [ref=f48e88] [cursor=pointer]: 复赛 2018.10.26 ~ 2018.11.11
+            - generic [ref=f48e90] [cursor=pointer]: A 榜
+            - generic [ref=f48e92] [cursor=pointer]: B 榜
+            - generic [ref=f48e94] [cursor=pointer]: 结束
+      - generic [ref=f48e97]:
+        - generic [ref=f48e99]:
+          - generic [ref=f48e100]: 不可报名
+          - menubar [ref=f48e101]:
+            - menuitem "赛制规则" [ref=f48e102] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f48e103] [cursor=pointer]
+            - menuitem "排行榜" [ref=f48e104] [cursor=pointer]
+            - menuitem "常见问题" [ref=f48e105] [cursor=pointer]
+        - generic [ref=f48e107]:
+          - generic [ref=f48e108]:
+            - list [ref=f48e111]:
+              - listitem "数据背景" [ref=f48e112]:
+                - link "数据背景" [ref=f48e113] [cursor=pointer]:
+                  - /url: "#_2"
+              - listitem "数据说明" [ref=f48e114]:
+                - link "数据说明" [ref=f48e115] [cursor=pointer]:
+                  - /url: "#_6"
+              - listitem "作品要求" [ref=f48e116]:
+                - link "作品要求" [ref=f48e117] [cursor=pointer]:
+                  - /url: "#_26"
+              - listitem "评分方式" [ref=f48e118]:
+                - link "评分方式" [ref=f48e119] [cursor=pointer]:
+                  - /url: "#_32"
+            - generic [ref=f48e120]:
+              - generic [ref=f48e121]:
+                - generic [ref=f48e122]:
+                  - paragraph [ref=f48e123]: 2018/09/05 12:22:19 赛题数据
+                  - paragraph [ref=f48e124]:
+                    - generic [ref=f48e126]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f48e127]: 
+                    - text: "BDCI 2018-自动驾驶三维点云分割-训练集-MD5: F8477093FAB848BD508AA00675A3384A"
+                - generic [ref=f48e128]:
+                  - paragraph [ref=f48e129]: 2018/09/05 12:22:22 赛题数据
+                  - paragraph [ref=f48e130]:
+                    - generic [ref=f48e132]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f48e133]: 
+                    - text: "BDCI 2018-自动驾驶三维点云分割-测试集-MD5: 417FE7769557794D67BA653FB002762C"
+                - generic [ref=f48e134]:
+                  - paragraph [ref=f48e135]: 2018/09/07 17:52:56 赛题数据
+                  - paragraph [ref=f48e136]:
+                    - generic [ref=f48e138]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f48e139]: 
+                    - text: "训练集补充数据 - MD5: D7FF0DF4CA28AB6D1341B7DF055BE7F8"
+                - generic [ref=f48e140]:
+                  - paragraph [ref=f48e141]: 2018/09/05 12:22:15 提交样例
+                  - paragraph [ref=f48e142]:
+                    - generic [ref=f48e144]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f48e145]: 
+                    - text: "BDCI 2018-自动驾驶三维点云分割-提交样例-MD5: 35695D128E41E96DCD878AEECDEF74DA"
+                - generic [ref=f48e146]:
+                  - paragraph [ref=f48e147]: 2018/09/26 18:23:56 示例程序
+                  - paragraph [ref=f48e148]:
+                    - generic [ref=f48e150]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f48e151]: 
+                    - text: "评测程序样例 MD5: 61BD29BA026E360B7388712B8010E2A2"
+              - generic [ref=f48e153]:
+                - paragraph [ref=f48e154]: 注：成功报名本赛题后才可以下载数据。
+                - heading "数据背景" [level=4] [ref=f48e155]
+                - paragraph [ref=f48e156]: 数据主要来源于采集车在街道行进过程中收集的数据，然后经过标注其中出现的车辆，行人等障碍物，用于算法训练，最后可能用来进行三维场景的感知，为自动驾驶提供感知层次的信息。
+                - heading "数据说明" [level=4] [ref=f48e157]
+                - paragraph [ref=f48e158]: 训练集文件zip解压后，包含三个文件目录
+                - table [ref=f48e159]:
+                  - rowgroup [ref=f48e160]:
+                    - row [ref=f48e161]:
+                      - columnheader "文件夹名称" [ref=f48e162]
+                      - columnheader "说明" [ref=f48e163]
+                  - rowgroup [ref=f48e164]:
+                    - row [ref=f48e165]:
+                      - cell "pts" [ref=f48e166]
+                      - cell "三维坐标，文件每行有三个数值，分别是x、y、z坐标" [ref=f48e167]
+                    - row [ref=f48e168]:
+                      - cell "intensity" [ref=f48e169]
+                      - cell "强度值， 与每个三维坐标点一一对应" [ref=f48e170]
+                    - row [ref=f48e171]:
+                      - cell "category" [ref=f48e172]
+                      - 'cell "点所标注的类型， 值域为[0,7]. 类型定义为： {‘DontCare’: 0, ‘cyclist’: 1, ‘tricycle’: 2, ‘sm allMot’:3, ‘bigMot’: 4, ‘pedestrian’: 5, ‘crowds’: 6, ‘unknown’: 7}" [ref=f48e173]'
+                - blockquote [ref=f48e174]:
+                  - paragraph [ref=f48e175]: 每个文件夹内包含多个文件，每个文件名称为一个唯一ID， 可以在pts、intensity、category三个中找到对应的名字。
+                - paragraph [ref=f48e176]: 测试集文件zip解压后，包含两个文件目录
+                - table [ref=f48e177]:
+                  - rowgroup [ref=f48e178]:
+                    - row [ref=f48e179]:
+                      - columnheader "文件夹名称" [ref=f48e180]
+                      - columnheader "说明" [ref=f48e181]
+                  - rowgroup [ref=f48e182]:
+                    - row [ref=f48e183]:
+                      - cell "pts" [ref=f48e184]
+                      - cell "三维坐标，文件每行有三个数值，分别是x、y、z坐标" [ref=f48e185]
+                    - row [ref=f48e186]:
+                      - cell "intensity" [ref=f48e187]
+                      - cell "强度值， 与每个三维坐标点一一对应" [ref=f48e188]
+                - heading "作品要求" [level=4] [ref=f48e189]
+                - paragraph [ref=f48e190]: 参赛者给出测试数据中每个点的类别预测（每帧输出一个和测试数据文件同名的.csv文件，文件中保存每个点的对应识别类别（0到7的整型数据，0表示背景类））
+                - paragraph [ref=f48e191]: 要求上传打包后的 zip文件包含于pts文件夹名名称相同的文件。具体可参看提交样例。
+                - heading "评分方式" [level=4] [ref=f48e192]
+                - paragraph [ref=f48e193]: 评分方式是按照evaluation的结果，大赛evaluation的方式是评估每一个类别的IOU, 然后计算七个类别的平均IOU, 在平均IOU相等情况下，按照子类别的打分进行排序。IOU计算过公式如下：
+                - paragraph [ref=f48e194]:
+                  - generic [ref=f48e196]:
+                    - math [ref=f48e198]:
+                      - generic [ref=f48e200]:
+                        - generic [ref=f48e201]: I
+                        - generic [ref=f48e202]: O
+                        - generic [ref=f48e203]:
+                          - generic [ref=f48e204]: U
+                          - generic [ref=f48e205]:
+                            - generic [ref=f48e206]: c
+                            - generic [ref=f48e207]: a
+                            - generic [ref=f48e208]: t
+                            - generic [ref=f48e209]: e
+                            - generic [ref=f48e210]: g
+                            - generic [ref=f48e211]: o
+                            - generic [ref=f48e212]: r
+                            - generic [ref=f48e213]: "y"
+                        - generic [ref=f48e214]: =
+                        - generic [ref=f48e215]:
+                          - generic [ref=f48e216]:
+                            - generic [ref=f48e217]: I
+                            - generic [ref=f48e218]: "n"
+                            - generic [ref=f48e219]: t
+                            - generic [ref=f48e220]: e
+                            - generic [ref=f48e221]: r
+                            - generic [ref=f48e222]: s
+                            - generic [ref=f48e223]: e
+                            - generic [ref=f48e224]: c
+                            - generic [ref=f48e225]: t
+                            - generic [ref=f48e226]: i
+                            - generic [ref=f48e227]: o
+                            - generic [ref=f48e228]:
+                              - generic [ref=f48e229]: "n"
+                              - generic [ref=f48e230]:
+                                - generic [ref=f48e231]: t
+                                - generic [ref=f48e232]: e
+                                - generic [ref=f48e233]: s
+                                - generic [ref=f48e234]: t
+                                - generic [ref=f48e235]: /
+                                - generic [ref=f48e236]: g
+                                - generic [ref=f48e237]: t
+                          - generic [ref=f48e238]:
+                            - generic [ref=f48e239]: U
+                            - generic [ref=f48e240]: "n"
+                            - generic [ref=f48e241]: i
+                            - generic [ref=f48e242]: o
+                            - generic [ref=f48e243]:
+                              - generic [ref=f48e244]: "n"
+                              - generic [ref=f48e245]:
+                                - generic [ref=f48e246]: t
+                                - generic [ref=f48e247]: e
+                                - generic [ref=f48e248]: s
+                                - generic [ref=f48e249]: t
+                                - generic [ref=f48e250]: /
+                                - generic [ref=f48e251]: g
+                                - generic [ref=f48e252]: t
+                    - generic [ref=f48e253]:
+                      - generic [ref=f48e254]:
+                        - text: IO
+                        - generic [ref=f48e255]:
+                          - text: U
+                          - generic [ref=f48e256]: category
+                        - text: =
+                      - generic [ref=f48e270]:
+                        - generic [ref=f48e271]:
+                          - text: Unio
+                          - generic [ref=f48e272]:
+                            - text: "n"
+                            - generic [ref=f48e273]: test/gt
+                        - generic [ref=f48e283]:
+                          - text: Intersectio
+                          - generic [ref=f48e284]:
+                            - text: "n"
+                            - generic [ref=f48e285]: test/gt
+                - paragraph [ref=f48e297]:
+                  - text: 其中
+                  - generic [ref=f48e298]:
+                    - math [ref=f48e300]:
+                      - generic [ref=f48e302]:
+                        - generic [ref=f48e303]: I
+                        - generic [ref=f48e304]: O
+                        - generic [ref=f48e305]:
+                          - generic [ref=f48e306]: U
+                          - generic [ref=f48e307]:
+                            - generic [ref=f48e308]: c
+                            - generic [ref=f48e309]: a
+                            - generic [ref=f48e310]: t
+                            - generic [ref=f48e311]: e
+                            - generic [ref=f48e312]: g
+                            - generic [ref=f48e313]: o
+                            - generic [ref=f48e314]: r
+                            - generic [ref=f48e315]: "y"
+                    - generic [ref=f48e317]:
+                      - text: IO
+                      - generic [ref=f48e318]:
+                        - text: U
+                        - generic [ref=f48e319]: category
+                  - text: 表示是每个类的iou值，
+                  - generic [ref=f48e328]:
+                    - math [ref=f48e330]:
+                      - generic [ref=f48e332]:
+                        - generic [ref=f48e333]: I
+                        - generic [ref=f48e334]: "n"
+                        - generic [ref=f48e335]: t
+                        - generic [ref=f48e336]: e
+                        - generic [ref=f48e337]: r
+                        - generic [ref=f48e338]: s
+                        - generic [ref=f48e339]: e
+                        - generic [ref=f48e340]: c
+                        - generic [ref=f48e341]: t
+                        - generic [ref=f48e342]: i
+                        - generic [ref=f48e343]: o
+                        - generic [ref=f48e344]:
+                          - generic [ref=f48e345]: "n"
+                          - generic [ref=f48e346]:
+                            - generic [ref=f48e347]: t
+                            - generic [ref=f48e348]: e
+                            - generic [ref=f48e349]: s
+                            - generic [ref=f48e350]: t
+                            - generic [ref=f48e351]: /
+                            - generic [ref=f48e352]: g
+                            - generic [ref=f48e353]: t
+                    - generic [ref=f48e355]:
+                      - text: Intersectio
+                      - generic [ref=f48e356]:
+                        - text: "n"
+                        - generic [ref=f48e357]: test/gt
+                  - text: "表示的是在测试结果中，每一帧提交结果与gt中一致的点的个数交集合，Unionn_{test/gt}表示的是测试结果和gt都预测为某类的并集合。"
+                - paragraph [ref=f48e366]:
+                  - text: 类别平均IOU：
+                  - generic [ref=f48e367]:
+                    - math [ref=f48e369]:
+                      - generic [ref=f48e371]:
+                        - generic [ref=f48e372]: I
+                        - generic [ref=f48e373]: O
+                        - generic [ref=f48e374]:
+                          - generic [ref=f48e375]: U
+                          - generic [ref=f48e376]:
+                            - generic [ref=f48e377]: c
+                            - generic [ref=f48e378]: a
+                            - generic [ref=f48e379]: t
+                            - generic [ref=f48e380]: e
+                            - generic [ref=f48e381]: g
+                            - generic [ref=f48e382]: o
+                            - generic [ref=f48e383]: r
+                            - generic [ref=f48e384]: "y"
+                    - generic [ref=f48e386]:
+                      - text: IO
+                      - generic [ref=f48e387]:
+                        - text: U
+                        - generic [ref=f48e388]: category
+                  - text: 计算公式如下：
+                - paragraph [ref=f48e397]:
+                  - generic [ref=f48e399]:
+                    - math [ref=f48e401]:
+                      - generic [ref=f48e403]:
+                        - generic [ref=f48e404]: I
+                        - generic [ref=f48e405]: O
+                        - generic [ref=f48e406]:
+                          - generic [ref=f48e407]: U
+                          - generic [ref=f48e408]:
+                            - generic [ref=f48e409]: c
+                            - generic [ref=f48e410]: a
+                            - generic [ref=f48e411]: t
+                            - generic [ref=f48e412]: e
+                            - generic [ref=f48e413]: g
+                            - generic [ref=f48e414]: o
+                            - generic [ref=f48e415]: r
+                            - generic [ref=f48e416]: "y"
+                        - generic [ref=f48e417]: =
+                        - generic [ref=f48e418]:
+                          - generic [ref=f48e419]: "1"
+                          - generic [ref=f48e420]: "7"
+                        - generic [ref=f48e421]:
+                          - generic [ref=f48e422]: ∑
+                          - generic [ref=f48e423]: i
+                          - generic [ref=f48e424]: "7"
+                        - generic [ref=f48e425]: I
+                        - generic [ref=f48e426]: O
+                        - generic [ref=f48e427]:
+                          - generic [ref=f48e428]: U
+                          - generic [ref=f48e429]: i
+                    - generic [ref=f48e430]:
+                      - generic [ref=f48e431]:
+                        - text: IO
+                        - generic [ref=f48e432]:
+                          - text: U
+                          - generic [ref=f48e433]: category
+                        - text: =
+                      - generic [ref=f48e442]:
+                        - generic [ref=f48e447]:
+                          - generic [ref=f48e448]: "7"
+                          - generic [ref=f48e450]: "1"
+                        - generic [ref=f48e457]:
+                          - generic [ref=f48e458]: i
+                          - generic [ref=f48e460]: ∑
+                          - generic [ref=f48e461]: "7"
+                        - text: IO
+                        - generic [ref=f48e465]:
+                          - text: U
+                          - generic [ref=f48e466]: i
+                - paragraph [ref=f48e474]: i表示要评估的类别，7表示类别总数。
+          - text: 
+    - text:  
+  - contentinfo [ref=f48e475]:
+    - generic [ref=f48e476]:
+      - generic [ref=f48e477]:
+        - generic [ref=f48e478]:
+          - generic [ref=f48e479]: 产品与服务
+          - link "案例学习" [ref=f48e481] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f48e483] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f48e485] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f48e487] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f48e488]:
+          - generic [ref=f48e489]: 关于我们
+          - link "关于DF" [ref=f48e491] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f48e493] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f48e495] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f48e497] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f48e498]:
+          - generic [ref=f48e499]: 商务合作
+          - generic [ref=f48e500]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f48e502] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f48e503]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f48e504]: 办赛咨询微信
+        - generic [ref=f48e507]: 官方公众号
+        - generic [ref=f48e510]: 选手交流群
+        - generic [ref=f48e513]:
+          - link "我要办赛" [ref=f48e514] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f48e516] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f48e518]:
+        - generic [ref=f48e519]: 合作伙伴
+        - list [ref=f48e520]:
+          - listitem [ref=f48e521]:
+            - generic [ref=f48e522]: 中国计算机学会
+            - generic [ref=f48e523]: OPPO
+          - listitem [ref=f48e524]:
+            - generic [ref=f48e525]: 北京市经信局
+            - generic [ref=f48e526]: 华为
+          - listitem [ref=f48e527]:
+            - generic [ref=f48e528]: 国家电投
+            - generic [ref=f48e529]: 蚂蚁金服
+          - listitem [ref=f48e530]:
+            - generic [ref=f48e531]: 国家电网
+            - generic [ref=f48e532]: 腾讯
+          - listitem [ref=f48e533]:
+            - generic [ref=f48e534]: 中国气象局
+            - generic [ref=f48e535]: 京东
+          - listitem [ref=f48e536]:
+            - generic [ref=f48e537]: 航天科工集团
+            - generic [ref=f48e538]: 平安产险
+          - listitem [ref=f48e539]:
+            - generic [ref=f48e540]: 鹏城实验室
+            - generic [ref=f48e541]: 清华大学
+          - listitem [ref=f48e542]:
+            - generic [ref=f48e543]: 兴业银行
+            - generic [ref=f48e544]: 中国人民大学
+          - listitem [ref=f48e545]:
+            - generic [ref=f48e546]: 建设银行
+            - generic [ref=f48e547]: 北京科技大学
+          - listitem [ref=f48e548]:
+            - generic [ref=f48e549]: 中原银行
+            - generic [ref=f48e550]: 闽江学院
+      - generic [ref=f48e551]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f48e552] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f48e553] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f48e555]:
+    - listitem [ref=f48e556] [cursor=pointer]:
+      - generic [ref=f48e558]:
+        - generic [ref=f48e559]: 
+        - generic [ref=f48e560]: 关注我们
+    - listitem [ref=f48e561] [cursor=pointer]:
+      - generic [ref=f48e563]:
+        - generic [ref=f48e564]: 
+        - generic [ref=f48e565]: 联系我们
+    - listitem [ref=f48e566] [cursor=pointer]:
+      - link " 意见反馈" [ref=f48e567]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f48e568]: 
+        - generic [ref=f48e569]: 意见反馈
+    - listitem: 

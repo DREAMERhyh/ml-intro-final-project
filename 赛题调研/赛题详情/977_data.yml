@@ -1,0 +1,228 @@
+- generic [ref=f14e4]:
+  - banner [ref=f14e6]:
+    - navigation [ref=f14e7]:
+      - generic [ref=f14e8]:
+        - link [ref=f14e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f14e12]:
+            - listitem [ref=f14e13]:
+              - link "首页" [ref=f14e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f14e15]:
+              - link "竞赛" [ref=f14e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f14e17]:
+              - link "实训" [ref=f14e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f14e19]:
+              - link "社区" [ref=f14e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f14e21]:
+              - link "数据集" [ref=f14e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f14e23]:
+              - link "活动" [ref=f14e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f14e25]
+            - listitem [ref=f14e27]:
+              - link "我要办赛" [ref=f14e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f14e29]:
+            - listitem [ref=f14e31] [cursor=pointer]: 中文
+            - listitem [ref=f14e33] [cursor=pointer]: 工作台
+            - listitem [ref=f14e34]:
+              - button "登录" [ref=f14e35] [cursor=pointer]
+              - button "注册" [ref=f14e36] [cursor=pointer]
+  - generic [ref=f14e38]:
+    - generic [ref=f14e39]:
+      - generic [ref=f14e41]:
+        - generic [ref=f14e42]:
+          - generic [ref=f14e43]: 大奖赛
+          - generic [ref=f14e46]:
+            - heading "文心一言插件设计与开发" [level=2] [ref=f14e48]
+            - generic [ref=f14e49]: 中国计算机学会 & 文心一言
+            - generic [ref=f14e56]:
+              - paragraph [ref=f14e58]:
+                - generic [ref=f14e59] [cursor=pointer]: 智能算法
+                - generic [ref=f14e60] [cursor=pointer]: 大语言模型
+                - generic [ref=f14e61] [cursor=pointer]: 人工智能
+                - generic [ref=f14e62] [cursor=pointer]: 互联网
+              - generic [ref=f14e63]:
+                - strong [ref=f14e64]: 队伍 / 人数
+                - generic [ref=f14e65]: 282 / 383
+              - generic [ref=f14e66]:
+                - strong [ref=f14e67]: 奖金
+                - generic [ref=f14e68]: ￥100,000
+        - generic [ref=f14e78]:
+          - generic:
+            - generic [ref=f14e80] [cursor=pointer]: 开赛
+            - generic [ref=f14e81] [cursor=pointer]: 初赛 2023.09.25 ~ 2023.11.27
+            - generic [ref=f14e83] [cursor=pointer]: 决赛 2023.12.15 ~ 2023.12.25
+            - generic [ref=f14e85] [cursor=pointer]: A 榜
+            - generic [ref=f14e87] [cursor=pointer]: B 榜
+            - generic [ref=f14e89] [cursor=pointer]: 结束
+      - generic [ref=f14e92]:
+        - generic [ref=f14e94]:
+          - generic [ref=f14e95]: 不可报名
+          - menubar [ref=f14e96]:
+            - menuitem "赛制规则" [ref=f14e97] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f14e98] [cursor=pointer]
+            - menuitem "排行榜" [ref=f14e99] [cursor=pointer]
+            - menuitem "常见问题" [ref=f14e100] [cursor=pointer]
+            - menuitem "邀请有礼" [ref=f14e101] [cursor=pointer]
+        - generic [ref=f14e104]:
+          - generic [ref=f14e105]:
+            - list [ref=f14e108]:
+              - listitem "注意事项" [ref=f14e109]:
+                - link "注意事项" [ref=f14e110] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "赛题任务" [ref=f14e111]:
+                - link "赛题任务" [ref=f14e112] [cursor=pointer]:
+                  - /url: "#_10"
+              - listitem "提交要求" [ref=f14e113]:
+                - link "提交要求" [ref=f14e114] [cursor=pointer]:
+                  - /url: "#_16"
+              - listitem "提交示例" [ref=f14e115]:
+                - link "提交示例" [ref=f14e116] [cursor=pointer]:
+                  - /url: "#_22"
+              - listitem "评测标准" [ref=f14e117]:
+                - link "评测标准" [ref=f14e118] [cursor=pointer]:
+                  - /url: "#_27"
+              - listitem "公平竞技" [ref=f14e119]:
+                - link "公平竞技" [ref=f14e120] [cursor=pointer]:
+                  - /url: "#_30"
+            - generic [ref=f14e123]:
+              - heading "注意事项" [level=3] [ref=f14e124]
+              - paragraph [ref=f14e125]: 参赛选手须使用深度学习平台飞桨进行模型的设计训练和预测，不得使用其他相关平台、框架及任何飞桨中未包含的学习方法参赛。
+              - paragraph [ref=f14e126]: 本赛题以BDCI大赛官方竞赛平台评测结果为准，除BDCI官方竞赛平台以外，百度飞桨AI Studio作为官方指定的竞赛日常训练平台，可为参赛选手练习机会，需要的参赛选手可在百度飞桨AI Studio平台注册报名进行练习。 同时，在AI Studio上提交还获取伴手礼+方案优化指导。
+              - paragraph [ref=f14e127]: "AI Studio平台报名地址: [待补充]"
+              - heading "赛题任务" [level=3] [ref=f14e128]
+              - paragraph [ref=f14e129]:
+                - text: 本次开发赛的参赛作品应为具有适用场景和对应功能的原创性文心一言插件，期望参赛队伍以文心一言平台的插件机制为基础，设计和开发具有实际使用场景的创新应用。本次开发赛将聚焦
+                - strong [ref=f14e130]: 信息或数据增强、多模态能力或服务增强
+                - text: 两个插件设计方向，鼓励参赛队伍基于自身对用户需求和痛点的洞察，通过插件设计来扩展大模型的能力边界，补齐大语言模型对于
+                - strong [ref=f14e131]:
+                  - text: 专业领域信息（如法律、医疗）、实时数据（如新闻、股票）、以及多模态技术（如图像和音视频的理解生成）
+                  - strong [ref=f14e132]: 的短板。作品范围包括但不限于
+                  - text: 新闻资讯、教育学术、办公效率、学习效率、社会公益、游戏娱乐、专业知识问答
+                - text: 等。参赛作品必须遵循文心一言插件的
+                - link "开发指南" [ref=f14e133] [cursor=pointer]:
+                  - /url: https://yiyan.baidu.com/developer/doc
+                - text: 、开发标准等相关协议及规定，并且能够在文心一言平台上正常运行。
+              - paragraph [ref=f14e134]:
+                - img "文心1.png" [ref=f14e135]
+              - heading "提交要求" [level=3] [ref=f14e136]
+              - paragraph [ref=f14e137]:
+                - strong [ref=f14e138]: 初赛阶段
+                - text: ：插件设计与开发方案提交
+              - paragraph [ref=f14e139]:
+                - strong [ref=f14e140]: 决赛阶段
+                - text: ：插件配置文件提交
+              - heading "提交示例" [level=3] [ref=f14e141]
+              - paragraph [ref=f14e142]:
+                - text: （1）插件设计与开发方案
+                - link "提交模板" [ref=f14e143] [cursor=pointer]:
+                  - /url: https://docs.qq.com/doc/DSU15ekxDcGR0eGFv
+                - text: 链接。 （2）插件配置文件demo：以本地调试为例，提供一套示例demo文件
+                - link "百度网盘下载链接" [ref=f14e144] [cursor=pointer]:
+                  - /url: https://pan.baidu.com/share/init?surl=K7wjPMPMprxtosnF5D-3tQ&pwd=q7xa
+                - text: "，提取码: q7xa，可以方便快速跑通。"
+              - heading "评测标准" [level=3] [ref=f14e145]
+              - paragraph [ref=f14e146]:
+                - img "文心2.png" [ref=f14e147]
+              - heading "公平竞技" [level=3] [ref=f14e148]
+              - paragraph [ref=f14e149]: 1.参赛团队需共同维护竞赛环境的公平公正，禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩与排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，一经发现将取消比赛成绩并严肃处理。 2.DataFountain基于自动化反作弊系统、结合人工审核，赛中动态反违规、反作弊，若收到团队封禁通知，可在指定页面申诉。
+          - text: 
+    - text:   
+  - contentinfo [ref=f14e150]:
+    - generic [ref=f14e151]:
+      - generic [ref=f14e152]:
+        - generic [ref=f14e153]:
+          - generic [ref=f14e154]: 产品与服务
+          - link "案例学习" [ref=f14e156] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f14e158] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f14e160] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f14e162] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f14e163]:
+          - generic [ref=f14e164]: 关于我们
+          - link "关于DF" [ref=f14e166] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f14e168] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f14e170] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f14e172] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f14e173]:
+          - generic [ref=f14e174]: 商务合作
+          - generic [ref=f14e175]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f14e177] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f14e178]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f14e179]: 办赛咨询微信
+        - generic [ref=f14e182]: 官方公众号
+        - generic [ref=f14e185]: 选手交流群
+        - generic [ref=f14e188]:
+          - link "我要办赛" [ref=f14e189] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f14e191] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f14e193]:
+        - generic [ref=f14e194]: 合作伙伴
+        - list [ref=f14e195]:
+          - listitem [ref=f14e196]:
+            - generic [ref=f14e197]: 中国计算机学会
+            - generic [ref=f14e198]: OPPO
+          - listitem [ref=f14e199]:
+            - generic [ref=f14e200]: 北京市经信局
+            - generic [ref=f14e201]: 华为
+          - listitem [ref=f14e202]:
+            - generic [ref=f14e203]: 国家电投
+            - generic [ref=f14e204]: 蚂蚁金服
+          - listitem [ref=f14e205]:
+            - generic [ref=f14e206]: 国家电网
+            - generic [ref=f14e207]: 腾讯
+          - listitem [ref=f14e208]:
+            - generic [ref=f14e209]: 中国气象局
+            - generic [ref=f14e210]: 京东
+          - listitem [ref=f14e211]:
+            - generic [ref=f14e212]: 航天科工集团
+            - generic [ref=f14e213]: 平安产险
+          - listitem [ref=f14e214]:
+            - generic [ref=f14e215]: 鹏城实验室
+            - generic [ref=f14e216]: 清华大学
+          - listitem [ref=f14e217]:
+            - generic [ref=f14e218]: 兴业银行
+            - generic [ref=f14e219]: 中国人民大学
+          - listitem [ref=f14e220]:
+            - generic [ref=f14e221]: 建设银行
+            - generic [ref=f14e222]: 北京科技大学
+          - listitem [ref=f14e223]:
+            - generic [ref=f14e224]: 中原银行
+            - generic [ref=f14e225]: 闽江学院
+      - generic [ref=f14e226]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f14e227] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f14e228] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f14e230]:
+    - listitem [ref=f14e231] [cursor=pointer]:
+      - generic [ref=f14e233]:
+        - generic [ref=f14e234]: 
+        - generic [ref=f14e235]: 关注我们
+    - listitem [ref=f14e236] [cursor=pointer]:
+      - generic [ref=f14e238]:
+        - generic [ref=f14e239]: 
+        - generic [ref=f14e240]: 联系我们
+    - listitem [ref=f14e241] [cursor=pointer]:
+      - link " 意见反馈" [ref=f14e242]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f14e243]: 
+        - generic [ref=f14e244]: 意见反馈
+    - listitem: 

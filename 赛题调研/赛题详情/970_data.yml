@@ -1,0 +1,403 @@
+- generic [ref=f30e4]:
+  - banner [ref=f30e6]:
+    - navigation [ref=f30e7]:
+      - generic [ref=f30e8]:
+        - link [ref=f30e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f30e12]:
+            - listitem [ref=f30e13]:
+              - link "首页" [ref=f30e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f30e15]:
+              - link "竞赛" [ref=f30e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f30e17]:
+              - link "实训" [ref=f30e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f30e19]:
+              - link "社区" [ref=f30e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f30e21]:
+              - link "数据集" [ref=f30e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f30e23]:
+              - link "活动" [ref=f30e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f30e25]
+            - listitem [ref=f30e27]:
+              - link "我要办赛" [ref=f30e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f30e29]:
+            - listitem [ref=f30e31] [cursor=pointer]: 中文
+            - listitem [ref=f30e33] [cursor=pointer]: 工作台
+            - listitem [ref=f30e34]:
+              - button "登录" [ref=f30e35] [cursor=pointer]
+              - button "注册" [ref=f30e36] [cursor=pointer]
+  - generic [ref=f30e38]:
+    - generic [ref=f30e39]:
+      - generic [ref=f30e42]:
+        - generic [ref=f30e43]: 训练赛
+        - generic [ref=f30e46]:
+          - heading "大型多人在线角色扮演游戏中玩家充值金额预测" [level=2] [ref=f30e48]
+          - generic [ref=f30e49]: 中国计算机学会
+          - generic [ref=f30e56]:
+            - paragraph [ref=f30e58]:
+              - generic [ref=f30e59] [cursor=pointer]: 智能算法
+              - generic [ref=f30e60] [cursor=pointer]: 回归预测
+              - generic [ref=f30e61] [cursor=pointer]: 娱乐
+            - generic [ref=f30e62]:
+              - strong [ref=f30e63]: 队伍 / 人数
+              - generic [ref=f30e64]: 431 / 527
+            - generic [ref=f30e65]:
+              - strong [ref=f30e66]: 奖励
+              - generic [ref=f30e67]: CCF权威证书
+      - generic [ref=f30e69]:
+        - generic [ref=f30e71]:
+          - generic [ref=f30e72]: 报名参赛
+          - menubar [ref=f30e74]:
+            - menuitem "赛制规则" [ref=f30e75] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f30e76] [cursor=pointer]
+            - menuitem "排行榜" [ref=f30e77] [cursor=pointer]
+            - menuitem "常见问题" [ref=f30e78] [cursor=pointer]
+            - menuitem "邀请有礼" [ref=f30e79] [cursor=pointer]
+        - generic [ref=f30e82]:
+          - generic [ref=f30e83]:
+            - list [ref=f30e86]:
+              - listitem "数据简介" [ref=f30e87]:
+                - link "数据简介" [ref=f30e88] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "数据说明" [ref=f30e89]:
+                - link "数据说明" [ref=f30e90] [cursor=pointer]:
+                  - /url: "#_6"
+              - listitem "提交要求" [ref=f30e91]:
+                - link "提交要求" [ref=f30e92] [cursor=pointer]:
+                  - /url: "#_104"
+              - listitem "提交示例" [ref=f30e93]:
+                - link "提交示例" [ref=f30e94] [cursor=pointer]:
+                  - /url: "#_114"
+              - listitem "评测标准" [ref=f30e95]:
+                - link "评测标准" [ref=f30e96] [cursor=pointer]:
+                  - /url: "#_124"
+            - generic [ref=f30e97]:
+              - generic [ref=f30e98]:
+                - generic [ref=f30e99]:
+                  - paragraph [ref=f30e100]: 2023/10/14 17:54:56 赛题数据
+                  - paragraph [ref=f30e101]:
+                    - generic [ref=f30e103]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f30e104]: 
+                    - text: "role_consume_op - MD5: 0BC4EBA1D28E716F00B7B1944965F394"
+                - generic [ref=f30e105]:
+                  - paragraph [ref=f30e106]: 2023/10/14 17:55:26 赛题数据
+                  - paragraph [ref=f30e107]:
+                    - generic [ref=f30e109]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f30e110]: 
+                    - text: "role_evolve_op - MD5: D93C679D45D9019AFF258C2855050FF2"
+                - generic [ref=f30e111]:
+                  - paragraph [ref=f30e112]: 2023/10/14 17:55:47 赛题数据
+                  - paragraph [ref=f30e113]:
+                    - generic [ref=f30e115]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f30e116]: 
+                    - text: "role_fb_op - MD5: E2B2FA0840F42E989165A25985B76ACB"
+                - generic [ref=f30e117]:
+                  - paragraph [ref=f30e118]: 2023/10/14 17:58:48 赛题数据
+                  - paragraph [ref=f30e119]:
+                    - generic [ref=f30e121]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f30e122]: 
+                    - text: "role_id - MD5: 060995E6861A0FDE94C8386C8DB21B37"
+                - generic [ref=f30e123]:
+                  - paragraph [ref=f30e124]: 2023/10/14 17:59:15 赛题数据
+                  - paragraph [ref=f30e125]:
+                    - generic [ref=f30e127]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f30e128]: 
+                    - text: "role_mission_op - MD5: D914A6DB2F2FE5722CA7A9608E02B519"
+                - generic [ref=f30e129]:
+                  - paragraph [ref=f30e130]: 2023/10/14 17:59:39 赛题数据
+                  - paragraph [ref=f30e131]:
+                    - generic [ref=f30e133]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f30e134]: 
+                    - text: "role_offline_op - MD5: FC52FB0B41A5EDAB1B04D8E303F3D3CB"
+                - generic [ref=f30e135]:
+                  - paragraph [ref=f30e136]: 2023/10/14 18:03:35 赛题数据
+                  - paragraph [ref=f30e137]:
+                    - generic [ref=f30e139]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f30e140]: 
+                    - text: "role_pay - MD5: 5BC2417825D887E87EE1418B2C8CB237"
+                - generic [ref=f30e141]:
+                  - paragraph [ref=f30e142]: 2023/10/14 18:06:04 提交样例
+                  - paragraph [ref=f30e143]:
+                    - generic [ref=f30e145]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f30e146]: 
+                    - text: "submission_sample - MD5: 259BCCE97E77885A44AA37DCAFFD0EE9"
+              - generic [ref=f30e148]:
+                - heading "数据简介" [level=3] [ref=f30e149]
+                - paragraph [ref=f30e150]: 数据源自某公司的MMORPG游戏（已脱敏），为真实玩家行为信息，数据集涵盖多个维度的信息，包括历史7天内用户货币使用、角色升级、挑战副本、完成任务、上下线及充值记录等信息，需要选手预测第八天部分角色的充值金额。
+                - heading "数据说明" [level=3] [ref=f30e151]
+                - paragraph [ref=f30e152]: 数据文件夹包含8个文件，依次为：
+                - table [ref=f30e153]:
+                  - rowgroup [ref=f30e154]:
+                    - row [ref=f30e155]:
+                      - columnheader "文件名" [ref=f30e156]
+                      - columnheader "文件内容" [ref=f30e157]
+                      - columnheader "字段" [ref=f30e158]
+                    - row [ref=f30e159]:
+                      - cell "role_id.csv" [ref=f30e160]
+                      - cell "角色信息表" [ref=f30e161]
+                      - cell "role_id - (玩家)角色id" [ref=f30e162]
+                    - row [ref=f30e163]:
+                      - cell "create_time - 角色创建时间" [ref=f30e164]
+                    - row [ref=f30e165]:
+                      - cell "role_consume_op.csv" [ref=f30e166]
+                      - cell "游戏货币使用表" [ref=f30e167]
+                      - cell "level - 角色等级" [ref=f30e168]
+                    - row [ref=f30e169]:
+                      - cell "use_t1 - use_t4 - 四种游戏内货币的消耗情况，负数为获得，正数为消耗" [ref=f30e170]
+                    - row [ref=f30e171]:
+                      - cell "remain_t1 - remain_t4 - 消耗/获得三种游戏内货币 的现存值" [ref=f30e172]
+                    - row [ref=f30e173]:
+                      - cell "mtime / dt - 操作时的时间戳/日期" [ref=f30e174]
+                    - row [ref=f30e175]:
+                      - cell "role_evolve_op.csv" [ref=f30e176]
+                      - cell "角色道具等级升级表" [ref=f30e177]
+                      - cell "type - 升级类型" [ref=f30e178]
+                    - row [ref=f30e179]:
+                      - cell "item_id - 使用了何种道具进行升级（类似强化石）" [ref=f30e180]
+                    - row [ref=f30e181]:
+                      - cell "num - 消耗了多少道具" [ref=f30e182]
+                    - row [ref=f30e183]:
+                      - cell "old_lv/new_lv - 升级前/后等级" [ref=f30e184]
+                    - row [ref=f30e185]:
+                      - cell "role_fb_op.csv" [ref=f30e186]
+                      - cell "挑战副本表" [ref=f30e187]
+                      - cell "fb_id - 副本 id (游戏内有多种副本)" [ref=f30e188]
+                    - row [ref=f30e189]:
+                      - cell "fb_type - 道具类型（类似装备，坐骑等）" [ref=f30e190]
+                    - row [ref=f30e191]:
+                      - cell "fb_result - 副本挑战结果 (0:失败, 1:成功, 2:中途放弃)" [ref=f30e192]
+                    - row [ref=f30e193]:
+                      - cell "start_time - 进入副本时间级" [ref=f30e194]
+                    - row [ref=f30e195]:
+                      - cell "finish_time - 完成/退出副本时间" [ref=f30e196]
+                    - row [ref=f30e197]:
+                      - cell "day_times - 当天第几次通关该副本" [ref=f30e198]
+                    - row [ref=f30e199]:
+                      - cell "challenge_times - 当天第几次挑战该副本" [ref=f30e200]
+                    - row [ref=f30e201]:
+                      - cell "exp - 获得经验" [ref=f30e202]
+                    - row [ref=f30e203]:
+                      - cell "role_mission_op.csv" [ref=f30e204]
+                      - cell "完成任务表" [ref=f30e205]
+                      - cell "mission_id - 任务 id" [ref=f30e206]
+                    - row [ref=f30e207]:
+                      - cell "mission_type - 任务类型" [ref=f30e208]
+                    - row [ref=f30e209]:
+                      - cell "mission_status – 任务状态" [ref=f30e210]
+                    - row [ref=f30e211]:
+                      - cell "total_times - 任务累计完成次数" [ref=f30e212]
+                    - row [ref=f30e213]:
+                      - cell "role_offline_op.csv" [ref=f30e214]
+                      - cell "角色上下线表" [ref=f30e215]
+                      - cell "online/offline - 上/下线时间" [ref=f30e216]
+                    - row [ref=f30e217]:
+                      - cell "reason - 下线原因" [ref=f30e218]
+                    - row [ref=f30e219]:
+                      - cell "map_id - 下线时所在地图" [ref=f30e220]
+                    - row [ref=f30e221]:
+                      - cell "tx/ty- 坐标 x/y" [ref=f30e222]
+                    - row [ref=f30e223]:
+                      - cell "role_pay.csv" [ref=f30e224]
+                      - cell "充值记录表" [ref=f30e225]
+                      - cell "pay - 玩家充值金额" [ref=f30e226]
+                    - row [ref=f30e227]:
+                      - cell "submission_sample.csv" [ref=f30e228]
+                      - cell "提交样例" [ref=f30e229]
+                      - cell "role_id - (玩家)角色id" [ref=f30e230]
+                    - row [ref=f30e231]:
+                      - cell "pay - 充值金额" [ref=f30e232]
+                - heading "提交要求" [level=3] [ref=f30e233]
+                - paragraph [ref=f30e234]: 参赛者以csv文件格式提交，提交模型结果到大数据竞赛平台，平台进行在线评分，实时排名。目前平台仅支持单文件提交，即所有提交内容需要放在一个文件中；submission.csv文件字段如下：
+                - table [ref=f30e235]:
+                  - rowgroup [ref=f30e236]:
+                    - row [ref=f30e237]:
+                      - columnheader "字段名" [ref=f30e238]
+                      - columnheader "类型" [ref=f30e239]
+                      - columnheader "取值范围" [ref=f30e240]
+                      - columnheader "字段解释" [ref=f30e241]
+                  - rowgroup [ref=f30e242]:
+                    - row [ref=f30e243]:
+                      - cell "role_id" [ref=f30e244]
+                      - cell "str" [ref=f30e245]
+                      - cell "-" [ref=f30e246]
+                      - cell "角色ID" [ref=f30e247]
+                    - row [ref=f30e248]:
+                      - cell "pay" [ref=f30e249]
+                      - cell "float" [ref=f30e250]
+                      - cell "0~＋∞" [ref=f30e251]
+                      - cell "充值金额" [ref=f30e252]
+                - heading "提交示例" [level=3] [ref=f30e253]
+                - paragraph [ref=f30e254]: 示例如下：
+                - table [ref=f30e255]:
+                  - rowgroup [ref=f30e256]:
+                    - row [ref=f30e257]:
+                      - columnheader "role_id" [ref=f30e258]
+                      - columnheader "pay" [ref=f30e259]
+                  - rowgroup [ref=f30e260]:
+                    - row [ref=f30e261]:
+                      - cell "457516bea2b75ede767d95cc" [ref=f30e262]
+                      - cell "0" [ref=f30e263]
+                    - row [ref=f30e264]:
+                      - cell "c45fd9e6ceb669cff4c0b295" [ref=f30e265]
+                      - cell "168" [ref=f30e266]
+                - heading "评测标准" [level=3] [ref=f30e267]
+                - paragraph [ref=f30e268]:
+                  - text: 测评指标为mean_squared_log_error(MSLE)，计算公式为：
+                  - math [ref=f30e269]:
+                    - generic [ref=f30e270]: s
+                    - generic [ref=f30e271]: c
+                    - generic [ref=f30e272]: o
+                    - generic [ref=f30e273]: r
+                    - generic [ref=f30e274]: e
+                    - generic [ref=f30e275]: =
+                    - generic [ref=f30e276]:
+                      - generic [ref=f30e277]:
+                        - generic [ref=f30e278]: ∑
+                        - generic [ref=f30e279]:
+                          - generic [ref=f30e280]: (
+                          - generic [ref=f30e281]: log
+                          - generic: ⁡
+                          - generic [ref=f30e282]:
+                            - generic [ref=f30e283]: (
+                            - generic [ref=f30e284]:
+                              - generic [ref=f30e285]: "y"
+                              - generic [ref=f30e286]:
+                                - generic [ref=f30e287]: r
+                                - generic [ref=f30e288]: e
+                                - generic [ref=f30e289]: a
+                                - generic [ref=f30e290]: l
+                            - generic [ref=f30e291]: +
+                            - generic [ref=f30e292]: "1"
+                            - generic [ref=f30e293]: )
+                          - generic [ref=f30e294]: −
+                          - generic [ref=f30e295]: log
+                          - generic: ⁡
+                          - generic [ref=f30e296]:
+                            - generic [ref=f30e297]: (
+                            - generic [ref=f30e298]:
+                              - generic [ref=f30e299]: "y"
+                              - generic [ref=f30e300]:
+                                - generic [ref=f30e301]: p
+                                - generic [ref=f30e302]: r
+                                - generic [ref=f30e303]: e
+                                - generic [ref=f30e304]: d
+                            - generic [ref=f30e305]: +
+                            - generic [ref=f30e306]: "1"
+                            - generic [ref=f30e307]: )
+                          - generic [ref=f30e308]:
+                            - generic [ref=f30e309]: )
+                            - generic [ref=f30e310]: "2"
+                      - generic [ref=f30e311]: "n"
+                - generic [ref=f30e312]: score=1/(1+score)
+                - text: 计算代码为：
+                - generic [ref=f30e313]: from sklearn.metrics import mean_squared_log_error
+                - generic [ref=f30e314]: Score=1/(mean_squared_log_error(y_real, y_pred)+1)
+          - text: 
+    - text:   
+  - contentinfo [ref=f30e315]:
+    - generic [ref=f30e316]:
+      - generic [ref=f30e317]:
+        - generic [ref=f30e318]:
+          - generic [ref=f30e319]: 产品与服务
+          - link "案例学习" [ref=f30e321] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f30e323] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f30e325] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f30e327] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f30e328]:
+          - generic [ref=f30e329]: 关于我们
+          - link "关于DF" [ref=f30e331] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f30e333] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f30e335] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f30e337] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f30e338]:
+          - generic [ref=f30e339]: 商务合作
+          - generic [ref=f30e340]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f30e342] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f30e343]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f30e344]: 办赛咨询微信
+        - generic [ref=f30e347]: 官方公众号
+        - generic [ref=f30e350]: 选手交流群
+        - generic [ref=f30e353]:
+          - link "我要办赛" [ref=f30e354] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f30e356] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f30e358]:
+        - generic [ref=f30e359]: 合作伙伴
+        - list [ref=f30e360]:
+          - listitem [ref=f30e361]:
+            - generic [ref=f30e362]: 中国计算机学会
+            - generic [ref=f30e363]: OPPO
+          - listitem [ref=f30e364]:
+            - generic [ref=f30e365]: 北京市经信局
+            - generic [ref=f30e366]: 华为
+          - listitem [ref=f30e367]:
+            - generic [ref=f30e368]: 国家电投
+            - generic [ref=f30e369]: 蚂蚁金服
+          - listitem [ref=f30e370]:
+            - generic [ref=f30e371]: 国家电网
+            - generic [ref=f30e372]: 腾讯
+          - listitem [ref=f30e373]:
+            - generic [ref=f30e374]: 中国气象局
+            - generic [ref=f30e375]: 京东
+          - listitem [ref=f30e376]:
+            - generic [ref=f30e377]: 航天科工集团
+            - generic [ref=f30e378]: 平安产险
+          - listitem [ref=f30e379]:
+            - generic [ref=f30e380]: 鹏城实验室
+            - generic [ref=f30e381]: 清华大学
+          - listitem [ref=f30e382]:
+            - generic [ref=f30e383]: 兴业银行
+            - generic [ref=f30e384]: 中国人民大学
+          - listitem [ref=f30e385]:
+            - generic [ref=f30e386]: 建设银行
+            - generic [ref=f30e387]: 北京科技大学
+          - listitem [ref=f30e388]:
+            - generic [ref=f30e389]: 中原银行
+            - generic [ref=f30e390]: 闽江学院
+      - generic [ref=f30e391]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f30e392] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f30e393] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f30e395]:
+    - listitem [ref=f30e396] [cursor=pointer]:
+      - generic [ref=f30e398]:
+        - generic [ref=f30e399]: 
+        - generic [ref=f30e400]: 关注我们
+    - listitem [ref=f30e401] [cursor=pointer]:
+      - generic [ref=f30e403]:
+        - generic [ref=f30e404]: 
+        - generic [ref=f30e405]: 联系我们
+    - listitem [ref=f30e406] [cursor=pointer]:
+      - link " 意见反馈" [ref=f30e407]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f30e408]: 
+        - generic [ref=f30e409]: 意见反馈
+    - listitem: 

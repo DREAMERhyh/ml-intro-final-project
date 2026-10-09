@@ -1,0 +1,320 @@
+- generic [ref=f33e4]:
+  - banner [ref=f33e6]:
+    - navigation [ref=f33e7]:
+      - generic [ref=f33e8]:
+        - link [ref=f33e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f33e12]:
+            - listitem [ref=f33e13]:
+              - link "首页" [ref=f33e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f33e15]:
+              - link "竞赛" [ref=f33e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f33e17]:
+              - link "实训" [ref=f33e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f33e19]:
+              - link "社区" [ref=f33e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f33e21]:
+              - link "数据集" [ref=f33e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f33e23]:
+              - link "活动" [ref=f33e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f33e25]
+            - listitem [ref=f33e27]:
+              - link "我要办赛" [ref=f33e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f33e29]:
+            - listitem [ref=f33e31] [cursor=pointer]: 中文
+            - listitem [ref=f33e33] [cursor=pointer]: 工作台
+            - listitem [ref=f33e34]:
+              - button "登录" [ref=f33e35] [cursor=pointer]
+              - button "注册" [ref=f33e36] [cursor=pointer]
+  - generic [ref=f33e38]:
+    - generic [ref=f33e39]:
+      - generic [ref=f33e41]:
+        - generic [ref=f33e42]:
+          - generic [ref=f33e43]: 大奖赛
+          - generic [ref=f33e46]:
+            - heading "基于GPU服务器的图数据三角形计数算法设计与性能优化" [level=2] [ref=f33e48]
+            - generic [ref=f33e49]: 中国计算机学会 & 费马科技
+            - generic [ref=f33e56]:
+              - paragraph [ref=f33e58]:
+                - generic [ref=f33e59] [cursor=pointer]: 方案应用
+                - generic [ref=f33e60] [cursor=pointer]: 性能优化
+                - generic [ref=f33e61] [cursor=pointer]: 其他
+              - generic [ref=f33e62]:
+                - strong [ref=f33e63]: 队伍 / 人数
+                - generic [ref=f33e64]: 533 / 569
+              - generic [ref=f33e65]:
+                - strong [ref=f33e66]: 奖金
+                - generic [ref=f33e67]: ￥1,000,000
+        - generic [ref=f33e74]:
+          - generic:
+            - generic [ref=f33e76] [cursor=pointer]: 开赛
+            - generic [ref=f33e77] [cursor=pointer]: 初赛 2018.09.25 ~ 2018.11.11
+            - generic [ref=f33e79] [cursor=pointer]: 结束
+      - generic [ref=f33e82]:
+        - generic [ref=f33e84]:
+          - generic [ref=f33e85]: 不可报名
+          - menubar [ref=f33e86]:
+            - menuitem "赛制规则" [ref=f33e87] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f33e88] [cursor=pointer]
+            - menuitem "排行榜" [ref=f33e89] [cursor=pointer]
+            - menuitem "常见问题" [ref=f33e90] [cursor=pointer]
+        - generic [ref=f33e93]:
+          - list [ref=f33e96]:
+            - listitem "大赛介绍" [ref=f33e97]:
+              - link "大赛介绍" [ref=f33e98] [cursor=pointer]:
+                - /url: "#_0"
+            - listitem "赛题名称" [ref=f33e99]:
+              - link "赛题名称" [ref=f33e100] [cursor=pointer]:
+                - /url: "#_6"
+            - listitem "赛题背景" [ref=f33e101]:
+              - link "赛题背景" [ref=f33e102] [cursor=pointer]:
+                - /url: "#_10"
+            - listitem "赛题任务" [ref=f33e103]:
+              - link "赛题任务" [ref=f33e104] [cursor=pointer]:
+                - /url: "#_14"
+            - listitem "大赛赛程" [ref=f33e105]:
+              - link "大赛赛程" [ref=f33e106] [cursor=pointer]:
+                - /url: "#_22"
+            - listitem "奖池奖项" [ref=f33e107]:
+              - link "奖池奖项" [ref=f33e108] [cursor=pointer]:
+                - /url: "#_48"
+            - listitem "交流QQ群" [ref=f33e109]:
+              - link "交流QQ群" [ref=f33e110] [cursor=pointer]:
+                - /url: "#QQ_79"
+            - listitem "大赛规则" [ref=f33e111]:
+              - link "大赛规则" [ref=f33e112] [cursor=pointer]:
+                - /url: "#_83"
+            - listitem "组织单位" [ref=f33e113]:
+              - link "组织单位" [ref=f33e114] [cursor=pointer]:
+                - /url: "#_97"
+            - listitem "出题单位介绍" [ref=f33e115]:
+              - link "出题单位介绍" [ref=f33e116] [cursor=pointer]:
+                - /url: "#_115"
+          - generic [ref=f33e119]:
+            - heading "大赛介绍" [level=4] [ref=f33e120]
+            - paragraph [ref=f33e121]: 2018 CCF大数据与计算智能大赛（BDCI 2018 )由教育部高等学校计算机类专业教学指导委员会、沈阳市人民政府指导共同指导，中国计算机学会主办，以前沿技术与应用为导向, 汇聚政产学研用智慧。
+            - paragraph [ref=f33e122]: BDCI大赛通过连续五年举办，累计吸引来自25个国家、1000余所科高校、1200余家企事业单位、80余所科研机构的30000余人参与，已成为最具影响力的大数据赛事品牌之一。BDCI 2018立足国际化、产业化、规模化、普及化，面向金融、电信、汽车等方向，发布算法赛、系统赛、方案赛10道赛题，面向全球开放报名。数据驱动，智见未来！
+            - heading "赛题名称" [level=4] [ref=f33e123]
+            - paragraph [ref=f33e124]: 基于GPU服务器的图数据三角形计数算法设计与性能优化（系统题）
+            - heading "赛题背景" [level=4] [ref=f33e125]
+            - paragraph [ref=f33e126]: 大数据时代，对关联（图）数据的处理被广泛应用于社交网络、智能交通、移动网络等领域。对图数据的三角形计数被广泛应用于图数据的特征描绘（如聚集系数、联通度等）、社区结构检索、子图匹配、生物网络等应用。
+            - heading "赛题任务" [level=4] [ref=f33e127]
+            - paragraph [ref=f33e128]: 在给定服务器平台，以及数据集上实现三角形计数（Triangle Counting，TC）算法，调试并获得最高的性能。三角形的定义是一个包含三个顶点的子图，其中顶点两两相连。例如，以下的无向图中包含2个三角形。
+            - paragraph [ref=f33e129]:
+              - img "15378804541.png" [ref=f33e130]
+            - paragraph [ref=f33e131]: 注：算法应着重讨论简单无向图的情形，即将重边（multi-edge）看成一条边，同时应不考虑loop（顶点指向自己的边）。如在上图中，若存在顶点1到3的两条边，则应忽略其中一条，这样，结果仍然是找到2个三角形。在本赛题的数据集中，也应将有向图看成是无向图。
+            - heading "大赛赛程" [level=4] [ref=f33e132]
+            - paragraph [ref=f33e133]: BDCI 2018 分第一、第二共2个赛道进行，第一赛道为算法题、方案题共6道，由优秀企业组织出题，分初赛、复赛、决赛；第二赛道为系统题、算法题、方案题共4道，由CCF专家组织出题，分初赛、决赛。两个赛道各自独立，参赛者可以选择多个赛道多个题目研究，可进入多个赛题决赛，以下为本赛题赛程：
+            - paragraph [ref=f33e134]: 2018年9月26日，12:00:00【赛题&数据发布】
+            - blockquote [ref=f33e135]:
+              - paragraph [ref=f33e136]: 可查看赛题信息，开放报名组队；可下载赛题数据，开放作品评测
+            - paragraph [ref=f33e137]: 2018年9月26日，12:00:00-2018年10月18日，23:59:59【大赛预赛】
+            - blockquote [ref=f33e138]:
+              - paragraph [ref=f33e139]:
+                - text: 可持续报名并提交作品，每周一将会对前一周提交作品进行统一评测，并更新排行榜，
+                - strong [ref=f33e140]: 满足作品要求即可提前进入正式比赛
+            - paragraph [ref=f33e141]: 2018年10月19日，12:00:00-2018年11月11日，23:59:59【大赛正式比赛】
+            - blockquote [ref=f33e142]:
+              - paragraph [ref=f33e143]: 报名截止，可持续提交作品，每周一将会对前一周提交作品进行统一评测，并更新排行榜
+            - paragraph [ref=f33e144]: 2018年11月12日，00:00:01-2018年11月15日，23:59:59【决赛入围审核】
+            - blockquote [ref=f33e145]:
+              - paragraph [ref=f33e146]: 反作弊工作展开，复核后正式比赛最后一周排行榜Top5入围决赛
+            - paragraph [ref=f33e147]: 2018年12月1日-2018年12月2日【大赛决赛】
+            - blockquote [ref=f33e148]:
+              - paragraph [ref=f33e149]: 数据科学家论坛，答辩评审，颁奖典礼
+            - heading "奖池奖项" [level=4] [ref=f33e150]
+            - paragraph [ref=f33e151]: （1）单赛题奖（本赛题）
+            - table [ref=f33e152]:
+              - rowgroup [ref=f33e153]:
+                - row [ref=f33e154]:
+                  - columnheader "奖项" [ref=f33e155]
+                  - columnheader "数量" [ref=f33e156]
+                  - columnheader "奖金（¥）" [ref=f33e157]
+              - rowgroup [ref=f33e158]:
+                - row [ref=f33e159]:
+                  - cell "一等奖" [ref=f33e160]
+                  - cell "本赛题1支团队" [ref=f33e161]
+                  - cell "每支队伍2万元" [ref=f33e162]
+                - row [ref=f33e163]:
+                  - cell "二等奖" [ref=f33e164]
+                  - cell "本赛题2支团队" [ref=f33e165]
+                  - cell "每支队伍1万元" [ref=f33e166]
+                - row [ref=f33e167]:
+                  - cell "三等奖" [ref=f33e168]
+                  - cell "本赛题2支团队" [ref=f33e169]
+                  - cell "每支队伍5千元" [ref=f33e170]
+                - row [ref=f33e171]:
+                  - cell "周冠军" [ref=f33e172]
+                  - cell "本赛题每周榜冠军团队" [ref=f33e173]
+                  - cell "每支队伍1个硬盘 / kindle" [ref=f33e174]
+            - paragraph [ref=f33e175]: （2）CCF特别奖
+            - table [ref=f33e176]:
+              - rowgroup [ref=f33e177]:
+                - row [ref=f33e178]:
+                  - columnheader "奖项" [ref=f33e179]
+                  - columnheader "数量" [ref=f33e180]
+                  - columnheader "奖金（¥）" [ref=f33e181]
+              - rowgroup [ref=f33e182]:
+                - row [ref=f33e183]:
+                  - cell "综合特等奖" [ref=f33e184]
+                  - cell "1支团队" [ref=f33e185]
+                  - cell "每支队伍3万元" [ref=f33e186]
+                - row [ref=f33e187]:
+                  - cell "最佳算法能力奖" [ref=f33e188]
+                  - cell "1支团队" [ref=f33e189]
+                  - cell "每支队伍1万元" [ref=f33e190]
+                - row [ref=f33e191]:
+                  - cell "最佳商业价值奖" [ref=f33e192]
+                  - cell "1支团队" [ref=f33e193]
+                  - cell "每支队伍1万元" [ref=f33e194]
+                - row [ref=f33e195]:
+                  - cell "最佳商业探索奖" [ref=f33e196]
+                  - cell "1支团队" [ref=f33e197]
+                  - cell "每支队伍1万元" [ref=f33e198]
+                - row [ref=f33e199]:
+                  - cell "优秀指导老师奖" [ref=f33e200]
+                  - cell / [ref=f33e201]
+                  - cell "每位老师5千元" [ref=f33e202]
+                - row [ref=f33e203]:
+                  - cell "特别贡献奖" [ref=f33e204]
+                  - cell / [ref=f33e205]
+                  - cell / [ref=f33e206]
+            - paragraph [ref=f33e207]: （3）权威证书 单赛题奖一二三等奖，及CCF特别奖获奖团队，都可以获得由中国计算机学会颁发的权威纸质证书，每道赛题复赛入围团队成员，都可获得电子版证书。
+            - paragraph [ref=f33e208]: （4）绿色通道 每道赛题复赛入围团队，经评审考核后，可优先获得出题单位入职及实习机会绿色通道。
+            - paragraph [ref=f33e209]: （5）创投孵化 每道赛题决赛入围团队，经评审考核后，可获得创投孵化机会。
+            - heading "交流QQ群" [level=4] [ref=f33e210]
+            - paragraph [ref=f33e211]: BDCI 2018-基于GPU服务器的图数据三角形计数算法设计与性能优化：894311640
+            - heading "大赛规则" [level=4] [ref=f33e212]
+            - paragraph [ref=f33e213]: （1）大赛以团队形式报名，参赛团队成员人数为1-5名，报名时所有成员需提供个人基本信息，并通过报名平台实名认证，参赛者应当保证所提供信息的真实性；
+            - paragraph [ref=f33e214]: （2）大赛面向全球开放，高校（本科生、硕士生、博士生）、科研院所、企业从业人员及技术研究者，均可以个人身份组队报名参加。大赛合作和技术支持单位能接触到相关数据的人员禁止参赛；
+            - paragraph [ref=f33e215]: （3）参赛团队必须有一个合适的“团队名称”，并建议有一位指导老师做赛题相关辅导。参赛团队报名之后，若有人员变动，团队可在报名平台自行调整，但报名截止之后，不允许再变更成员；
+            - paragraph [ref=f33e216]: （4）初赛阶段，每道赛题成绩排名前50支团队，经审核后，进入复赛；复赛阶段，每道赛题成绩排名前5支团队，经审核后，进入决赛；
+            - paragraph [ref=f33e217]: （5）参赛者禁止注册多账户报名比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品，经发现将取消比赛成绩并严肃处理；
+            - paragraph [ref=f33e218]: （6）组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。
+            - heading "组织单位" [level=4] [ref=f33e219]
+            - paragraph [ref=f33e220]:
+              - strong [ref=f33e221]: 指导单位
+              - text: ：教育部高等学校计算机类专业教学指导委员会、沈阳市人民政府
+            - paragraph [ref=f33e222]:
+              - strong [ref=f33e223]: 主办单位
+              - text: ：中国计算机学会
+            - paragraph [ref=f33e224]:
+              - strong [ref=f33e225]: 承办单位
+              - text: ：中共沈阳市浑南区委员会、沈阳市浑南区人民政府、教育部易班发展中心、CCF大数据专家委员会、教育部信息技术新工科联盟、中国工业与应用数学学会大数据与人工智能专委会、CCF中文信息技术专业委员会、CCF数据库专业委员会、CCF高性能计算专业委员会、数联众创
+            - paragraph [ref=f33e226]:
+              - strong [ref=f33e227]: 战略合作
+              - text: ：百分点
+            - paragraph [ref=f33e228]:
+              - strong [ref=f33e229]: 合作单位
+              - text: ：阿里巴巴集团、百度、中国联通研究院、中科天玑、宜信大数据、艾普深瞳、执御、深鉴科技、零点有数、费马科技
+            - paragraph [ref=f33e230]:
+              - strong [ref=f33e231]: 支持单位
+              - text: ：清华大学、北京大学、中国科学院大学、北京理工大学、中关村大数据产业联盟、中国大数据产业应用协同创新联盟、清数大数据产业联盟、沈阳国家大学科技城管委会
+            - paragraph [ref=f33e232]:
+              - strong [ref=f33e233]: 合作媒体
+              - text: ：中央广播电视总台、人民日报、新华社、中青报、光明网、凤凰网、中华网、香港卫视、中国国际教育电视台、腾讯媒体、搜狐媒体、网易媒体、优酷视频
+            - paragraph [ref=f33e234]:
+              - strong [ref=f33e235]: 官方竞赛平台
+              - text: ：DataFountain
+            - heading "出题单位介绍" [level=4] [ref=f33e236]
+            - paragraph [ref=f33e237]: 北京费马科技有限公司是从事图数据分析和存储，提供图计算解决方案的高新技术企业。为金融、电商、电力和物联网等行业提供高性能可扩展的图数据存储和分析工具，以及相关咨询服务。公司致力于解决图数据的存储和分析难题，积极推进图计算在各行业的应用。通过自主研发的图计算平台 LightningGraph，公司为客户存储和分析大规模图数据提供了强有力的支持。公司同时提供专业咨询服务，帮助客户将图数据应用于更多业务场景，与客户一同挖掘图数据潜在价值。
+    - text:  
+  - contentinfo [ref=f33e238]:
+    - generic [ref=f33e239]:
+      - generic [ref=f33e240]:
+        - generic [ref=f33e241]:
+          - generic [ref=f33e242]: 产品与服务
+          - link "案例学习" [ref=f33e244] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f33e246] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f33e248] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f33e250] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f33e251]:
+          - generic [ref=f33e252]: 关于我们
+          - link "关于DF" [ref=f33e254] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f33e256] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f33e258] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f33e260] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f33e261]:
+          - generic [ref=f33e262]: 商务合作
+          - generic [ref=f33e263]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f33e265] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f33e266]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f33e267]: 办赛咨询微信
+        - generic [ref=f33e270]: 官方公众号
+        - generic [ref=f33e273]: 选手交流群
+        - generic [ref=f33e276]:
+          - link "我要办赛" [ref=f33e277] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f33e279] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f33e281]:
+        - generic [ref=f33e282]: 合作伙伴
+        - list [ref=f33e283]:
+          - listitem [ref=f33e284]:
+            - generic [ref=f33e285]: 中国计算机学会
+            - generic [ref=f33e286]: OPPO
+          - listitem [ref=f33e287]:
+            - generic [ref=f33e288]: 北京市经信局
+            - generic [ref=f33e289]: 华为
+          - listitem [ref=f33e290]:
+            - generic [ref=f33e291]: 国家电投
+            - generic [ref=f33e292]: 蚂蚁金服
+          - listitem [ref=f33e293]:
+            - generic [ref=f33e294]: 国家电网
+            - generic [ref=f33e295]: 腾讯
+          - listitem [ref=f33e296]:
+            - generic [ref=f33e297]: 中国气象局
+            - generic [ref=f33e298]: 京东
+          - listitem [ref=f33e299]:
+            - generic [ref=f33e300]: 航天科工集团
+            - generic [ref=f33e301]: 平安产险
+          - listitem [ref=f33e302]:
+            - generic [ref=f33e303]: 鹏城实验室
+            - generic [ref=f33e304]: 清华大学
+          - listitem [ref=f33e305]:
+            - generic [ref=f33e306]: 兴业银行
+            - generic [ref=f33e307]: 中国人民大学
+          - listitem [ref=f33e308]:
+            - generic [ref=f33e309]: 建设银行
+            - generic [ref=f33e310]: 北京科技大学
+          - listitem [ref=f33e311]:
+            - generic [ref=f33e312]: 中原银行
+            - generic [ref=f33e313]: 闽江学院
+      - generic [ref=f33e314]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f33e315] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f33e316] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f33e318]:
+    - listitem [ref=f33e319] [cursor=pointer]:
+      - generic [ref=f33e321]:
+        - generic [ref=f33e322]: 
+        - generic [ref=f33e323]: 关注我们
+    - listitem [ref=f33e324] [cursor=pointer]:
+      - generic [ref=f33e326]:
+        - generic [ref=f33e327]: 
+        - generic [ref=f33e328]: 联系我们
+    - listitem [ref=f33e329] [cursor=pointer]:
+      - link " 意见反馈" [ref=f33e330]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f33e331]: 
+        - generic [ref=f33e332]: 意见反馈
+    - listitem: 

@@ -1,0 +1,130 @@
+javascript:;
+基于TuGraph Analytics的⾼性能图模式匹配算法设计
+中国计算机学会 & 蚂蚁技术研究院
+连接分析
+图计算
+队伍 / 人数
+480 / 534
+￥50,000
+初赛 2023.09.25 ~ 2023.11.27
+决赛 2023.12.15 ~ 2023.12.17
+赛制规则
+数据与评测
+排行榜
+邀请有礼
+"#_0"
+数据简介
+"#_4"
+数据资料
+"#_8"
+数据格式
+"#_16"
+数据文件
+"#_22"
+图模式简介
+"#_30"
+Case1：个人贷款统计
+"#Case1_33"
+Case2：交易闭环搜索
+"#Case2_46"
+Case3：资金快进快出
+"#Case3_59"
+Case4：担保金额汇总
+"#Case4_73"
+结果格式
+"#_86"
+提交评测
+"#_95"
+测试环境
+"#_104"
+评分规则
+"#_109"
+"#_115"
+基于蚂蚁开源的分布式实时图计算引擎
+TuGraph Analytics
+提供的⾼阶API编程接口，在LDBC FinBench测试数据集上，完成赛题指定的图模式匹配算法的实现，并尽可能提升算法的整体性能（包含构图、匹配、输出全部过程）。
+数据简介
+基于TuGraph Analytics的⾼阶API进⾏构图操作，将《FinBench数据集》转换为以下图数据格式。
+数据资料
+《LDBC FinBench数据集》：FinBench SF1数据集【暂定】 •
+MD5
+《LDBC FinBench⽂档》
+《TuGraph任务能⼒增强：通过API定制流图计算逻辑》
+数据格式
+具体数据格式信息可参考
+《LDBC FinBench⽂档》
+Data Definition章节：
+蚂蚁21.png
+数据文件
+解压《FinBench数据集》⽂件，获取snapshot⽬录下数据⽂件：
+• 点数据文件
+蚂蚁改1.png
+• 边数据文件
+蚂蚁改2.png
+图模式简介
+基于TuGraph Analytics的迭代计算接⼝（推荐VertexCentricCompute）实现以下图模式匹配算法的实现。算法开发可以参考：
+《TuGraph任务能⼒增强：通过API定制流图计算逻辑》
+Case1：个人贷款统计
+蚂蚁改4.png
+• 目标
+匹配满⾜以下条件的所有person： 1、找到person拥有的账户account（edge1:own）。 2、账户account从其他账户other转⼊资⾦（edge2:transfer）。 3、账户other从贷款loan中存⼊资⾦（edge3:deposit），⾄少⼀条。
+• 输出
+• id：满足目标条件的persion.id。 • value：贷款金额（loan.loanAmount）的总和，单位（亿），⼩数点后保留2位有效数字。
+Case2：交易闭环搜索
+蚂蚁改5.png
+• 目标
+匹配满⾜以下条件的所有账户src： 1、src向账户dst发起过转账（edge1:transfer）。 2、dst向另⼀个账户other发起过转账（edge2:transfer）。 3、other向src发起过转账（edge3:transfer）。
+• 输出
+● id：满⾜⽬标条件的src.id。 ● value：交易闭环（序列<edge1, edge2, edge3>）中的数量。
+Case3：资金快进快出
+蚂蚁改6.png
+• 目标
+匹配满⾜以下条件的所有账户mid： 1、找到所有向mid发起的转账边（edge1:transfer），⾄少⼀条。 2、找到所有mid发起的转账边（edge2:transfer），⾄少⼀条。
+• 输出
+● id：满⾜⽬标条件的mid.id。 ● value：交易流⼊流出⽐，SUM(edge1.amount) / SUM(edge2.amount)，⼩数点后保留2位有效数 字。
+Case4：担保金额汇总
+蚂蚁改7.png
+• 目标
+匹配满⾜以下条件的所有⼈p1：
+找到p1下游担保链上的所有⼈p，⾄少⼀级，⾄多3级。
+找到p申请的贷款信息，汇总贷款⾦额。
+• 输出
+● id：满⾜⽬标条件的p1.id。 ● value：汇总贷款，SUM(loan.loanAmount)，单位（亿），小数点后保留2位有效数字。
+结果格式
+"● 每个Case的结果写到单独的CSV⽂件，⽂件名为：“result” + ${Case编号} + “.csv”，如result1.csv。 ● ⽂件内容格式为： ○ 分隔符统⼀使⽤：| ○ ⾸⾏必须是：id|value ○ 其中id要保证⾃增顺序"
+蚂蚁改3.png
+提交评测
+● 提交程序评测时，需要把JAR包和启动脚本（统⼀命名为run.sh）打包成zip⽂件。 ○ zip your.zip your.jar run.sh
+● 评测程序会⾃动解压your.zip，并执⾏run.sh对结果准确性和性能进⾏评测。 ○ ./run.sh [数据集snapshot目录] [结果目录]
+● 测试数据⽂件路径由参数 [数据集snapshot目录] 指定，所有的Case结果⽂件必须写⼊到参数 [结果目录]。
+测试环境
+● CPU：16vCPU ● 内存：64GiB ● 硬盘规格：⾃定，满⾜需求即可
+评分规则
+基本原则：在正确实现Case的基础上，进⼀步⽐较算法性能。 ● Case基础分20分，完成Case数越多，得分越⾼，未通过结果测试不加分。 ● 程序性能分20分，执⾏时间越短，得分越⾼。
+1.参赛团队需共同维护竞赛环境的公平公正，禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩与排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，一经发现将取消比赛成绩并严肃处理。 2.DataFountain基于自动化反作弊系统、结合人工审核，赛中动态反违规、反作弊，若收到团队封禁通知，可在指定页面申诉。
+  
+商务经理 ：张老师
+邮箱 ：contact@datafountain.cn
+mailto:contact@datafountain.cn
+咨询电话：(010) 62381637 / 82249592
+中国计算机学会
+OPPO
+北京市经信局
+国家电投
+蚂蚁金服
+国家电网
+中国气象局
+航天科工集团
+平安产险
+鹏城实验室
+清华大学
+兴业银行
+中国人民大学
+建设银行
+北京科技大学
+中原银行
+闽江学院
+Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+京ICP备2024092277号-3
+京公网安备11010802025622
+ 意见反馈

@@ -1,0 +1,442 @@
+- generic [ref=f16e4]:
+  - banner [ref=f16e6]:
+    - navigation [ref=f16e7]:
+      - generic [ref=f16e8]:
+        - link [ref=f16e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f16e12]:
+            - listitem [ref=f16e13]:
+              - link "首页" [ref=f16e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f16e15]:
+              - link "竞赛" [ref=f16e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f16e17]:
+              - link "实训" [ref=f16e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f16e19]:
+              - link "社区" [ref=f16e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f16e21]:
+              - link "数据集" [ref=f16e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f16e23]:
+              - link "活动" [ref=f16e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f16e25]
+            - listitem [ref=f16e27]:
+              - link "我要办赛" [ref=f16e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f16e29]:
+            - listitem [ref=f16e31] [cursor=pointer]: 中文
+            - listitem [ref=f16e33] [cursor=pointer]: 工作台
+            - listitem [ref=f16e34]:
+              - button "登录" [ref=f16e35] [cursor=pointer]
+              - button "注册" [ref=f16e36] [cursor=pointer]
+  - generic [ref=f16e38]:
+    - generic [ref=f16e39]:
+      - generic [ref=f16e41]:
+        - generic [ref=f16e42]:
+          - generic [ref=f16e43]: 经典赛
+          - generic [ref=f16e46]:
+            - heading "基于运营商大数据的栅格时序图预测" [level=2] [ref=f16e48]
+            - generic [ref=f16e49]: 中国计算机学会 & 联通数科
+            - generic [ref=f16e56]:
+              - paragraph [ref=f16e58]:
+                - generic [ref=f16e59] [cursor=pointer]: 智能算法
+                - generic [ref=f16e60] [cursor=pointer]: 回归预测
+                - generic [ref=f16e61] [cursor=pointer]: 互联网
+                - generic [ref=f16e62] [cursor=pointer]: 大数据
+              - generic [ref=f16e63]:
+                - strong [ref=f16e64]: 队伍 / 人数
+                - generic [ref=f16e65]: 698 / 931
+              - generic [ref=f16e66]:
+                - strong [ref=f16e67]: 奖金
+                - generic [ref=f16e68]: ￥50,000
+        - generic [ref=f16e79]:
+          - generic:
+            - generic [ref=f16e81] [cursor=pointer]: 开赛
+            - generic [ref=f16e82] [cursor=pointer]: 初赛 2023.09.25 ~ 2023.11.28
+            - generic [ref=f16e84] [cursor=pointer]: A 榜
+            - generic [ref=f16e86] [cursor=pointer]: B 榜
+            - generic [ref=f16e88] [cursor=pointer]: 决赛 2023.12.15 ~ 2023.12.25
+            - generic [ref=f16e90] [cursor=pointer]: A 榜
+            - generic [ref=f16e92] [cursor=pointer]: B 榜
+            - generic [ref=f16e94] [cursor=pointer]: 结束
+      - generic [ref=f16e97]:
+        - generic [ref=f16e99]:
+          - generic [ref=f16e100]: 报名经典赛
+          - menubar [ref=f16e102]:
+            - menuitem "赛制规则" [ref=f16e103] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f16e104] [cursor=pointer]
+            - menuitem "排行榜" [ref=f16e105] [cursor=pointer]
+            - menuitem "交流讨论" [ref=f16e106] [cursor=pointer]
+            - menuitem "常见问题" [ref=f16e107] [cursor=pointer]
+            - menuitem "邀请有礼" [ref=f16e108] [cursor=pointer]
+        - generic [ref=f16e111]:
+          - generic [ref=f16e112]:
+            - list [ref=f16e115]:
+              - listitem "赛题任务" [ref=f16e116]:
+                - link "赛题任务" [ref=f16e117] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "数据说明" [ref=f16e118]:
+                - link "数据说明" [ref=f16e119] [cursor=pointer]:
+                  - /url: "#_9"
+              - listitem "模型白名单" [ref=f16e120]:
+                - link "模型白名单" [ref=f16e121] [cursor=pointer]:
+                  - /url: "#_16"
+              - listitem "评测标准" [ref=f16e122]:
+                - link "评测标准" [ref=f16e123] [cursor=pointer]:
+                  - /url: "#_21"
+              - listitem "公平竞技" [ref=f16e124]:
+                - link "公平竞技" [ref=f16e125] [cursor=pointer]:
+                  - /url: "#_38"
+            - generic [ref=f16e126]:
+              - generic [ref=f16e127]:
+                - generic [ref=f16e128]:
+                  - paragraph [ref=f16e129]: 2023/10/17 10:24:31 赛题数据
+                  - paragraph [ref=f16e130]:
+                    - generic [ref=f16e132]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f16e133]: 
+                    - text: "train - MD5: 9FBA3120E2DD9918A7119E00B5F34523"
+                - generic [ref=f16e134]:
+                  - paragraph [ref=f16e135]: 2023/10/17 10:23:58 赛题数据
+                  - paragraph [ref=f16e136]:
+                    - generic [ref=f16e138]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f16e139]: 
+                    - text: "edge - MD5: 95327952C9DCF3A0802A879C3A1A56A2"
+                - generic [ref=f16e140]:
+                  - paragraph [ref=f16e141]: 2023/10/17 10:23:26 赛题数据
+                  - paragraph [ref=f16e142]:
+                    - generic [ref=f16e144]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f16e145]: 
+                    - text: "A榜测试集 - MD5: 7682B422C2C381C2D7D417ABEAFFF769"
+                - generic [ref=f16e146]:
+                  - paragraph [ref=f16e147]: 2023/11/26 08:30:49 赛题数据
+                  - paragraph [ref=f16e148]:
+                    - generic [ref=f16e150]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f16e151]: 
+                    - text: "B榜测试集 - MD5: 3846DABAEE9533FBFBE9C8655BED7089"
+                - generic [ref=f16e152]:
+                  - paragraph [ref=f16e153]: 2023/10/15 11:35:54 提交样例
+                  - paragraph [ref=f16e154]:
+                    - generic [ref=f16e156]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f16e157]: 
+                    - text: "submit_example - MD5: D76E37C5C2212FE32EEF1FE887143DA4"
+              - generic [ref=f16e159]:
+                - heading "赛题任务" [level=3] [ref=f16e160]
+                - paragraph [ref=f16e161]: 基于中国联通大数据能力，以栅格聚合后的各类数据为节点，节点之间的人群往来为边构建图谱，预测目标栅格的活跃指数以及消费指数，具体定义如下： • 活跃指数：综合反应该栅格内人群的出行、上网以及通话活跃情况； • 消费指数：综合反应该栅格内线上、线下消费情况。
+                - paragraph [ref=f16e162]:
+                  - strong [ref=f16e164]:
+                    - text: 注意事项：本赛题禁止使用任何节点中
+                    - generic [ref=f16e165]:
+                      - math [ref=f16e167]:
+                        - generic [ref=f16e169]:
+                          - generic [ref=f16e170]:
+                            - generic [ref=f16e171]: "y"
+                            - generic [ref=f16e172]: t
+                          - generic [ref=f16e173]: ","
+                          - generic [ref=f16e174]:
+                            - generic [ref=f16e175]: "y"
+                            - generic [ref=f16e176]:
+                              - generic [ref=f16e177]: t
+                              - generic [ref=f16e178]: −
+                              - generic [ref=f16e179]: "1"
+                          - generic [ref=f16e180]: …
+                          - generic [ref=f16e181]:
+                            - generic [ref=f16e182]: "y"
+                            - generic [ref=f16e183]: "1"
+                      - generic [ref=f16e185]:
+                        - generic [ref=f16e186]:
+                          - text: "y"
+                          - generic [ref=f16e187]: t
+                        - text: ","
+                        - generic [ref=f16e196]:
+                          - text: "y"
+                          - generic [ref=f16e197]: t−1
+                        - text: …
+                        - generic [ref=f16e206]:
+                          - text: "y"
+                          - generic [ref=f16e207]: "1"
+                    - text: 的任何值作为模型特征，其中t为训练集中最新日期标记。若发现上述行为，将取消本次比赛资格！
+                - heading "数据说明" [level=3] [ref=f16e216]
+                - paragraph [ref=f16e217]: nodes.csv edges.csv submit.csv
+                - heading "模型白名单" [level=3] [ref=f16e218]
+                - paragraph [ref=f16e219]: GCNConv, CNN, LSTM, SGC, GNN, GAT, GraphSAGE, GIN，Bi-LSTM
+                - paragraph [ref=f16e220]:
+                  - strong [ref=f16e222]: 本次比赛只允许使用以上模型进行建模
+                - heading "评测标准" [level=3] [ref=f16e223]
+                - paragraph [ref=f16e224]:
+                  - text: "均方根误差是衡量模型预测误差的常见指标:"
+                  - generic [ref=f16e225]:
+                    - math [ref=f16e227]:
+                      - generic [ref=f16e229]:
+                        - generic [ref=f16e230]: RMSE
+                        - generic [ref=f16e237]:
+                          - generic [ref=f16e238]: =
+                          - generic [ref=f16e240]:
+                            - generic [ref=f16e241]:
+                              - generic [ref=f16e242]:
+                                - generic [ref=f16e243]: ∑
+                                - generic [ref=f16e244]:
+                                  - generic [ref=f16e245]: t
+                                  - generic [ref=f16e246]: ∈
+                                  - generic [ref=f16e247]: T
+                              - generic [ref=f16e248]:
+                                - generic [ref=f16e249]: ∑
+                                - generic [ref=f16e250]:
+                                  - generic [ref=f16e251]: i
+                                  - generic [ref=f16e252]: ∈
+                                  - generic [ref=f16e253]: I
+                              - generic [ref=f16e254]:
+                                - generic [ref=f16e255]: "["
+                                - generic [ref=f16e256]:
+                                  - generic [ref=f16e257]:
+                                    - generic [ref=f16e258]: (
+                                    - generic [ref=f16e259]:
+                                      - generic [ref=f16e260]: C
+                                      - generic [ref=f16e261]:
+                                        - generic [ref=f16e262]: t
+                                        - generic [ref=f16e263]: ","
+                                        - generic [ref=f16e264]: i
+                                      - generic [ref=f16e265]: ′
+                                    - generic [ref=f16e266]: −
+                                    - generic [ref=f16e267]:
+                                      - generic [ref=f16e268]: C
+                                      - generic [ref=f16e269]:
+                                        - generic [ref=f16e270]: t
+                                        - generic [ref=f16e271]: ","
+                                        - generic [ref=f16e272]: i
+                                    - generic [ref=f16e273]: )
+                                  - generic [ref=f16e274]: "2"
+                                - generic [ref=f16e275]: +
+                                - generic [ref=f16e276]:
+                                  - generic [ref=f16e277]:
+                                    - generic [ref=f16e278]: (
+                                    - generic [ref=f16e279]:
+                                      - generic [ref=f16e280]: A
+                                      - generic [ref=f16e281]:
+                                        - generic [ref=f16e282]: t
+                                        - generic [ref=f16e283]: ","
+                                        - generic [ref=f16e284]: i
+                                      - generic [ref=f16e285]: ′
+                                    - generic [ref=f16e286]: −
+                                    - generic [ref=f16e287]:
+                                      - generic [ref=f16e288]: A
+                                      - generic [ref=f16e289]:
+                                        - generic [ref=f16e290]: t
+                                        - generic [ref=f16e291]: ","
+                                        - generic [ref=f16e292]: i
+                                    - generic [ref=f16e293]: )
+                                  - generic [ref=f16e294]: "2"
+                                - generic [ref=f16e295]: "]"
+                            - generic [ref=f16e296]:
+                              - generic [ref=f16e297]: ∣
+                              - generic [ref=f16e298]: T
+                              - generic [ref=f16e299]: ∣
+                              - generic [ref=f16e300]: ∣
+                              - generic [ref=f16e301]: I
+                              - generic [ref=f16e302]: ∣
+                    - generic [ref=f16e310]:
+                      - generic [ref=f16e311]: RMSE
+                      - generic [ref=f16e313]:
+                        - text: =
+                        - generic [ref=f16e323]:
+                          - generic [ref=f16e324]: ∣T∣∣I∣
+                          - generic [ref=f16e328]:
+                            - generic [ref=f16e329]:
+                              - text: ∑
+                              - generic [ref=f16e330]: t∈T
+                            - generic [ref=f16e339]:
+                              - text: ∑
+                              - generic [ref=f16e340]: i∈I
+                            - generic [ref=f16e349]:
+                              - generic [ref=f16e350]: "["
+                              - generic [ref=f16e352]:
+                                - generic [ref=f16e353]:
+                                  - generic [ref=f16e354]: (
+                                  - generic [ref=f16e355]:
+                                    - text: C
+                                    - generic [ref=f16e359]:
+                                      - generic [ref=f16e360]: t,i
+                                      - generic [ref=f16e362]: ′
+                                  - text: −
+                                  - generic [ref=f16e367]:
+                                    - text: C
+                                    - generic [ref=f16e368]: t,i
+                                  - generic [ref=f16e377]: )
+                                - generic [ref=f16e378]: "2"
+                              - text: +
+                              - generic [ref=f16e384]:
+                                - generic [ref=f16e385]:
+                                  - generic [ref=f16e386]: (
+                                  - generic [ref=f16e387]:
+                                    - text: A
+                                    - generic [ref=f16e391]:
+                                      - generic [ref=f16e392]: t,i
+                                      - generic [ref=f16e394]: ′
+                                  - text: −
+                                  - generic [ref=f16e399]:
+                                    - text: A
+                                    - generic [ref=f16e400]: t,i
+                                  - generic [ref=f16e409]: )
+                                - generic [ref=f16e410]: "2"
+                              - generic [ref=f16e416]: "]"
+                - paragraph [ref=f16e430]:
+                  - text: 其中： T是测试序列时间集。 I是预测栅格集。
+                  - generic [ref=f16e431]:
+                    - math [ref=f16e433]:
+                      - generic [ref=f16e436]:
+                        - generic [ref=f16e437]: C
+                        - generic [ref=f16e438]:
+                          - generic [ref=f16e439]: t
+                          - generic [ref=f16e440]: ","
+                          - generic [ref=f16e441]: i
+                    - generic [ref=f16e444]:
+                      - text: C
+                      - generic [ref=f16e445]: t,i
+                  - text: 是t时刻第i个栅格消费指数的真实值。
+                  - generic [ref=f16e454]:
+                    - math [ref=f16e456]:
+                      - generic [ref=f16e459]:
+                        - generic [ref=f16e460]: C
+                        - generic [ref=f16e461]:
+                          - generic [ref=f16e462]: t
+                          - generic [ref=f16e463]: ","
+                          - generic [ref=f16e464]: i
+                        - generic [ref=f16e465]: ′
+                    - generic [ref=f16e468]:
+                      - text: C
+                      - generic [ref=f16e472]:
+                        - generic [ref=f16e473]: t,i
+                        - generic [ref=f16e475]: ′
+                  - text: 是t时刻第i个栅格消费指数的预测值。
+                  - generic [ref=f16e480]:
+                    - math [ref=f16e482]:
+                      - generic [ref=f16e485]:
+                        - generic [ref=f16e486]: A
+                        - generic [ref=f16e487]:
+                          - generic [ref=f16e488]: t
+                          - generic [ref=f16e489]: ","
+                          - generic [ref=f16e490]: i
+                    - generic [ref=f16e493]:
+                      - text: A
+                      - generic [ref=f16e494]: t,i
+                  - text: 是t时刻第i个栅格活力指数的真实值。
+                  - generic [ref=f16e503]:
+                    - math [ref=f16e505]:
+                      - generic [ref=f16e508]:
+                        - generic [ref=f16e509]: A
+                        - generic [ref=f16e510]:
+                          - generic [ref=f16e511]: t
+                          - generic [ref=f16e512]: ","
+                          - generic [ref=f16e513]: i
+                        - generic [ref=f16e514]: ′
+                    - generic [ref=f16e517]:
+                      - text: A
+                      - generic [ref=f16e521]:
+                        - generic [ref=f16e522]: t,i
+                        - generic [ref=f16e524]: ′
+                  - text: 是t时刻第i个栅格活力指数的预测值。
+                - paragraph [ref=f16e529]: 此公式为本赛题的评测参考标准，排行榜的分数计算依据为：score =1/(1+RMSE)
+                - heading "公平竞技" [level=3] [ref=f16e530]
+                - paragraph [ref=f16e531]: 1.参赛团队需共同维护竞赛环境的公平公正，禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩与排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，一经发现将取消比赛成绩并严肃处理。 2.DataFountain基于自动化反作弊系统、结合人工审核，赛中动态反违规、反作弊，若收到团队封禁通知，可在指定页面申诉。
+          - text: 
+    - text:   
+  - contentinfo [ref=f16e532]:
+    - generic [ref=f16e533]:
+      - generic [ref=f16e534]:
+        - generic [ref=f16e535]:
+          - generic [ref=f16e536]: 产品与服务
+          - link "案例学习" [ref=f16e538] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f16e540] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f16e542] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f16e544] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f16e545]:
+          - generic [ref=f16e546]: 关于我们
+          - link "关于DF" [ref=f16e548] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f16e550] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f16e552] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f16e554] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f16e555]:
+          - generic [ref=f16e556]: 商务合作
+          - generic [ref=f16e557]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f16e559] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f16e560]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f16e561]: 办赛咨询微信
+        - generic [ref=f16e564]: 官方公众号
+        - generic [ref=f16e567]: 选手交流群
+        - generic [ref=f16e570]:
+          - link "我要办赛" [ref=f16e571] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f16e573] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f16e575]:
+        - generic [ref=f16e576]: 合作伙伴
+        - list [ref=f16e577]:
+          - listitem [ref=f16e578]:
+            - generic [ref=f16e579]: 中国计算机学会
+            - generic [ref=f16e580]: OPPO
+          - listitem [ref=f16e581]:
+            - generic [ref=f16e582]: 北京市经信局
+            - generic [ref=f16e583]: 华为
+          - listitem [ref=f16e584]:
+            - generic [ref=f16e585]: 国家电投
+            - generic [ref=f16e586]: 蚂蚁金服
+          - listitem [ref=f16e587]:
+            - generic [ref=f16e588]: 国家电网
+            - generic [ref=f16e589]: 腾讯
+          - listitem [ref=f16e590]:
+            - generic [ref=f16e591]: 中国气象局
+            - generic [ref=f16e592]: 京东
+          - listitem [ref=f16e593]:
+            - generic [ref=f16e594]: 航天科工集团
+            - generic [ref=f16e595]: 平安产险
+          - listitem [ref=f16e596]:
+            - generic [ref=f16e597]: 鹏城实验室
+            - generic [ref=f16e598]: 清华大学
+          - listitem [ref=f16e599]:
+            - generic [ref=f16e600]: 兴业银行
+            - generic [ref=f16e601]: 中国人民大学
+          - listitem [ref=f16e602]:
+            - generic [ref=f16e603]: 建设银行
+            - generic [ref=f16e604]: 北京科技大学
+          - listitem [ref=f16e605]:
+            - generic [ref=f16e606]: 中原银行
+            - generic [ref=f16e607]: 闽江学院
+      - generic [ref=f16e608]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f16e609] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f16e610] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f16e612]:
+    - listitem [ref=f16e613] [cursor=pointer]:
+      - generic [ref=f16e615]:
+        - generic [ref=f16e616]: 
+        - generic [ref=f16e617]: 关注我们
+    - listitem [ref=f16e618] [cursor=pointer]:
+      - generic [ref=f16e620]:
+        - generic [ref=f16e621]: 
+        - generic [ref=f16e622]: 联系我们
+    - listitem [ref=f16e623] [cursor=pointer]:
+      - link " 意见反馈" [ref=f16e624]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f16e625]: 
+        - generic [ref=f16e626]: 意见反馈
+    - listitem: 

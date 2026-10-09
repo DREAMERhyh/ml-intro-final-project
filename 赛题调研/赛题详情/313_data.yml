@@ -1,0 +1,475 @@
+- generic [ref=f40e4]:
+  - banner [ref=f40e6]:
+    - navigation [ref=f40e7]:
+      - generic [ref=f40e8]:
+        - link [ref=f40e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f40e12]:
+            - listitem [ref=f40e13]:
+              - link "首页" [ref=f40e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f40e15]:
+              - link "竞赛" [ref=f40e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f40e17]:
+              - link "实训" [ref=f40e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f40e19]:
+              - link "社区" [ref=f40e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f40e21]:
+              - link "数据集" [ref=f40e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f40e23]:
+              - link "活动" [ref=f40e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f40e25]
+            - listitem [ref=f40e27]:
+              - link "我要办赛" [ref=f40e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f40e29]:
+            - listitem [ref=f40e31] [cursor=pointer]: 中文
+            - listitem [ref=f40e33] [cursor=pointer]: 工作台
+            - listitem [ref=f40e34]:
+              - button "登录" [ref=f40e35] [cursor=pointer]
+              - button "注册" [ref=f40e36] [cursor=pointer]
+  - generic [ref=f40e38]:
+    - generic [ref=f40e39]:
+      - generic [ref=f40e41]:
+        - generic [ref=f40e42]:
+          - generic [ref=f40e43]: 大奖赛
+          - generic [ref=f40e46]:
+            - heading "供应链需求预测" [level=2] [ref=f40e48]
+            - generic [ref=f40e49]: 中国计算机学会 & 执御
+            - generic [ref=f40e56]:
+              - paragraph [ref=f40e58]:
+                - generic [ref=f40e59] [cursor=pointer]: 智能算法
+                - generic [ref=f40e60] [cursor=pointer]: 文本分类
+                - generic [ref=f40e61] [cursor=pointer]: 零售
+              - generic [ref=f40e62]:
+                - strong [ref=f40e63]: 队伍 / 人数
+                - generic [ref=f40e64]: 1505 / 1711
+              - generic [ref=f40e65]:
+                - strong [ref=f40e66]: 奖金
+                - generic [ref=f40e67]: ￥1,000,000
+        - generic [ref=f40e80]:
+          - generic:
+            - generic [ref=f40e82] [cursor=pointer]: 开赛
+            - generic [ref=f40e83] [cursor=pointer]: 初赛 2018.08.28 ~ 2018.10.21
+            - generic [ref=f40e85] [cursor=pointer]: A 榜
+            - generic [ref=f40e87] [cursor=pointer]: B 榜
+            - generic [ref=f40e89] [cursor=pointer]: 复赛 2018.10.26 ~ 2018.11.11
+            - generic [ref=f40e91] [cursor=pointer]: A 榜
+            - generic [ref=f40e93] [cursor=pointer]: B 榜
+            - generic [ref=f40e95] [cursor=pointer]: 审核 2018.11.14 ~ 2018.11.17
+            - generic [ref=f40e97] [cursor=pointer]: 结束
+      - generic [ref=f40e100]:
+        - generic [ref=f40e102]:
+          - generic [ref=f40e103]: 不可报名
+          - menubar [ref=f40e104]:
+            - menuitem "赛制规则" [ref=f40e105] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f40e106] [cursor=pointer]
+            - menuitem "排行榜" [ref=f40e107] [cursor=pointer]
+            - menuitem "常见问题" [ref=f40e108] [cursor=pointer]
+        - generic [ref=f40e110]:
+          - generic [ref=f40e111]:
+            - list [ref=f40e114]:
+              - listitem "数据背景" [ref=f40e115]:
+                - link "数据背景" [ref=f40e116] [cursor=pointer]:
+                  - /url: "#_2"
+              - listitem "数据说明" [ref=f40e117]:
+                - link "数据说明" [ref=f40e118] [cursor=pointer]:
+                  - /url: "#_8"
+              - listitem "作品要求" [ref=f40e119]:
+                - link "作品要求" [ref=f40e120] [cursor=pointer]:
+                  - /url: "#_75"
+              - listitem "评分方式" [ref=f40e121]:
+                - link "评分方式" [ref=f40e122] [cursor=pointer]:
+                  - /url: "#_87"
+            - generic [ref=f40e123]:
+              - generic [ref=f40e124]:
+                - generic [ref=f40e125]:
+                  - paragraph [ref=f40e126]: 2018/09/05 12:21:24 赛题数据
+                  - paragraph [ref=f40e127]:
+                    - generic [ref=f40e129]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f40e130]: 
+                    - text: "BDCI 2018-供应链需求预测-数据集-MD5: EA6ECA4EF9434C9E1324D28BA9F270D7"
+                - generic [ref=f40e131]:
+                  - paragraph [ref=f40e132]: 2018/09/07 17:42:03 提交样例
+                  - paragraph [ref=f40e133]:
+                    - generic [ref=f40e135]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f40e136]: 
+                    - text: "BDCI 2018-供应链需求预测-提交样例-MD5: B01673C3AE819089D35DC6B75E388CD9"
+              - generic [ref=f40e138]:
+                - paragraph [ref=f40e139]: 注：成功报名本赛题后才可以下载数据。
+                - heading "数据背景" [level=4] [ref=f40e140]
+                - paragraph [ref=f40e141]: 数据来源于平台沙特阿拉伯市场的历史数据积累，数据时间跨度为2017年3月1日至2018年3月16日数据。预测2018年5月1日，5月8日，5月15日，5月22日，5月29日起5周的销量。
+                - paragraph [ref=f40e142]: 整个需求预测过程，可以参考商品属性数据，商品的市场表现数据，营销信息数据。参赛选手可以使用上述信息外，鼓励使用外部信息，考虑沙特阿拉伯地区的气候，宗教可能会对比赛有帮助，爬取数据希望共享给所有参赛人员使用。
+                - heading "数据说明" [level=4] [ref=f40e143]
+                - paragraph [ref=f40e144]: （1）商品在用户的表现数据，包含点击，加购，收藏等数据。数据集名称：ccf_jolly_goodsdaily.csv
+                - table [ref=f40e145]:
+                  - rowgroup [ref=f40e146]:
+                    - row [ref=f40e147]:
+                      - columnheader "字段名称" [ref=f40e148]
+                      - columnheader "字段意义" [ref=f40e149]
+                  - rowgroup [ref=f40e150]:
+                    - row [ref=f40e151]:
+                      - cell "data_date" [ref=f40e152]
+                      - cell "时间yyyyMMdd" [ref=f40e153]
+                    - row [ref=f40e154]:
+                      - cell "goods_id" [ref=f40e155]
+                      - cell "商品id" [ref=f40e156]
+                    - row [ref=f40e157]:
+                      - cell "goods_click" [ref=f40e158]
+                      - cell "商品点击次数" [ref=f40e159]
+                    - row [ref=f40e160]:
+                      - cell "cart_click" [ref=f40e161]
+                      - cell "商品加购次数" [ref=f40e162]
+                    - row [ref=f40e163]:
+                      - cell "favorites_click" [ref=f40e164]
+                      - cell "商品收藏次数" [ref=f40e165]
+                    - row [ref=f40e166]:
+                      - cell "sales_uv" [ref=f40e167]
+                      - cell "商品购买人数" [ref=f40e168]
+                    - row [ref=f40e169]:
+                      - cell "onsale_days" [ref=f40e170]
+                      - cell "在售天数" [ref=f40e171]
+                - paragraph [ref=f40e172]: （2）商品信息，包含类目层级，季节属性，品牌id。数据名称：ccf_jolly_goodsinfo.csv
+                - table [ref=f40e173]:
+                  - rowgroup [ref=f40e174]:
+                    - row [ref=f40e175]:
+                      - columnheader "字段名称" [ref=f40e176]
+                      - columnheader "字段意义" [ref=f40e177]
+                  - rowgroup [ref=f40e178]:
+                    - row [ref=f40e179]:
+                      - cell "goods_id" [ref=f40e180]
+                      - cell "商品id" [ref=f40e181]
+                    - row [ref=f40e182]:
+                      - cell "cat_level1_id" [ref=f40e183]
+                      - cell "一级类目id" [ref=f40e184]
+                    - row [ref=f40e185]:
+                      - cell "cat_level2_id" [ref=f40e186]
+                      - cell "二级类目id" [ref=f40e187]
+                    - row [ref=f40e188]:
+                      - cell "cat_level3_id" [ref=f40e189]
+                      - cell "三级类目id" [ref=f40e190]
+                    - row [ref=f40e191]:
+                      - cell "cat_level4_id" [ref=f40e192]
+                      - cell "四级类目id" [ref=f40e193]
+                    - row [ref=f40e194]:
+                      - cell "cat_level5_id" [ref=f40e195]
+                      - cell "五级类目id" [ref=f40e196]
+                    - row [ref=f40e197]:
+                      - cell "cat_level6_id" [ref=f40e198]
+                      - cell "六级类目id" [ref=f40e199]
+                    - row [ref=f40e200]:
+                      - cell "cat_level7_id" [ref=f40e201]
+                      - cell "七级类目id" [ref=f40e202]
+                    - row [ref=f40e203]:
+                      - cell "goods_season" [ref=f40e204]
+                      - cell "商品季节属性" [ref=f40e205]
+                    - row [ref=f40e206]:
+                      - cell "brand_id" [ref=f40e207]
+                      - cell "品牌id" [ref=f40e208]
+                - paragraph [ref=f40e209]: （3）商品销售数据，包含每日商品销量，平均价格，吊牌价格。数据名称：ccf_jolly_goodsale.csv
+                - table [ref=f40e210]:
+                  - rowgroup [ref=f40e211]:
+                    - row [ref=f40e212]:
+                      - columnheader "字段名称" [ref=f40e213]
+                      - columnheader "字段意义" [ref=f40e214]
+                  - rowgroup [ref=f40e215]:
+                    - row [ref=f40e216]:
+                      - cell "data_date" [ref=f40e217]
+                      - cell "日期yyyyMMdd" [ref=f40e218]
+                    - row [ref=f40e219]:
+                      - cell "goods_id" [ref=f40e220]
+                      - cell "商品id" [ref=f40e221]
+                    - row [ref=f40e222]:
+                      - cell "sku_id" [ref=f40e223]
+                      - cell "skuid" [ref=f40e224]
+                    - row [ref=f40e225]:
+                      - cell "goods_num" [ref=f40e226]
+                      - cell "sku销售量" [ref=f40e227]
+                    - row [ref=f40e228]:
+                      - cell "goods_price" [ref=f40e229]
+                      - cell "商品平均价格" [ref=f40e230]
+                    - row [ref=f40e231]:
+                      - cell "orginal_shop_price" [ref=f40e232]
+                      - cell "商品吊牌价格" [ref=f40e233]
+                - paragraph [ref=f40e234]: （4）商品sku映射表，goods_id对应sku_id映射关系。数据名称：ccf_jolly_goods_sku_relation.csv
+                - table [ref=f40e235]:
+                  - rowgroup [ref=f40e236]:
+                    - row [ref=f40e237]:
+                      - columnheader "字段名称" [ref=f40e238]
+                      - columnheader "字段意义" [ref=f40e239]
+                  - rowgroup [ref=f40e240]:
+                    - row [ref=f40e241]:
+                      - cell "goods_id" [ref=f40e242]
+                      - cell "商品id" [ref=f40e243]
+                    - row [ref=f40e244]:
+                      - cell "sku_id" [ref=f40e245]
+                      - cell "skuid" [ref=f40e246]
+                - paragraph [ref=f40e247]: （5）商品促销价格表，包含商品标价，促销价，促销日期。数据名称：ccf_jolly_goods_promote_price.csv
+                - table [ref=f40e248]:
+                  - rowgroup [ref=f40e249]:
+                    - row [ref=f40e250]:
+                      - columnheader "字段名称" [ref=f40e251]
+                      - columnheader "字段意义" [ref=f40e252]
+                  - rowgroup [ref=f40e253]:
+                    - row [ref=f40e254]:
+                      - cell "data_date" [ref=f40e255]
+                      - cell "日期yyyyMMdd" [ref=f40e256]
+                    - row [ref=f40e257]:
+                      - cell "goods_id" [ref=f40e258]
+                      - cell "商品id" [ref=f40e259]
+                    - row [ref=f40e260]:
+                      - cell "shop_price" [ref=f40e261]
+                      - cell "商品标价" [ref=f40e262]
+                    - row [ref=f40e263]:
+                      - cell "promote_price" [ref=f40e264]
+                      - cell "商品促销价" [ref=f40e265]
+                    - row [ref=f40e266]:
+                      - cell "promote_start_time" [ref=f40e267]
+                      - cell "促销开始时间" [ref=f40e268]
+                    - row [ref=f40e269]:
+                      - cell "promote_end_time" [ref=f40e270]
+                      - cell "促销结束时间" [ref=f40e271]
+                - paragraph [ref=f40e272]: （6）平台活动时间表，包含活动类型，节奏类型。数据集名称：ccf_jolly_marketing.csv
+                - table [ref=f40e273]:
+                  - rowgroup [ref=f40e274]:
+                    - row [ref=f40e275]:
+                      - columnheader "字段名称" [ref=f40e276]
+                      - columnheader "字段意义" [ref=f40e277]
+                  - rowgroup [ref=f40e278]:
+                    - row [ref=f40e279]:
+                      - cell "data_date" [ref=f40e280]
+                      - cell "日期yyyyMMdd" [ref=f40e281]
+                    - row [ref=f40e282]:
+                      - cell "marketing" [ref=f40e283]
+                      - cell "活动类型id" [ref=f40e284]
+                    - row [ref=f40e285]:
+                      - cell "plan" [ref=f40e286]
+                      - cell "活动节奏id" [ref=f40e287]
+                - heading "作品要求" [level=4] [ref=f40e288]
+                - paragraph [ref=f40e289]: 根据提供的sku顺序，预测5月1日起，5周的数据。
+                - table [ref=f40e290]:
+                  - rowgroup [ref=f40e291]:
+                    - row [ref=f40e292]:
+                      - columnheader "sku_id" [ref=f40e293]
+                      - columnheader "week1" [ref=f40e294]
+                      - columnheader "week2" [ref=f40e295]
+                      - columnheader "week3" [ref=f40e296]
+                      - columnheader "week4" [ref=f40e297]
+                      - columnheader "week5" [ref=f40e298]
+                  - rowgroup [ref=f40e299]:
+                    - row [ref=f40e300]:
+                      - cell "a" [ref=f40e301]
+                      - cell "100" [ref=f40e302]
+                      - cell "30" [ref=f40e303]
+                      - cell "20" [ref=f40e304]
+                      - cell "10" [ref=f40e305]
+                      - cell "50" [ref=f40e306]
+                    - row [ref=f40e307]:
+                      - cell "b" [ref=f40e308]
+                      - cell "100" [ref=f40e309]
+                      - cell "30" [ref=f40e310]
+                      - cell "20" [ref=f40e311]
+                      - cell "10" [ref=f40e312]
+                      - cell "50" [ref=f40e313]
+                    - row [ref=f40e314]:
+                      - cell "c" [ref=f40e315]
+                      - cell "100" [ref=f40e316]
+                      - cell "30" [ref=f40e317]
+                      - cell "20" [ref=f40e318]
+                      - cell "10" [ref=f40e319]
+                      - cell "50" [ref=f40e320]
+                    - row [ref=f40e321]:
+                      - cell "d" [ref=f40e322]
+                      - cell "100" [ref=f40e323]
+                      - cell "30" [ref=f40e324]
+                      - cell "20" [ref=f40e325]
+                      - cell "10" [ref=f40e326]
+                      - cell "50" [ref=f40e327]
+                    - row [ref=f40e328]:
+                      - cell "e" [ref=f40e329]
+                      - cell "100" [ref=f40e330]
+                      - cell "30" [ref=f40e331]
+                      - cell "20" [ref=f40e332]
+                      - cell "10" [ref=f40e333]
+                      - cell "50" [ref=f40e334]
+                - heading "评分方式" [level=4] [ref=f40e335]
+                - paragraph [ref=f40e336]: 评估方式：均方根误差
+                - paragraph [ref=f40e337]:
+                  - generic [ref=f40e339]:
+                    - math [ref=f40e341]:
+                      - generic [ref=f40e343]:
+                        - generic [ref=f40e344]: R
+                        - generic [ref=f40e345]: M
+                        - generic [ref=f40e346]: S
+                        - generic [ref=f40e347]: E
+                        - generic [ref=f40e348]: =
+                        - generic [ref=f40e350]:
+                          - generic [ref=f40e351]:
+                            - generic [ref=f40e352]: "1"
+                            - generic [ref=f40e353]: "n"
+                          - generic [ref=f40e354]:
+                            - generic [ref=f40e355]: ∑
+                            - generic [ref=f40e356]:
+                              - generic [ref=f40e357]: i
+                              - generic [ref=f40e358]: =
+                              - generic [ref=f40e359]: "1"
+                            - generic [ref=f40e360]: "n"
+                          - generic [ref=f40e361]: (
+                          - generic [ref=f40e362]:
+                            - generic [ref=f40e363]: "y"
+                            - generic [ref=f40e364]: i
+                          - generic [ref=f40e365]: −
+                          - generic [ref=f40e366]:
+                            - generic [ref=f40e367]:
+                              - generic [ref=f40e368]: "y"
+                              - generic [ref=f40e369]: i
+                            - generic [ref=f40e370]: ^
+                          - generic [ref=f40e371]:
+                            - generic [ref=f40e372]: )
+                            - generic [ref=f40e373]: "2"
+                    - generic [ref=f40e374]:
+                      - generic [ref=f40e375]: RMSE =
+                      - generic [ref=f40e381]:
+                        - generic [ref=f40e386]:
+                          - generic [ref=f40e387]: "n"
+                          - generic [ref=f40e389]: "1"
+                        - generic [ref=f40e396]:
+                          - generic [ref=f40e397]: i=1
+                          - generic [ref=f40e399]: ∑
+                          - generic [ref=f40e400]: "n"
+                        - text: (
+                        - generic [ref=f40e404]:
+                          - text: "y"
+                          - generic [ref=f40e405]: i
+                        - text: −
+                        - generic [ref=f40e418]:
+                          - text: "y"
+                          - generic [ref=f40e419]: i
+                        - generic [ref=f40e430]:
+                          - text: )
+                          - generic [ref=f40e431]: "2"
+                - paragraph [ref=f40e442]:
+                  - generic [ref=f40e444]:
+                    - math [ref=f40e446]:
+                      - generic [ref=f40e448]:
+                        - generic [ref=f40e449]: s
+                        - generic [ref=f40e450]: c
+                        - generic [ref=f40e451]: o
+                        - generic [ref=f40e452]: r
+                        - generic [ref=f40e453]: e
+                        - generic [ref=f40e454]: =
+                        - generic [ref=f40e455]:
+                          - generic [ref=f40e456]: "1"
+                          - generic [ref=f40e457]:
+                            - generic [ref=f40e458]: "1"
+                            - generic [ref=f40e459]: +
+                            - generic [ref=f40e460]: R
+                            - generic [ref=f40e461]: M
+                            - generic [ref=f40e462]: S
+                            - generic [ref=f40e463]: E
+                    - generic [ref=f40e464]:
+                      - generic [ref=f40e465]: score =
+                      - generic [ref=f40e471]:
+                        - generic [ref=f40e472]: 1 + RMSE
+                        - generic [ref=f40e474]: "1"
+          - text: 
+    - text:  
+  - contentinfo [ref=f40e478]:
+    - generic [ref=f40e479]:
+      - generic [ref=f40e480]:
+        - generic [ref=f40e481]:
+          - generic [ref=f40e482]: 产品与服务
+          - link "案例学习" [ref=f40e484] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f40e486] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f40e488] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f40e490] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f40e491]:
+          - generic [ref=f40e492]: 关于我们
+          - link "关于DF" [ref=f40e494] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f40e496] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f40e498] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f40e500] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f40e501]:
+          - generic [ref=f40e502]: 商务合作
+          - generic [ref=f40e503]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f40e505] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f40e506]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f40e507]: 办赛咨询微信
+        - generic [ref=f40e510]: 官方公众号
+        - generic [ref=f40e513]: 选手交流群
+        - generic [ref=f40e516]:
+          - link "我要办赛" [ref=f40e517] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f40e519] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f40e521]:
+        - generic [ref=f40e522]: 合作伙伴
+        - list [ref=f40e523]:
+          - listitem [ref=f40e524]:
+            - generic [ref=f40e525]: 中国计算机学会
+            - generic [ref=f40e526]: OPPO
+          - listitem [ref=f40e527]:
+            - generic [ref=f40e528]: 北京市经信局
+            - generic [ref=f40e529]: 华为
+          - listitem [ref=f40e530]:
+            - generic [ref=f40e531]: 国家电投
+            - generic [ref=f40e532]: 蚂蚁金服
+          - listitem [ref=f40e533]:
+            - generic [ref=f40e534]: 国家电网
+            - generic [ref=f40e535]: 腾讯
+          - listitem [ref=f40e536]:
+            - generic [ref=f40e537]: 中国气象局
+            - generic [ref=f40e538]: 京东
+          - listitem [ref=f40e539]:
+            - generic [ref=f40e540]: 航天科工集团
+            - generic [ref=f40e541]: 平安产险
+          - listitem [ref=f40e542]:
+            - generic [ref=f40e543]: 鹏城实验室
+            - generic [ref=f40e544]: 清华大学
+          - listitem [ref=f40e545]:
+            - generic [ref=f40e546]: 兴业银行
+            - generic [ref=f40e547]: 中国人民大学
+          - listitem [ref=f40e548]:
+            - generic [ref=f40e549]: 建设银行
+            - generic [ref=f40e550]: 北京科技大学
+          - listitem [ref=f40e551]:
+            - generic [ref=f40e552]: 中原银行
+            - generic [ref=f40e553]: 闽江学院
+      - generic [ref=f40e554]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f40e555] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f40e556] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f40e558]:
+    - listitem [ref=f40e559] [cursor=pointer]:
+      - generic [ref=f40e561]:
+        - generic [ref=f40e562]: 
+        - generic [ref=f40e563]: 关注我们
+    - listitem [ref=f40e564] [cursor=pointer]:
+      - generic [ref=f40e566]:
+        - generic [ref=f40e567]: 
+        - generic [ref=f40e568]: 联系我们
+    - listitem [ref=f40e569] [cursor=pointer]:
+      - link " 意见反馈" [ref=f40e570]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f40e571]: 
+        - generic [ref=f40e572]: 意见反馈
+    - listitem: 

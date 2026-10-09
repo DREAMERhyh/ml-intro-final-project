@@ -1,0 +1,142 @@
+javascript:;
+多模态多方对话场景下的发言人识别
+中国计算机学会
+大数据
+队伍 / 人数
+100 / 114
+CCF权威证书
+报名参赛
+赛制规则
+数据与评测
+排行榜
+邀请有礼
+数据简介
+"#_0"
+"#_5"
+"#_44"
+提交示例
+"#_49"
+"#_59"
+2023/11/27 09:43:26 赛题数据
+（报名后可下载数据）
+"复赛01 - MD5: 9F228035461B3CEBE07F637F0D0D02B5"
+2023/11/27 09:44:28 赛题数据
+（报名后可下载数据）
+"复赛02 - MD5: B945B6A96C4C938BBF145165A60D150D"
+2023/11/27 09:45:25 赛题数据
+（报名后可下载数据）
+"复赛03 - MD5: 9F4C2A6B02246882E215177F65998E10"
+2023/11/27 09:46:14 赛题数据
+（报名后可下载数据）
+"复赛04 - MD5: CD575BEE9DFAB5659DBD574757E7C602"
+2023/11/27 09:46:48 赛题数据
+（报名后可下载数据）
+"复赛05 - MD5: 911CCEB3EDB8E1A4492AA05C2A752615"
+2023/11/27 09:47:44 赛题数据
+（报名后可下载数据）
+"复赛数据 - MD5: 2018D410DCAE00BCB9B39B418A154ABE"
+2023/11/23 14:21:27 提交样例
+（报名后可下载数据）
+"提交样例 - MD5: 7B502786E1B31CEB74BEF7C28F2834B3"
+数据简介
+比赛数据以《老友记》（Friends）为语料构建，以第3季为测试集，其它9季为训练集。 值得注意的是，训练集中人脸位置和姓名是自动标注的，因此可能会有少量（~5%）遗漏或错误。测试集的人脸信息是人工标注的。测试集包含test和test-hard两个子集，其中test-hard是在test的基础上删除了一些人脸信息，在和训练集保持一致的同时也更能适应实际应用场景中人脸识别结果可能不完全准确的问题。
+每条数据e包含m个连续的多模态对话p，每个p中含有：一段文本u、发言对应的一个视频帧（图片）v，发言人姓名n，出现在视频帧中的人物的脸部位置及它们的姓名。整个数据集只包含了《老友记》中18个最主要的角色，即对话说话人和人脸对应的人名均是这些主要角色中的1个，其余的对话和人脸则不在本数据集的考虑范围内。 我们构建了m=5和m=8两种不同情境长度的e，即构建了两个数据集，分别作为初赛和复赛内容。 数据集的视频帧（图片）通过百度网盘发布，其余信息通过json文件发布。datasets/final_dataset-5_turns文件夹对应m=5数据集, datasets/final_dataset-8_turns文件夹对应m=8数据集。 文件夹结构如图（final_dataset-5_turns和final_dataset-8_turns的文件结构相同；images文件夹目前是空的，需要从网盘中下载压缩包并解压以覆盖它）：
+图片1.png
+images文件夹内包含所有视频帧图片；train-metadata.json文件数据结构是一个二级列表。第一级列表中每个元素为一条数据e，每条数据e也都是列表，包含m个多模态对p。具体可表示为：train-metadata =[[e],[e],[e]……] , e=[p,p,p,p……] 多模态对p是一个字典，例子以及其键值字段说明如下表：
+frame
+‘s03e20-000538’
+图片前缀名，后缀是.jpg。例如该图片对应图片名为：s03e20-000538.jpg。字面意思表示这个对话来自《老友记》第三季第20集的第538帧。
+speaker
+‘joey’
+表示这句话的说话人是Joey。
+content
+‘Oh, you have no idea. And-and when we’re on stage I get to-to kiss her and-and touch her, but then she goes home with the director, and it’s like somebody’s ripping out my heart!’
+表示这句话的内容。
+start
+403
+表示这句话在视频中的开始时间（以帧为单位，每秒为23.98帧）。
+end
+639
+表示这句话在视频中的结束时间（以帧为单位，每秒为23.98帧）。
+faces
+[[[800, 257, 870, 342], ‘joey’], [[294, 72, 358, 164], ‘chandler’], [[543, 259, 597, 333], ‘phoebe’], [[969, 220, 1028, 297], ‘monica’]]
+表示在这一帧中检测到的人脸，每个人脸由一个矩形框和一个标签组成，矩形框的格式是[x1, y1, x2, y2]，（x1，y1）即人脸左上角像素坐标，（x2，y2）即人脸右下角像素坐标。标签是说话人的名字。一个帧中的人脸可以有0个或多个，都作为列表元素封装。
+"test-hard-metadata.json文件和test-metadata.json文件格式相同，与train-metadata.json文件类似，唯一不同是对每个p 删除了其中的speaker键值对。例如m=5时，test-metadata.json中所有e的格式为e=[p,p,p,p,p]，其中所有p字典删除了’speaker’键值对，需要参赛者自行预测。test-hard-metadata.json文件和test-metadata.json文件的区别在于：test-metadata.json中对于每个p中的视频帧都标注了所有的人脸位置和人名，而test-hard-metadata.json文件删除了少部分人脸标注，因此任务更难。test-hard-metadata-label.json文件和test-metadata-label.json文件是两个测试集标签文件，不为参赛者可见，其数据结构和train-metadata.json文件类似，只是所有p字典中只保留了frame和speaker键值对。label.json是用于评测的标签文件，不为参赛者可见。文件说明一览表如下:"
+文件类型
+文件名
+初赛图片文件夹
+final_dataset-5_turns/images
+训练集和测试集图片
+初赛训练集
+final_dataset-5_turns/train-metadata.json
+初赛测试集（易）
+final_dataset-5_turns/test-metadata.json
+2017例
+初赛测试集标签（易）
+final_dataset-5_turns/test-metadata-label.json
+2017例
+初赛测试集（难）
+final_dataset-5_turns/test-hard-metadata.json
+2017例
+初赛测试集标签（难）
+final_dataset-5_turns/test-hard-metadata-label.json
+2017例
+用于评判程序的标签集（拼接了易难）
+final_dataset-5_turns/label.json
+4034例
+文件类型
+文件名
+复赛图片文件夹
+final_dataset-8_turns/images
+训练集和测试集图片
+复赛训练集
+final_dataset-8_turns/train-metadata.json
+复赛测试集（易）
+final_dataset-8_turns/test-metadata.json
+1325例
+复赛测试集标签（易）
+final_dataset-8_turns/test-metadata-label.json
+1325例
+复赛测试集（难）
+final_dataset-8_turns/test-hard-metadata.json
+1325例
+复赛测试集标签（难）
+final_dataset-8_turns/test-hard-metadata-label.json
+1325例
+用于评判程序的标签集（拼接了易难）
+final_dataset-8_turns/label.json
+2650例
+对于初赛和复赛，都要求提交result.json结果文件，文件内存储列表[[speaker1,speaker2,speaker3,speaker4,speaker5],……]（以m=5为例） 要求将两份测试集的结果拼接到同一个列表内，简单测试集按顺序在前，难测试集按顺序在后。
+提交示例
+"提交文件格式和命名必须是result.json 内部存储二级列表，列表元素为string，建议python中对列表直接采用 with open(path+“label.json”, “w”) as file: json.dump(label, file) 语句生成文件。 示例result.json： [[“dler”, “gy”, “j”, “dler”, \" dler \", \" dler \", \" dler \", \" dler \"], [\"dler \", \" dler \", \" dler \", \" dler \", \" dler \", \" dler \", \" dler \", \" dler \"]] 该示例文件内容只包含了两个example"
+评测标准采用准确率，对于初赛和复赛，各有两个测试集，test-metadata.json上的准确率占比40%，test-hard-metadata.json上的准确率占比60%。最后评分公式为Acc
+easy
+"*0.4+Acc"
+hard
+"*0.6。"
+  
+商务经理 ：张老师
+邮箱 ：contact@datafountain.cn
+mailto:contact@datafountain.cn
+咨询电话：(010) 62381637 / 82249592
+中国计算机学会
+OPPO
+北京市经信局
+国家电投
+蚂蚁金服
+国家电网
+中国气象局
+航天科工集团
+平安产险
+鹏城实验室
+清华大学
+兴业银行
+中国人民大学
+建设银行
+北京科技大学
+中原银行
+闽江学院
+Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+京ICP备2024092277号-3
+京公网安备11010802025622
+ 意见反馈

@@ -1,0 +1,237 @@
+- generic [ref=f46e4]:
+  - banner [ref=f46e6]:
+    - navigation [ref=f46e7]:
+      - generic [ref=f46e8]:
+        - link [ref=f46e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f46e12]:
+            - listitem [ref=f46e13]:
+              - link "首页" [ref=f46e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f46e15]:
+              - link "竞赛" [ref=f46e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f46e17]:
+              - link "实训" [ref=f46e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f46e19]:
+              - link "社区" [ref=f46e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f46e21]:
+              - link "数据集" [ref=f46e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f46e23]:
+              - link "活动" [ref=f46e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f46e25]
+            - listitem [ref=f46e27]:
+              - link "我要办赛" [ref=f46e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f46e29]:
+            - listitem [ref=f46e31] [cursor=pointer]: 中文
+            - listitem [ref=f46e33] [cursor=pointer]: 工作台
+            - listitem [ref=f46e34]:
+              - button "登录" [ref=f46e35] [cursor=pointer]
+              - button "注册" [ref=f46e36] [cursor=pointer]
+  - generic [ref=f46e38]:
+    - generic [ref=f46e39]:
+      - generic [ref=f46e41]:
+        - generic [ref=f46e42]:
+          - generic [ref=f46e43]: 大奖赛
+          - generic [ref=f46e46]:
+            - heading "大规模分布式多路Join查询优化" [level=2] [ref=f46e48]
+            - generic [ref=f46e49]: 中国计算机学会 & 深鉴科技
+            - generic [ref=f46e56]:
+              - paragraph [ref=f46e58]:
+                - generic [ref=f46e59] [cursor=pointer]: 智能算法
+                - generic [ref=f46e60] [cursor=pointer]: 其他
+              - generic [ref=f46e61]:
+                - strong [ref=f46e62]: 队伍 / 人数
+                - generic [ref=f46e63]: 767 / 784
+              - generic [ref=f46e64]:
+                - strong [ref=f46e65]: 奖金
+                - generic [ref=f46e66]: ￥1,000,000
+        - generic [ref=f46e73]:
+          - generic:
+            - generic [ref=f46e75] [cursor=pointer]: 开赛
+            - generic [ref=f46e76] [cursor=pointer]: 初赛 2018.09.25 ~ 2018.11.11
+            - generic [ref=f46e78] [cursor=pointer]: 结束
+      - generic [ref=f46e81]:
+        - generic [ref=f46e83]:
+          - generic [ref=f46e84]: 不可报名
+          - menubar [ref=f46e85]:
+            - menuitem "赛制规则" [ref=f46e86] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f46e87] [cursor=pointer]
+            - menuitem "排行榜" [ref=f46e88] [cursor=pointer]
+            - menuitem "常见问题" [ref=f46e89] [cursor=pointer]
+        - generic [ref=f46e91]:
+          - generic [ref=f46e92]:
+            - list [ref=f46e95]:
+              - listitem "赛题数据" [ref=f46e96]:
+                - link "赛题数据" [ref=f46e97] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "作品要求" [ref=f46e98]:
+                - link "作品要求" [ref=f46e99] [cursor=pointer]:
+                  - /url: "#_8"
+              - listitem "评分方式" [ref=f46e100]:
+                - link "评分方式" [ref=f46e101] [cursor=pointer]:
+                  - /url: "#_21"
+              - listitem "附录" [ref=f46e102]:
+                - link "附录" [ref=f46e103] [cursor=pointer]:
+                  - /url: "#_71"
+            - generic [ref=f46e106]:
+              - heading "赛题数据" [level=4] [ref=f46e107]
+              - paragraph [ref=f46e108]: 赛题数据集：本赛题采用TCP-DS数据集和LiveJournal社交网络数据集来验证不同场景下分布式多路Join查询的性能。所有的数据表均存储在分布式文件系统HDFS中。
+              - paragraph [ref=f46e109]:
+                - text: TPC-DS是一套广为使用的决策支持系统测试基准（http://www.tpc.org/tpcds/default.asp, version 2.9.0），主要针对零售行业，共包含7张事实表以及17张维度表，并提供了99个SQL查询。本赛题中TPC-DS数据的大小为1TB (scale factor 1000), 通过dsdgen命令生成测试数据（./dsdgen -scale 1000-dir
+                - generic [ref=f46e110]:
+                  - math [ref=f46e112]:
+                    - generic [ref=f46e114]:
+                      - generic [ref=f46e115]: d
+                      - generic [ref=f46e116]: i
+                      - generic [ref=f46e117]: r
+                      - generic [ref=f46e118]: p
+                      - generic [ref=f46e119]: a
+                      - generic [ref=f46e120]: t
+                      - generic [ref=f46e121]: h
+                  - generic [ref=f46e122]: dirpath
+                - text: ）。生成的数据需上传至HDFS文件系统。
+              - paragraph [ref=f46e124]: LiveJournal是真实的社交网络数据集（http://snap.stanford.edu/data/soc-LiveJournal1.html）。该数据集包含一张有向的（directed）好友关系表，记录条数为68,993,773。每一条记录共包含FromNodeId和ToNodeId两个字段， 其实际含义表示ToNodeId是FromNodeId的好友。
+              - heading "作品要求" [level=4] [ref=f46e125]
+              - paragraph [ref=f46e126]: 请参赛选手提交如下材料： （1）程序源代码，要求提供包含完整目录结构的src代码包，并且提供编译方法说明。如用Scala+sbt实现时，提交目录结构如下的程序文件和sbt文件。 ./src ├──main ├──scala │──Main.scala …… 因为在必要时，会重新编译选手程序进行评测，请在提交代码时附带编译方法说明。 （2）程序可执行jar包。 （3）技术报告文档。报告内容包括但不局限于基本算法介绍、并行化设计思路和方法、算法优化、详细算法设计与实现、实验结果与分析、程序代码模块说明、程序代码编译说明、程序代码运行使用说明等。
+              - heading "评分方式" [level=4] [ref=f46e127]
+              - paragraph [ref=f46e128]: （1）测评标准 本赛题旨在考察分布式场景下多路Join查询与优化。评测时将综合考虑每个查询任务输出结果的正确性以及每个查询任务的运行速度。对每个查询任务，原则上选手输出所有正确查询结果才可以得分。
+              - paragraph [ref=f46e129]: （2）测评软件环境 本题目测评时将会运行在Apache Spark-2.1, Hadoop-2.7, JDK-1.7, Scala-2.11环境下，请选手使用Java或者Scala进行编程开发。选手可以使用Java/Scala生态中的第三方库进行开发，但是请在编译时将用到的库打进jar包里，在提交的压缩包中时也请包括这些第三方jar包，并在提交的编译方法说明中也请说明用到的第三方库的名称以及版本。
+              - paragraph [ref=f46e130]: 评测时集群硬件配置包含11个节点，1个master节点，10个slave节点。每个节点的计算配置如下所示：
+              - table [ref=f46e131]:
+                - rowgroup [ref=f46e132]:
+                  - row [ref=f46e133]:
+                    - columnheader "节点" [ref=f46e134]
+                    - columnheader "配置" [ref=f46e135]
+                - rowgroup [ref=f46e136]:
+                  - row [ref=f46e137]:
+                    - cell "CPU" [ref=f46e138]
+                    - cell "2 x Intel® Xeon® E5-2620 v2 @ 2.10GHz /15M Cache 6-Core 12-Thread" [ref=f46e139]
+                  - row [ref=f46e140]:
+                    - cell "Memory" [ref=f46e141]
+                    - cell "64 GB" [ref=f46e142]
+                  - row [ref=f46e143]:
+                    - cell "Disk" [ref=f46e144]
+                    - cell "sas controller 6TB raid0" [ref=f46e145]
+                  - row [ref=f46e146]:
+                    - cell "Network" [ref=f46e147]
+                    - cell "1 Gb/s" [ref=f46e148]
+              - paragraph [ref=f46e149]: （3）输出文件格式 选手需要将查询结果保存在csv格式的文件中，每一行代表一条查询记录。在每一行查询记录中，采用英文逗号作为列分隔符。
+              - paragraph [ref=f46e150]: 提醒：在基于LiveJournal数据集的多路Join查询任务中，选手需要提供一个额外的参数output_all_enabled控制是否需要输出所有满足查询条件的结果。如果output_all_enabled为0，则输出文件只包含满足查询条件的结果总数；如果output_all_enabled为1，则需要按照输出文件格式输出所有的查询结果。
+              - paragraph [ref=f46e151]: （4）程序运行方式 每个参赛组提交的程序jar包将会以如下格式的命令运行、进行评测（请严格按照题目要求的环境来编写和测试程序，另外不要将Spark集群的MasterURI、输入输出路径、jar包路径等参数写死在程序里！）。
+              - code [ref=f46e153]: "${SPARK_HOME/bin}/spark-submit \\ --master <test spark cluster master uri> \\ --class MJ.Main\\ --executor.memory XX\\ --driver.memory XX\\ <your jar file path> $query_task_id$\\ hdfs://<输入文件夹路径> \\ hdfs://<结果输出文件（夹）路径> \\ hdfs://<临时工作目录路径>"
+              - paragraph [ref=f46e154]: 请选手按照上述运行方式要求进行程序设计。
+              - paragraph [ref=f46e155]: 其中主类名已设置好，如选手想选用其他名称，务必另外添加文件说明需要运行的主类名。
+              - paragraph [ref=f46e156]: 选手的程序请正确处理4个命令行参数，第一个参数为查询任务的ID，例如第一个数据集下第一个查询任务的ID为 “Q1_1”，后面查询任务的ID依次类推。输入输出文件的存储位置将由剩下的三个命令行参数指定。另外，在基于LiveJournal数据集的多路Join查询任务中，选手们需要提供额外的output_all_enabled参数控制是否需要输出所有满足查询条件的结果。如果output_all_enabled为0，则输出文件只包含满足查询条件的结果总数；如果output_all_enabled为1，则需要按照输出文件格式输出所有的查询结果。
+              - paragraph [ref=f46e157]:
+                - text: 请选手注意，所有参数中出现的文件路径均是以“hdfs://xxxx/yyyy/zzzz”的形式表示的HDFS路径。
+                - strong [ref=f46e158]: 所有输入输出文件都要保存在HDFS上
+                - text: 。
+              - paragraph [ref=f46e159]: 选手在输出函数依赖结果时，既可以将输出结果写入单个文本文件，也可以将输出结果写到一个文件夹内，文件夹中存放若干以“part-xxx”格式命名的文本文件，在评测时评测系统会自动将“part-xxx”格式命名的文件识别成输出结果进行评测。输出文件/文件夹路径由“hdfs://<结果输出文件（夹）路径>”命令行参数指定。程序运行开始之前，这个路径并不存在，请选手自行创建。
+              - paragraph [ref=f46e160]: 在评测时，评测系统会为选手提供一个临时的HDFS工作目录，该目录路径由命令行参数“hdfs://<临时工作目录路径>”给出。选手的程序可以假设该文件夹路径已经存在，而且在最开始时是一个空文件夹。选手的程序可以在该文件夹内读写任意的文件。该文件夹主要供选手保存、处理中间结果。
+              - paragraph [ref=f46e161]: 禁止对输入数据集文件所在的文件夹进行写入操作。禁止读取、写入命令行参数指定的HDFS路径之外的其他HDFS文件。如果读写命令行参数中未出现的文件路径、写入输入数据集所在的文件夹、自行读写本地文件系统的文件，将可能导致程序异常退出，异常退出的程序将没有分数。
+              - heading "附录" [level=4] [ref=f46e162]
+              - paragraph [ref=f46e163]: 图2为TCP DS Query72、Query25分别对应的SQL语句。
+              - paragraph [ref=f46e164]:
+                - img "15389926461.png" [ref=f46e165]
+              - paragraph [ref=f46e166]:
+                - img "image.png" [ref=f46e167]
+          - text: 
+    - text:  
+  - contentinfo [ref=f46e168]:
+    - generic [ref=f46e169]:
+      - generic [ref=f46e170]:
+        - generic [ref=f46e171]:
+          - generic [ref=f46e172]: 产品与服务
+          - link "案例学习" [ref=f46e174] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f46e176] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f46e178] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f46e180] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f46e181]:
+          - generic [ref=f46e182]: 关于我们
+          - link "关于DF" [ref=f46e184] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f46e186] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f46e188] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f46e190] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f46e191]:
+          - generic [ref=f46e192]: 商务合作
+          - generic [ref=f46e193]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f46e195] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f46e196]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f46e197]: 办赛咨询微信
+        - generic [ref=f46e200]: 官方公众号
+        - generic [ref=f46e203]: 选手交流群
+        - generic [ref=f46e206]:
+          - link "我要办赛" [ref=f46e207] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f46e209] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f46e211]:
+        - generic [ref=f46e212]: 合作伙伴
+        - list [ref=f46e213]:
+          - listitem [ref=f46e214]:
+            - generic [ref=f46e215]: 中国计算机学会
+            - generic [ref=f46e216]: OPPO
+          - listitem [ref=f46e217]:
+            - generic [ref=f46e218]: 北京市经信局
+            - generic [ref=f46e219]: 华为
+          - listitem [ref=f46e220]:
+            - generic [ref=f46e221]: 国家电投
+            - generic [ref=f46e222]: 蚂蚁金服
+          - listitem [ref=f46e223]:
+            - generic [ref=f46e224]: 国家电网
+            - generic [ref=f46e225]: 腾讯
+          - listitem [ref=f46e226]:
+            - generic [ref=f46e227]: 中国气象局
+            - generic [ref=f46e228]: 京东
+          - listitem [ref=f46e229]:
+            - generic [ref=f46e230]: 航天科工集团
+            - generic [ref=f46e231]: 平安产险
+          - listitem [ref=f46e232]:
+            - generic [ref=f46e233]: 鹏城实验室
+            - generic [ref=f46e234]: 清华大学
+          - listitem [ref=f46e235]:
+            - generic [ref=f46e236]: 兴业银行
+            - generic [ref=f46e237]: 中国人民大学
+          - listitem [ref=f46e238]:
+            - generic [ref=f46e239]: 建设银行
+            - generic [ref=f46e240]: 北京科技大学
+          - listitem [ref=f46e241]:
+            - generic [ref=f46e242]: 中原银行
+            - generic [ref=f46e243]: 闽江学院
+      - generic [ref=f46e244]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f46e245] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f46e246] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f46e248]:
+    - listitem [ref=f46e249] [cursor=pointer]:
+      - generic [ref=f46e251]:
+        - generic [ref=f46e252]: 
+        - generic [ref=f46e253]: 关注我们
+    - listitem [ref=f46e254] [cursor=pointer]:
+      - generic [ref=f46e256]:
+        - generic [ref=f46e257]: 
+        - generic [ref=f46e258]: 联系我们
+    - listitem [ref=f46e259] [cursor=pointer]:
+      - link " 意见反馈" [ref=f46e260]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f46e261]: 
+        - generic [ref=f46e262]: 意见反馈
+    - listitem: 

@@ -1,0 +1,386 @@
+- generic [ref=f13e4]:
+  - banner [ref=f13e6]:
+    - navigation [ref=f13e7]:
+      - generic [ref=f13e8]:
+        - link [ref=f13e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f13e12]:
+            - listitem [ref=f13e13]:
+              - link "首页" [ref=f13e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f13e15]:
+              - link "竞赛" [ref=f13e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f13e17]:
+              - link "实训" [ref=f13e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f13e19]:
+              - link "社区" [ref=f13e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f13e21]:
+              - link "数据集" [ref=f13e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f13e23]:
+              - link "活动" [ref=f13e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f13e25]
+            - listitem [ref=f13e27]:
+              - link "我要办赛" [ref=f13e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f13e29]:
+            - listitem [ref=f13e31] [cursor=pointer]: 中文
+            - listitem [ref=f13e33] [cursor=pointer]: 工作台
+            - listitem [ref=f13e34]:
+              - button "登录" [ref=f13e35] [cursor=pointer]
+              - button "注册" [ref=f13e36] [cursor=pointer]
+  - generic [ref=f13e38]:
+    - generic [ref=f13e39]:
+      - generic [ref=f13e41]:
+        - generic [ref=f13e42]:
+          - generic [ref=f13e43]: 大奖赛
+          - generic [ref=f13e46]:
+            - heading "文心一言插件设计与开发" [level=2] [ref=f13e48]
+            - generic [ref=f13e49]: 中国计算机学会 & 文心一言
+            - generic [ref=f13e56]:
+              - paragraph [ref=f13e58]:
+                - generic [ref=f13e59] [cursor=pointer]: 智能算法
+                - generic [ref=f13e60] [cursor=pointer]: 大语言模型
+                - generic [ref=f13e61] [cursor=pointer]: 人工智能
+                - generic [ref=f13e62] [cursor=pointer]: 互联网
+              - generic [ref=f13e63]:
+                - strong [ref=f13e64]: 队伍 / 人数
+                - generic [ref=f13e65]: 282 / 383
+              - generic [ref=f13e66]:
+                - strong [ref=f13e67]: 奖金
+                - generic [ref=f13e68]: ￥100,000
+        - generic [ref=f13e78]:
+          - generic:
+            - generic [ref=f13e80] [cursor=pointer]: 开赛
+            - generic [ref=f13e81] [cursor=pointer]: 初赛 2023.09.25 ~ 2023.11.27
+            - generic [ref=f13e83] [cursor=pointer]: 决赛 2023.12.15 ~ 2023.12.25
+            - generic [ref=f13e85] [cursor=pointer]: A 榜
+            - generic [ref=f13e87] [cursor=pointer]: B 榜
+            - generic [ref=f13e89] [cursor=pointer]: 结束
+      - generic [ref=f13e92]:
+        - generic [ref=f13e94]:
+          - generic [ref=f13e95]: 不可报名
+          - menubar [ref=f13e96]:
+            - menuitem "赛制规则" [ref=f13e97] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f13e98] [cursor=pointer]
+            - menuitem "排行榜" [ref=f13e99] [cursor=pointer]
+            - menuitem "常见问题" [ref=f13e100] [cursor=pointer]
+            - menuitem "邀请有礼" [ref=f13e101] [cursor=pointer]
+        - generic [ref=f13e105]:
+          - list [ref=f13e108]:
+            - listitem "大赛介绍" [ref=f13e109]:
+              - link "大赛介绍" [ref=f13e110] [cursor=pointer]:
+                - /url: "#_0"
+            - listitem "赛题介绍" [ref=f13e111]:
+              - link "赛题介绍" [ref=f13e112] [cursor=pointer]:
+                - /url: "#_10"
+            - listitem "赛题合作" [ref=f13e113]:
+              - link "赛题合作" [ref=f13e114] [cursor=pointer]:
+                - /url: "#_23"
+            - listitem "赛程规划" [ref=f13e115]:
+              - link "赛程规划" [ref=f13e116] [cursor=pointer]:
+                - /url: "#_29"
+            - listitem "奖项设置" [ref=f13e117]:
+              - link "奖项设置" [ref=f13e118] [cursor=pointer]:
+                - /url: "#_47"
+            - listitem "交流社群" [ref=f13e119]:
+              - link "交流社群" [ref=f13e120] [cursor=pointer]:
+                - /url: "#_70"
+            - listitem "参赛规则" [ref=f13e121]:
+              - link "参赛规则" [ref=f13e122] [cursor=pointer]:
+                - /url: "#_73"
+            - listitem "组织结构" [ref=f13e123]:
+              - link "组织结构" [ref=f13e124] [cursor=pointer]:
+                - /url: "#_108"
+          - generic [ref=f13e127]:
+            - heading "大赛介绍" [level=3] [ref=f13e128]
+            - paragraph [ref=f13e129]: CCF大数据与计算智能大赛（CCF Big Data & Computing Intelligence Contest，简称CCF BDCI）由中国计算机学会于2013年创办，是大数据与人工智能领域的算法、应用和系统大型挑战赛事。大赛面向重点行业和应用领域征集需求，以前沿技术与行业应用问题为导向，以促进行业发展及产业升级为目标，以众智、众包的方式，汇聚海内外产学研用多方智慧，为社会发现和培养了大量高质量数据人才。
+            - paragraph [ref=f13e130]: 大赛迄今已成功举办十届，累计吸引全球25个国家，1500余所高校、1800余家企事业单位及80余所科研机构的18万余人参与，已成为中国大数据与人工智能领域影响力最广、参赛规模最大、成熟度最高的综合赛事之一。
+            - paragraph [ref=f13e131]: 2023年，我们将迎来第十一届CCF BDCI，十余年砥砺革新，持续探索数据价值新优势，构筑良性数据生态氛围，CCF BDCI将进一步扩大影响力，关注数字经济技术发展与人才培养，助力推动我国大数据技术及产业生态发展。
+            - paragraph [ref=f13e132]:
+              - text: 本赛题为大赛赛题之一，查看全部赛题可点击进入
+              - strong [ref=f13e133]:
+                - link "2023 CCF大数据与计算智能大赛（CCF BDCI）" [ref=f13e134] [cursor=pointer]:
+                  - /url: https://www.datafountain.cn/special/BDCI2023?preview=true
+              - text: 官网。
+            - heading "赛题介绍" [level=3] [ref=f13e135]
+            - paragraph [ref=f13e136]:
+              - strong [ref=f13e137]: • 赛题背景
+            - paragraph [ref=f13e138]: 大规模语言模型相继发布，生成式人工智能技术及产品的快速迭代重塑着千行百业，带动了人工智能产业的快速发展。文心一言插件机制作为一种新的大模型应用形态，旨在拓展大模型能力边界，更适应场景需要。自文心一言开启插件能力邀测以来，为广大开发者提供了日益完善的平台服务与开发支持，帮助开发者基于文心大模型打造自己的应用。
+            - paragraph [ref=f13e139]:
+              - strong [ref=f13e140]: • 赛题任务
+            - paragraph [ref=f13e141]:
+              - text: 本次开发赛的参赛作品应为具有适用场景和对应功能的原创性文心一言插件，期望参赛队伍以文心一言平台的插件机制为基础，设计和开发具有实际使用场景的创新应用。本次开发赛将聚焦
+              - strong [ref=f13e142]: 信息或数据增强、多模态能力或服务增强
+              - text: 两个插件设计方向，鼓励参赛队伍基于自身对用户需求和痛点的洞察，通过插件设计来扩展大模型的能力边界，补齐大语言模型对于
+              - strong [ref=f13e143]:
+                - text: 专业领域信息（如法律、医疗）、实时数据（如新闻、股票）、以及多模态技术（如图像和音视频的理解生成）
+                - strong [ref=f13e144]: 的短板。作品范围包括但不限于
+                - text: 新闻资讯、教育学术、办公效率、学习效率、社会公益、游戏娱乐、专业知识问答
+              - text: 等。参赛作品必须遵循文心一言插件的
+              - link "开发指南" [ref=f13e145] [cursor=pointer]:
+                - /url: https://yiyan.baidu.com/developer/doc
+              - text: 、开发标准等相关协议及规定，并且能够在文心一言平台上正常运行。
+            - paragraph [ref=f13e146]:
+              - img "文心1.png" [ref=f13e147]
+            - heading "赛题合作" [level=3] [ref=f13e148]
+            - paragraph [ref=f13e149]:
+              - strong [ref=f13e150]: • 北京百度网讯科技有限公司
+            - paragraph [ref=f13e151]: 文心一言是由北京百度网讯科技有限公司依托文心大模型的技术推出的生成类人工智能问答类技术服务。文心一言开放的插件机制能够帮助文心一言获取实时资讯、专业知识、或使用第三方服务或工具，实现更强大的功能体验。
+            - heading "赛程规划" [level=3] [ref=f13e152]
+            - paragraph [ref=f13e153]: 该赛题采用初赛、决赛的“二级赛制”，具体赛程安排如下：
+            - blockquote [ref=f13e154]:
+              - paragraph [ref=f13e155]:
+                - strong [ref=f13e156]: 2023/09/25-11/27，初赛阶段
+                - text: ▪ 2023/09/25（12:00），发布大赛赛题，选手可登录大赛官网报名； ▪ 2023/11/26（12:00），截止报名组队； ▪ 2023/11/27（24:00），截止初赛作品提交，以参赛团队最后一次提交的资料为准进行作品评审； ▪ 2023/11/28-12/06，初赛作品评审，TOP10团队入围决赛；
+            - blockquote [ref=f13e157]:
+              - paragraph [ref=f13e158]:
+                - strong [ref=f13e159]: 12月中下旬，决赛阶段
+                - text: ▪ 大赛决赛评审、总决赛评审、颁奖典礼（详情请关注后续通知）
+            - paragraph [ref=f13e160]:
+              - text: 备注：
+              - strong [ref=f13e162]: 组队及作品提交请在PC端进行操作；
+              - text: 以上赛程安排均为北京时间计算，赛程时间根据实际情况有调整的可能。
+            - heading "奖项设置" [level=3] [ref=f13e163]
+            - paragraph [ref=f13e164]:
+              - strong [ref=f13e165]: • 赛题奖项
+            - table [ref=f13e166]:
+              - rowgroup [ref=f13e167]:
+                - row [ref=f13e168]:
+                  - columnheader "奖项" [ref=f13e169]
+                  - columnheader "数量" [ref=f13e170]
+                  - columnheader "奖金（税前）" [ref=f13e171]
+                  - columnheader "证书/奖杯" [ref=f13e172]
+              - rowgroup [ref=f13e173]:
+                - row [ref=f13e174]:
+                  - cell "一等奖" [ref=f13e175]
+                  - cell "本赛题2支团队" [ref=f13e176]
+                  - cell "人民币20,000元" [ref=f13e177]
+                  - cell "由CCF颁发的权威证书 & 大赛荣誉奖杯" [ref=f13e178]
+                - row [ref=f13e179]:
+                  - cell "二等奖" [ref=f13e180]
+                  - cell "本赛题4支团队" [ref=f13e181]
+                  - cell "人民币10,000元/获奖队伍" [ref=f13e182]
+                  - cell "由CCF颁发的权威证书 & 大赛荣誉奖杯" [ref=f13e183]
+                - row [ref=f13e184]:
+                  - cell "三等奖" [ref=f13e185]
+                  - cell "本赛题4支团队" [ref=f13e186]
+                  - cell "人民币5,000元/获奖队伍" [ref=f13e187]
+                  - cell "由CCF颁发的权威证书 & 大赛荣誉奖杯" [ref=f13e188]
+            - paragraph [ref=f13e189]: ▪ 比赛中获得有效成绩的参赛者，比赛结束后可获得电子证书。
+            - paragraph [ref=f13e190]:
+              - strong [ref=f13e191]: • 赛事奖项
+            - table [ref=f13e192]:
+              - rowgroup [ref=f13e193]:
+                - row [ref=f13e194]:
+                  - columnheader "奖项" [ref=f13e195]
+                  - columnheader "详情" [ref=f13e196]
+                  - columnheader "说明" [ref=f13e197]
+              - rowgroup [ref=f13e198]:
+                - row [ref=f13e199]:
+                  - cell "CCF BDCI综合奖项" [ref=f13e200]
+                  - cell "综合特等奖1支（奖金人民币30,000元 & 由CCF颁发的权威证书） 最佳算法能力奖1支（奖金人民币10,000元 & 由CCF颁发的权威证书） 最佳商业价值奖1支（奖金人民币10,000元 & 由CCF颁发的权威证书） 最佳创新探索奖1支（奖金人民币10,000元 & 由CCF颁发的权威证书）" [ref=f13e201]: 综合特等奖1支（奖金人民币30,000元 & 由CCF颁发的权威证书）最佳算法能力奖1支（奖金人民币10,000元 & 由CCF颁发的权威证书）最佳商业价值奖1支（奖金人民币10,000元 & 由CCF颁发的权威证书）最佳创新探索奖1支（奖金人民币10,000元 & 由CCF颁发的权威证书）
+                  - cell "本赛题一等奖获奖团队 可参与该奖项的评审" [ref=f13e202]: 本赛题一等奖获奖团队可参与该奖项的评审
+                - row [ref=f13e203]:
+                  - cell "CCF BDCI优秀指导老师" [ref=f13e204]
+                  - cell "CCF BDCI优秀指导老师奖（由CCF颁发的权威证书）" [ref=f13e205]
+                  - cell "本赛题一等奖获奖团队 指导老师可获得该奖项" [ref=f13e206]: 本赛题一等奖获奖团队指导老师可获得该奖项
+                - row [ref=f13e207]:
+                  - cell "参赛特别奖" [ref=f13e208]
+                  - cell "参赛过程中将根据参赛团队周榜、邀请等活动可获得特别奖项。" [ref=f13e209]
+                  - cell / [ref=f13e210]
+                - row [ref=f13e211]:
+                  - cell "落地与孵化机会" [ref=f13e212]
+                  - cell "创业孵化：优秀团队可获得由政府、投资机构投提供的融资、孵化支持； 落地应用：优秀团队可获得由大赛各合作单位提供的项目成果应用、试点机会。" [ref=f13e213]: 创业孵化：优秀团队可获得由政府、投资机构投提供的融资、孵化支持；落地应用：优秀团队可获得由大赛各合作单位提供的项目成果应用、试点机会。
+                  - cell / [ref=f13e214]
+                - row [ref=f13e215]:
+                  - cell "特别贡献奖" [ref=f13e216]
+                  - cell "在大赛组织工作中做出突出贡献的个人或单位可获得。" [ref=f13e217]
+                  - cell / [ref=f13e218]
+                - row [ref=f13e219]:
+                  - cell "优秀合作伙伴奖" [ref=f13e220]
+                  - cell "对大赛组织做出重要支持的合作单位可获得。" [ref=f13e221]
+                  - cell / [ref=f13e222]
+            - heading "交流社群" [level=3] [ref=f13e223]
+            - paragraph [ref=f13e224]:
+              - img "文心社群组合.png" [ref=f13e225]
+            - heading "参赛规则" [level=3] [ref=f13e226]
+            - paragraph [ref=f13e227]:
+              - strong [ref=f13e229]: 报名组队
+            - blockquote [ref=f13e230]:
+              - paragraph [ref=f13e231]:
+                - strong [ref=f13e232]: 参赛人群
+                - text: ：大赛面向全球征集参赛团队，不限年龄、国籍，高校、科研院所、企业从业人员等均可登录官网报名参赛；
+                - strong [ref=f13e233]: 报名要求
+                - text: ：参赛选手可报名不同赛道多个赛题，但在同一赛题中仅能报名参加一支团队。报名时所有团队成员需提供个人基本信息，并进行实名认证；参赛选手应当保证身份信息的真实性。大赛组委会承诺其中涉及个人隐私的内容予以保密；
+                - strong [ref=f13e234]: 组队要求
+                - text: ：所有报名参加同一赛题的参赛者，可进行组队操作。所有参赛选手应在截止日期前自行完成组队，每队1-5人，不可重复组队。并以团队身份提交各阶段的作品材料，一旦进入团队，不可退出队伍。为保证每支参赛团队享有相对平等的提交机会，各赛题组队需满足组队成员在赛题中的提交总次数≤开赛天数*赛题每天提交次数；
+                - strong [ref=f13e235]: 队长责任制
+                - text: ：各团队队长作为团队的负责人，需自行进行团队内部分工和协调，并承担与大赛组委会对接沟通（包括但不限于晋级入围、团队信息收集、作品审核、线下活动、奖金发放等）的责任；
+                - strong [ref=f13e236]: 回避原则
+                - text: ：大赛出题的人员及所在部门人员禁止参与所出具的赛题（可参与其他赛题），直接参与大赛策划、组织、技术服务的工作人员等相关人士禁止参赛，禁止委托他人参赛或违规指导参赛团队。
+            - paragraph [ref=f13e237]:
+              - strong [ref=f13e239]: 作品要求
+            - blockquote [ref=f13e240]:
+              - paragraph [ref=f13e241]:
+                - strong [ref=f13e242]: 作品原创
+                - text: ：参赛作品必须保证原创性，不违反任何中华人民共和国有关法律法规，不侵犯任何第三方知识产权或其他权利，一经发现或经权利人提出并查证，大赛组委会将取消其比赛资格和成绩并进行严肃处理；
+                - strong [ref=f13e243]: 作品知识产权
+                - text: ：参赛作品（包含但不限于算法、模型、方案等）知识产权归出题单位、参赛者、官方竞赛平台三方共享，大赛组织单位拥有对参赛作品组织投资对接和产品孵化服务的优先权利；大赛组织方及竞赛平台均有权利将参赛作品、比赛信息、参赛团队信息用于宣传品、相关出版物、制定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目；
+                - strong [ref=f13e244]: 竞赛数据说明
+                - text: ：组委会授权参赛人员使用提供的数据进行指定比赛的模型训练工作，参赛人员不得将数据用于任何商业用途。若做科研使用，请注明数据来源于相关数据提供单位；
+                - strong [ref=f13e245]: 作品合规性
+                - text: ：参赛团队需保证提交作品的合规性，若出现下列或其他重大违规的情况，经大赛组委会合议后，取消参赛团队的参赛资格和成绩，获奖团队名单依次顺延。重大违规情况如下：1）使用小号、串通、剽窃他人代码等涉嫌违规、作弊行为；2）不经允许使用外部数据；3）团队提交的材料内容不完整，或提交任何虚假信息；4）参赛团队无法就作品疑议进行足够信服的解释说明；5）提交的作品包含不健康、淫秽、色情或诽谤任何第三方的内容等其他重大违规行为。
+            - paragraph [ref=f13e246]:
+              - strong [ref=f13e248]: 评审规则
+            - blockquote [ref=f13e249]:
+              - paragraph [ref=f13e250]:
+                - strong [ref=f13e251]: 评审条件
+                - text: ：所有符合资格的参赛团队在初赛截止日期前所提交的作品均会纳入评审。大赛组委会不对任何因电脑、互联网、移动网络故障而造成的参赛作品损坏、缺失、提交延时等后果承担责任；
+                - strong [ref=f13e252]: 公平竞技
+                - text: ：参赛团队禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩与排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，一经发现将取消比赛成绩并严肃处理；
+                - strong [ref=f13e253]: 评审方向
+                - text: ：大赛组委会将组织评审专家对作品进行评审，包括但不限于作品的成熟度、先进性、创新性、实用性、普适性、社会效益、商业价值等因素；
+                - strong [ref=f13e254]: 作品复现及验证
+                - text: ：参赛选手需要配合大赛组委会对比赛作品的有效性与真实性进行验证，同时自行检查提交作品的正确性，确认无误后再进行提交，大赛组委会不负责对比赛作品进行更改和调整；
+                - strong [ref=f13e255]: 评审结果确认
+                - text: ：大赛专家委员会对作品的评审结果一旦给出则为最终结果，不另对评审结果给出反馈意见。
+            - paragraph [ref=f13e256]:
+              - strong [ref=f13e258]: 通知和获奖
+            - blockquote [ref=f13e259]:
+              - paragraph [ref=f13e260]:
+                - strong [ref=f13e261]: 选手通知
+                - text: ：大赛组委会将通过参赛团队预留的联系方式邀请参赛团队参与大赛各项活动，若参赛团队在相关通知发出后3日内未答复，则视为自动放弃相应机会，主办方有权顺位递补其他参赛团队；
+                - strong [ref=f13e262]: 奖金纳税
+                - text: ：所有获奖的参赛团队将得到相应比赛奖金（奖金以人民币计算）或配套基金，奖金个人所得税或其他形式税费将由获奖者承担，由大赛组委会代缴；
+                - strong [ref=f13e263]: 奖金分配
+                - text: ：获奖团队的奖金统一发放给团队队长，团队队长应自行负责在其成员之间分配和分发奖金与奖品，主办方对此将不承担任何责任。
+            - paragraph [ref=f13e264]:
+              - strong [ref=f13e266]: 组织方权利
+            - blockquote [ref=f13e267]:
+              - paragraph [ref=f13e268]: 大赛组委会保留拒绝某人、某团队参赛或提交作品的权利； 大赛组委会拥有对比赛违规、作弊行为的判定权利和处置权利，对影响比赛组织及比赛公平性的参赛团队，大赛组委会保留收回或拒绝授予其奖项、奖金的权利； 若因故出现数据更新、评审代码更新、作弊检查等原因，大赛组委会有权对参赛结果进行重新测评并更新排行榜； 大赛组委会保留修改比赛各环节时间，包括但不限于作品提交截止日期、线上线下活动日期以及路演、颁奖典礼日期的权利； 大赛组委会保留调整比赛各阶段入围团队数量的权利，调整奖项设置及奖金数额的权利，收回或拒绝授予某个特定参赛团队奖项、奖金的权利； 大赛组委会保留对比赛规则进行调整修改的权利，大赛主办方拥有对大赛的最终解释权。
+            - heading "组织结构" [level=3] [ref=f13e269]
+            - paragraph [ref=f13e270]:
+              - strong [ref=f13e271]: • 指导单位
+              - text: 广州市人民政府
+            - paragraph [ref=f13e272]:
+              - strong [ref=f13e273]: • 主办单位
+              - text: 中国计算机学会
+            - paragraph [ref=f13e274]:
+              - strong [ref=f13e275]: • 承办单位
+              - text: CCF大数据专家委员会、CCF自然语言处理专业委员会、CCF高性能计算专业委员会、CCF计算机安全专业委员会、CCF计算机应用专业委员会、CCF人工智能与模式识别专业委员会、CCF软件工程专业委员会、广州市科学技术局、广州市黄埔区人民政府、广州无线电集团有限公司、科学城（广州）信息科技集团有限公司、易班网、LandInn兰亭、DataFountain数联众创
+            - paragraph [ref=f13e276]:
+              - strong [ref=f13e277]: • 战略合作
+              - text: 广州数据集团有限公司
+            - paragraph [ref=f13e278]:
+              - strong [ref=f13e279]: • 专题赛合作
+              - text: 360集团
+            - paragraph [ref=f13e280]:
+              - strong [ref=f13e281]: • 金牌赛题合作
+              - text: 京东、蚂蚁技术研究院、智谱清言、百度文心一言、联通数科
+            - paragraph [ref=f13e282]:
+              - strong [ref=f13e283]: • 银牌赛题合作
+              - text: 百度Apollo、算能
+            - paragraph [ref=f13e284]:
+              - strong [ref=f13e285]: • 官方竞赛平台
+              - text: DataFountain数联众创、LandInn兰亭
+            - paragraph [ref=f13e286]:
+              - strong [ref=f13e287]: • 生态合作伙伴
+              - text: 深圳数据交易所、Datawhale、aifuture、赛氪
+    - text:   
+  - contentinfo [ref=f13e288]:
+    - generic [ref=f13e289]:
+      - generic [ref=f13e290]:
+        - generic [ref=f13e291]:
+          - generic [ref=f13e292]: 产品与服务
+          - link "案例学习" [ref=f13e294] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f13e296] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f13e298] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f13e300] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f13e301]:
+          - generic [ref=f13e302]: 关于我们
+          - link "关于DF" [ref=f13e304] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f13e306] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f13e308] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f13e310] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f13e311]:
+          - generic [ref=f13e312]: 商务合作
+          - generic [ref=f13e313]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f13e315] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f13e316]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f13e317]: 办赛咨询微信
+        - generic [ref=f13e320]: 官方公众号
+        - generic [ref=f13e323]: 选手交流群
+        - generic [ref=f13e326]:
+          - link "我要办赛" [ref=f13e327] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f13e329] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f13e331]:
+        - generic [ref=f13e332]: 合作伙伴
+        - list [ref=f13e333]:
+          - listitem [ref=f13e334]:
+            - generic [ref=f13e335]: 中国计算机学会
+            - generic [ref=f13e336]: OPPO
+          - listitem [ref=f13e337]:
+            - generic [ref=f13e338]: 北京市经信局
+            - generic [ref=f13e339]: 华为
+          - listitem [ref=f13e340]:
+            - generic [ref=f13e341]: 国家电投
+            - generic [ref=f13e342]: 蚂蚁金服
+          - listitem [ref=f13e343]:
+            - generic [ref=f13e344]: 国家电网
+            - generic [ref=f13e345]: 腾讯
+          - listitem [ref=f13e346]:
+            - generic [ref=f13e347]: 中国气象局
+            - generic [ref=f13e348]: 京东
+          - listitem [ref=f13e349]:
+            - generic [ref=f13e350]: 航天科工集团
+            - generic [ref=f13e351]: 平安产险
+          - listitem [ref=f13e352]:
+            - generic [ref=f13e353]: 鹏城实验室
+            - generic [ref=f13e354]: 清华大学
+          - listitem [ref=f13e355]:
+            - generic [ref=f13e356]: 兴业银行
+            - generic [ref=f13e357]: 中国人民大学
+          - listitem [ref=f13e358]:
+            - generic [ref=f13e359]: 建设银行
+            - generic [ref=f13e360]: 北京科技大学
+          - listitem [ref=f13e361]:
+            - generic [ref=f13e362]: 中原银行
+            - generic [ref=f13e363]: 闽江学院
+      - generic [ref=f13e364]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f13e365] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f13e366] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f13e368]:
+    - listitem [ref=f13e369] [cursor=pointer]:
+      - generic [ref=f13e371]:
+        - generic [ref=f13e372]: 
+        - generic [ref=f13e373]: 关注我们
+    - listitem [ref=f13e374] [cursor=pointer]:
+      - generic [ref=f13e376]:
+        - generic [ref=f13e377]: 
+        - generic [ref=f13e378]: 联系我们
+    - listitem [ref=f13e379] [cursor=pointer]:
+      - link " 意见反馈" [ref=f13e380]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f13e381]: 
+        - generic [ref=f13e382]: 意见反馈
+    - listitem: 

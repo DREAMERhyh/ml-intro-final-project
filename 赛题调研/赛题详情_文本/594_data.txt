@@ -1,0 +1,136 @@
+javascript:;
+基于人工智能的漏洞数据分类
+中国计算机学会 & 大数据协同安全技术国家工程研究中心 & 中国科学院信息工程研究所 & 360未来安全研究院工业互联网实验室
+关系抽取
+文本分类
+大数据
+互联网
+队伍 / 人数
+411 / 436
+￥80,000
+初赛 2022.08.20 ~ 2022.11.30
+A 榜
+B 榜
+赛制规则
+数据与评测
+排行榜
+交流讨论
+邀请有礼
+"#_0"
+数据特征
+"#_39"
+"#_78"
+"#_92"
+限制规则
+"#_97"
+2022/08/26 22:51:27 赛题数据
+（报名后可下载数据）
+"training_dataset - MD5: 56E013FBFAA443998F74036720C52556"
+2022/08/26 22:51:58 赛题数据
+（报名后可下载数据）
+"test_dataset_A - MD5: 5E3CACC11F92CB4A4EC6AA390D7AA82F"
+2022/10/14 22:17:08 赛题数据
+（报名后可下载数据）
+"test_dataset_B - MD5: 0B289CBDE71E2F4C693A091A29FE6A18"
+2022/09/19 13:52:19 提交样例
+（报名后可下载数据）
+"submit_example - MD5: 7A1847BFB7CB8DE15D8EEDD5FF8A097D"
+2022/10/14 22:17:59 提交样例
+（报名后可下载数据）
+"submit_example_B - MD5: 89B414BE5BE40331324E2E2079FA47DD"
+网络节点漏洞信息建模规则
+对给定漏洞数据依照下述给定的详细规则进行分类。
+模式化语句
+"VULN（CVE-number、Privilege-Required、Attack-Vector、Impact） 参数说明： 我们需要把漏洞的描述信息，标注出以下几个标签： ● CVE-Number ： 即漏洞库中的漏洞cve编号，用来对漏洞详细信息进行收录、管理与识别等。 ● Privilege-Required ：即漏洞利用所需的攻击者权限；攻击者只有先获取到利用该漏洞的前提权限，才能对该节点发动原子攻击，权限等级的枚举为：{admin/root、Nonprivileged、access、unknown}, admin/root表明攻击者获取到了最高权限，为单一标签；Nonprivileged表明攻击者可以以普通权限（非特权）的身份操作主机，access表明仅拥有节点的访问权限（网络可达）；unknown为从描述中获取不到该标签对应的内容，即根据描述得不到需要的权限信息。 ● Attack-Vector ：攻击向量（介质）；攻击者是通过某种介质来利用该漏洞的，向量的枚举为{remote、Non-remote },remote表示可通过远程方式完成攻击，Non-remote表示不能通过远程的方式来完成攻击（即需要通过本地物理接触（cvss中的physical））。 ● Impact ：漏洞利用的结果（完成漏洞利用获取到的权限），可分为三级，分别为（Impact-level1、Impact-level2、Impact-level3），Impact-level1的枚举为{ Privilege-Gained(RCE)、Information-disclosure、DoS、access、other}, Privilege-Gained(RCE)在Impact-level2下的枚举为{ admin/root、Nonprivileged、unknown}，（information-disclosure）在Impact-level2下的枚举为{local(credit)、other-target(credit)、other}, Impact-level3即local(credit)细化枚举为{user/root、Nonprivileged、unknown}、other-target(credit)枚举为{user/root、Nonprivileged、unknown}； Privilege-Gained(RCE)表示可获取到的权限：admin/root表示该漏洞利用可获取到该原子的最高权限，注意无论是root权限或者admin权限均为标签admin/root；Nonprivileged表示该漏洞利用可获取到该原子的普通非特权权限；unknown即为从描述中获取不到权限的信息，即为不清楚；Information-disclosure表示该漏洞为信息泄漏，而其中local(credit)表示该漏洞可获取到该原子的登录凭证；other-target(credit)表示该漏洞可获取到其他原子的登录凭证，other表示为该漏洞泄漏的是没有登录凭证类的其他信息；DoS表示该漏洞为拒绝服务漏洞；access表示可获取的网络的访问状态，（例如：通过攻击防火墙，只是修改策略，可造成部分本来不能访问的端口服务可正常访问），other即为其他不属于上述的影响。"
+标签分类标准的详细说明
+● Privilege-Required：即漏洞利用所需要的权限，漏洞描述中若存在利用需要登录授权后才能利用，需要普通权限即为Nonprivileged、需要admin或者root权限即为admin/root、若是直接通过网络访问即可利用，则为access；若从描述中不能得该部分的信息即为unknown。 ● Attack-Vector（攻击介质）：即为漏洞描述中的攻击方式，若是通过远程网络攻击即为remote，若是通过非远程方式的话（本地物理接触攻击）即为Non-remote。 ● Impact：Impact（Impact-level1）即为描述中成功利用该漏洞的所产生的影响，根据漏洞类型而异，RCE、代码执行等可获取到权限Privilege-Gained(RCE)，提权漏洞成功利用即可获得最高（root/admin）权限；DoS（denial of service）漏洞即为拒绝服务漏洞；access为可利用漏洞获取到访问权限；other即为不属于以上所列出的影响的其他影响； Impact（Impact-level2）为若Impact（Impact-level1）漏洞类型为Privilege-Gained(RCE)，即为获取到的权限分类，普通权限Nonprivileged、最高权限admin/root以及不清楚unknown；根据描述内容即可确定；若Impact（Impact-level1）漏洞类型为信息泄漏，且能获取到本机的登录凭证，即为local(credit)，若能获取到其他的非本机的凭证，即为other-target(credit)，若描述中未说明是否获取到权限或者没有获取到即为other; Impact（Impact-level3）即为获取到的凭证的权限（一般非特权权限Nonprivileged、最高权限admin/root、unknown）。
+单条漏洞的标签规则所包含的信息
+"以给定的一定量的额外未标注数据中的单条漏洞的标签规则包含的信息条目CVE-2022-0162为例:"
+图片5.jpg
+提取出漏洞编号与描述如下：
+图片6.jpg
+由该条CVE描述中，我们可以进行标签分类：
+标签条目
+CVE-Number
+漏洞的CVE编号
+CVE-2022-0162
+Privilege-Required
+漏洞利用所需要的权限
+access
+Attack-Vector
+攻击介质
+remote
+Impact（Impact-level1）
+漏洞利用的影响
+information-disclosure
+Impact（Impact-level2）
+若Impact-level1为信息泄漏类型漏洞，该标签利用获取到的有效登录凭证
+local(credit)
+Impact（Impact-level3）
+信息泄漏类型漏洞利用凭证登录所获取到的权限
+admin/root（为单一标签）
+参数示意图
+漏洞建模参数示意图：
+3785da1fff6bb69eab11ad95dd4c3f8.jpg
+注：若漏洞描述中存在多个Impact，即Impact存在多值的情况，其顺序依照上述示意图中Impact标签中列举的顺序（Privileged-Gained(RCE)、infomation-disclosure、DoS、access、other），优先采用顺序最靠前的唯一一个。举例：若漏洞描述中的所述的影响为：DoS和Privileged-Gained(RCE)，则其标签为：Privileged-Gained(RCE)；
+数据特征
+数据简介
+1.训练集数据：给定的已标注的数据4499条； 2.A/B榜测试集； A榜1794条；B榜2686条； 3.额外无标注数据6w条 漏洞数据以json格式给出，其中每条cve数据含有description、cve-id，cpe字段等详细信息；
+数据示例
+1.训练集数据（已标注的数据）：
+图片2.jpg
+2.A/B榜测试集：
+图片3.jpg
+3.额外无标注数据：
+图片4.jpg
+训练集
+已标注数据：给定量的已标注好的数据； 额外无标注数据：给定训练集数据样本模版，完整训练集需要参赛选手依照模版对额外无标注数据根据漏洞描述进行分类打标签来制作； 例如：CVE-2022-0162
+图片5.jpg
+由该条CVE描述中，我们可以进行标签分类：
+微信图片_20220830230443.jpg
+测试集
+给定量的测试数据集。
+数据字段解析
+在cve_data_meta标签中的ID字段即为cve-number，cpe_match标签中的cpe23uri字段即为漏洞对应的cpe字段，该字段会存在不唯一的情况，在该赛题场景下，无需对cpe字段进行分类，可忽略。description_data中的value字段是该漏洞的描述字段。
+提交文件的格式
+提交文件如下： 1)训练的模型文件，用于验证模型的真实性，防止参赛选手手工标注；此文件详见复现阶段提交要求。 2)利用模型分类好的excel漏洞数据文档，以便于评分用途。
+注意：选手一定要在提交文件时将标签映射到标准大小写（按照漏洞建模参数示意图中的大小写）
+提交示例
+提交文件的示例Excel文件： Impact按照标签分级为Impact-level1、Impact-level2、Impact-level3；
+图片7.jpg
+参赛队员依据预给出的示例excel文件提交自己的文件，参赛平台对提交的文件对比已分类好的标准数据（答案）进行对比，并给出参赛选手最终的准确率，依据提交的数据分类结果的准确率进行评分。
+限制规则
+模型方法限制
+提倡单模型创新，不建议使用多模型（ensemble）融合策略; 注：为了体现模型的先进性和可用性，我们在最终队伍排序时，将对模型大小和模型推理时间进行考虑，结合准确性和推理速度对选手进行综合打分。
+数据限制
+1)本次比赛给定的数据只能用于模型评测，禁止对外传播，违者必究。 2)本赛题会给定训练集数据、a/b榜测试集数据和一定数量的额外无标注数据，禁止使用除上述三部分数据之外的其他第三方数据，禁止参赛选手手工标注测试集数据，但不限于额外给定的无标注数据。
+深度学习框架限制
+1)限制使用pytorch、tensorflow、paddlepaddle 3种主流框架。
+预训练语言模型
+1)参赛选手所用的预训练语言模型均可公开追溯。
+  
+商务经理 ：张老师
+邮箱 ：contact@datafountain.cn
+mailto:contact@datafountain.cn
+咨询电话：(010) 62381637 / 82249592
+中国计算机学会
+OPPO
+北京市经信局
+国家电投
+蚂蚁金服
+国家电网
+中国气象局
+航天科工集团
+平安产险
+鹏城实验室
+清华大学
+兴业银行
+中国人民大学
+建设银行
+北京科技大学
+中原银行
+闽江学院
+Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+京ICP备2024092277号-3
+京公网安备11010802025622
+ 意见反馈

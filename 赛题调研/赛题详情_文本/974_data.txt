@@ -1,0 +1,106 @@
+javascript:;
+面向金融场景基准测试的TuGraph-DB查询引擎优化
+中国计算机学会 & 蚂蚁技术研究院
+连接分析
+图计算
+大数据
+队伍 / 人数
+702 / 718
+￥50,000
+初赛 2023.09.25 ~ 2023.11.28
+决赛 2023.12.17 ~ 2023.12.31
+A 榜
+B 榜
+赛制规则
+数据与评测
+排行榜
+邀请有礼
+"#_0"
+赛题提示
+"#_6"
+评价标准
+"#_35"
+测试环境
+"#_41"
+测试数据
+"#_48"
+测试说明
+"#_58"
+实现与测试要求
+"#_69"
+提交示例
+"#_73"
+"#_86"
+"#_91"
+2023/11/24 09:57:36 提交样例
+（报名后可下载数据）
+"提交示例 - MD5: ef23cfa96ec45aa59603703eb56a6e92a9ebfe4b"
+FinBench中的⾦融场景的Query对图数据库的设计和优化提出了新的挑战，这些Query的常⻅特征有不定跳查询、不定跳边过滤、timestamp排序等，TuGraph-DB在这些Query的实现上存在⼀定的优化空间，后续可以通过Cypher优化、查询引擎优化（Plan⽣成优化、Plan执⾏优化）、存储层优化等⼿段，不断的提⾼TuGraph在FinBench Transaction Workload上的性能。 TuGraph已经给出了FinBench v0.1.0的参考实现
+。 参赛者需要分析当前TuGraph-DB在FinBench Workload上的性能热点和优化空间，在保证功能正确的前提下对Workload实现、TuGraph-DB查询引擎进⾏优化，达到更⾼的Benchmarking性能结果。
+赛题提示
+在FinBench的Complex Read Query中，除CR8由于当前Cypher语法尚不⽀持该写法TuGraph-DB采取存储过程实现以外，其他Query都是基于Cypher或辅以⾃定义的算法函数来实现。
+"● Complex Read 1：不定跳、不定跳边过滤、timestamp排序 ● Complex Read 2: 不定跳、不定跳边过滤、timestamp排序，与complex read 1相似、⽐complex read 1略复杂 ● Complex Read 4：找⻓度为3的环 ● Complex Read 5：不定跳、不定跳过滤、timestamp排序，与complex read 1相似 ● Complex Read 6：⼆度查询 ● Complex Read 7：双向查询 ● Complex Read 9：复杂⼀度查询 ● Complex Read 11：不定跳、不定跳边过滤 ● Complex Read 12：固定三跳"
+CR8是存储过程实现，CR3和CR10内嵌了⼀个算法函数调⽤，优化空间有限。针对其他的Query，以下给出了⼀些可能的优化⽅向，参赛者可以参考但不局限于以下的优化： 1、写法改造 通过实现未⽀持的OpenCypher语法，实现写法及性能上的扩展。 （语法上应该局限于标准的OpenCypher）
+"2、遍历顺序 不同的遍历顺序影响查询性能。可以通过写法改造或者添加optimization实现性能优化。例如 MATCH (n)<-[]-(m:Person{id:10}) RETURN n,m 未优化的执⾏计划如下："
+蚂蚁图1.png
+"修改写法，例如 MATCH (m:Person{id:10})-[]->(n) RETURN n,m 修改后的执⾏计划示例："
+蚂蚁图2.png
+3、剪枝 对于带有过滤条件的不定跳查询，例如Complex Read1对边上时间戳的过滤，以及在同⼀路径上需要保持时间戳有序。朴素的⽅法是将⼀条路径完整获取到后，再进⾏过滤，⼀个优化思路是将这个过滤条件下推到expand的步骤，减少⽆效的边访问。
+评价标准
+在保证正确性的基础（必备条件）上，性能指标是重要评价指标。同时，优化策略也是⼀个参考指标，如出现性能指标相近的情况，我们将对优化策略进⾏对⽐评价，选出更优秀的⽅案。 ● 功能正确性：必备要求，能够在⼩规模数据集（即SF1数据集）上，正确通过Cross-Validation ● 性能指标：能够在⼤规模数据集（即SF10数据集）上，不超时的情况下（5%Timeout，详⻅
+Specification
+）Driver给出的吞吐率⼤⼩
+测试环境
+参考Aliyun服务器配置： ecs.g6.4xlarge ● CPU：16vCPU ● 内存：64GiB ● 硬盘规格：⾃定，满⾜需求即可
+测试数据
+FinBench的数据模型定义如下（详细描述可以参考FinBench Specification中的数据章节）：
+蚂蚁图3.png
+• 小规模数据集
+SF1数据集
+MD5
+• 大规模数据集
+SF10数据集
+MD5
+测试说明
+蚂蚁图4.png
+如上图所示，在加载了存量数据（snapshot⽬录）到TuGraph-DB后，配置好Driver后，操作Driver运⾏Cross-Validation功能对TuGraph-DB进⾏交叉验证，验证结果。 参考如下测试资源了解如何使⽤FinBench Suite测试TuGraph-DB
+● 测试参考项⽬：
+，说明⽂档位于项⽬中的README_CN.md ● 测试说明⽂档：
+实现与测试要求
+● 请尽量避免硬编码类优化，优化应尽量通⽤合理 ● 测试过程请使⽤给定的数据集，并按照附录中的配置说明修改Driver配置⽂件，运⾏Benchmarking测试
+提交示例
+参赛者需要交付如下内容： ● 离线Docker镜像，推送到
+镜像仓库 ● 提交submit.json⽂件，⽂件中包含镜像地址 ● 在⼤规模数据集（SF10）上的预期性能，供测评⼈员参考
+Json⽂件示例
+"{“image1”:“69.234.252.250:5000/tugraph/tugraph-bdci-tugraphdb:cent8”,“image2”:“69.234.252.250:5000/tugraph/tugraph-bdci-finbench:cent8”, “time_compression_ratio”: 0.11, “operation_count”: 700000}"
+镜像构建可参考
+中的Dockerfile，该项⽬中包含了2个Dockerfile，分别对应image1和image2，可以通过Dockerfile了解每个镜像中部署了哪些项⽬。
+如果参赛者可能仅优化查询引擎，不对cypher的实现进⾏改动，image2可以使⽤默认的，不做修改。如果对Cypher的实现进⾏了改动（即修改了
+中的内容），需要提供更新后的image2
+1.参赛团队需共同维护竞赛环境的公平公正，禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩与排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，一经发现将取消比赛成绩并严肃处理。 2.DataFountain基于自动化反作弊系统、结合人工审核，赛中动态反违规、反作弊，若收到团队封禁通知，可在指定页面申诉。
+  
+商务经理 ：张老师
+邮箱 ：contact@datafountain.cn
+mailto:contact@datafountain.cn
+咨询电话：(010) 62381637 / 82249592
+中国计算机学会
+OPPO
+北京市经信局
+国家电投
+蚂蚁金服
+国家电网
+中国气象局
+航天科工集团
+平安产险
+鹏城实验室
+清华大学
+兴业银行
+中国人民大学
+建设银行
+北京科技大学
+中原银行
+闽江学院
+Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+京ICP备2024092277号-3
+京公网安备11010802025622
+ 意见反馈

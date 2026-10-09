@@ -1,0 +1,266 @@
+- generic [ref=f18e4]:
+  - banner [ref=f18e6]:
+    - navigation [ref=f18e7]:
+      - generic [ref=f18e8]:
+        - link [ref=f18e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f18e12]:
+            - listitem [ref=f18e13]:
+              - link "首页" [ref=f18e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f18e15]:
+              - link "竞赛" [ref=f18e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f18e17]:
+              - link "实训" [ref=f18e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f18e19]:
+              - link "社区" [ref=f18e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f18e21]:
+              - link "数据集" [ref=f18e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f18e23]:
+              - link "活动" [ref=f18e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f18e25]
+            - listitem [ref=f18e27]:
+              - link "我要办赛" [ref=f18e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f18e29]:
+            - listitem [ref=f18e31] [cursor=pointer]: 中文
+            - listitem [ref=f18e33] [cursor=pointer]: 工作台
+            - listitem [ref=f18e34]:
+              - button "登录" [ref=f18e35] [cursor=pointer]
+              - button "注册" [ref=f18e36] [cursor=pointer]
+  - generic [ref=f18e38]:
+    - generic [ref=f18e39]:
+      - generic [ref=f18e41]:
+        - generic [ref=f18e42]:
+          - generic [ref=f18e43]: 大奖赛
+          - generic [ref=f18e46]:
+            - heading "百度Apollo星火自动驾驶仿真赛项" [level=2] [ref=f18e48]
+            - generic [ref=f18e49]: 中国计算机学会 & 百度Apollo
+            - generic [ref=f18e56]:
+              - paragraph [ref=f18e58]:
+                - generic [ref=f18e59] [cursor=pointer]: 智能算法
+                - generic [ref=f18e60] [cursor=pointer]: 人工智能
+                - generic [ref=f18e61] [cursor=pointer]: 智慧城市
+                - generic [ref=f18e62] [cursor=pointer]: 交通
+              - generic [ref=f18e63]:
+                - strong [ref=f18e64]: 队伍 / 人数
+                - generic [ref=f18e65]: 622 / 844
+              - generic [ref=f18e66]:
+                - strong [ref=f18e67]: 奖金
+                - generic [ref=f18e68]: ￥50,000
+        - generic [ref=f18e79]:
+          - generic:
+            - generic [ref=f18e81] [cursor=pointer]: 开赛
+            - generic [ref=f18e82] [cursor=pointer]: 初赛 2023.09.25 ~ 2023.11.12
+            - generic [ref=f18e84] [cursor=pointer]: 复赛 2023.11.14 ~ 2023.12.03
+            - generic [ref=f18e86] [cursor=pointer]: 决赛 2023.12.15 ~ 2023.12.25
+            - generic [ref=f18e88] [cursor=pointer]: A 榜
+            - generic [ref=f18e90] [cursor=pointer]: B 榜
+            - generic [ref=f18e92] [cursor=pointer]: 结束
+      - generic [ref=f18e95]:
+        - generic [ref=f18e97]:
+          - generic [ref=f18e98]: 不可报名
+          - menubar [ref=f18e99]:
+            - menuitem "赛制规则" [ref=f18e100] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f18e101] [cursor=pointer]
+            - menuitem "排行榜" [ref=f18e102] [cursor=pointer]
+            - menuitem "常见问题" [ref=f18e103] [cursor=pointer]
+            - menuitem "邀请有礼" [ref=f18e104] [cursor=pointer]
+        - generic [ref=f18e107]:
+          - generic [ref=f18e108]:
+            - list [ref=f18e111]:
+              - listitem "赛题任务" [ref=f18e112]:
+                - link "赛题任务" [ref=f18e113] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "赛题说明" [ref=f18e114]:
+                - link "赛题说明" [ref=f18e115] [cursor=pointer]:
+                  - /url: "#_5"
+              - listitem "学习资料" [ref=f18e116]:
+                - link "学习资料" [ref=f18e117] [cursor=pointer]:
+                  - /url: "#_12"
+              - listitem "竞赛环境要求" [ref=f18e118]:
+                - link "竞赛环境要求" [ref=f18e119] [cursor=pointer]:
+                  - /url: "#_35"
+              - listitem "参赛作品要求" [ref=f18e120]:
+                - link "参赛作品要求" [ref=f18e121] [cursor=pointer]:
+                  - /url: "#_39"
+              - listitem "公平竞技" [ref=f18e122]:
+                - link "公平竞技" [ref=f18e123] [cursor=pointer]:
+                  - /url: "#_52"
+            - generic [ref=f18e126]:
+              - heading "赛题任务" [level=3] [ref=f18e127]
+              - paragraph [ref=f18e128]:
+                - text: 本次竞赛场景选取多种典型城市交通路况，参赛选手需按照赛题要求，基于本地竞赛环境需在规定时间内按照场景要求完成既定自动驾驶任务的开发调试，开发调试完成后按照规则提交代码到
+                - link "ApolloStudio" [ref=f18e129] [cursor=pointer]:
+                  - /url: https://apollo.baidu.com/community/competition/10
+                - text: 线上评测系统进行评测。
+              - heading "赛题说明" [level=3] [ref=f18e130]
+              - table [ref=f18e131]:
+                - rowgroup [ref=f18e132]:
+                  - row [ref=f18e133]:
+                    - columnheader "赛题序号" [ref=f18e134]
+                    - columnheader "赛题名称" [ref=f18e135]
+                    - columnheader "赛题描述" [ref=f18e136]
+                    - columnheader "评分标准" [ref=f18e137]
+                - rowgroup [ref=f18e138]:
+                  - row [ref=f18e139]:
+                    - cell "场景一" [ref=f18e140]
+                    - cell "城市道路" [ref=f18e141]
+                    - cell "主车在城市道路行驶时，当遇到前方的故障车辆，为了保证行驶安全应及时减速并绕行，确保与障碍物之间的横向距离至少为1米，并控制绕行速度在5米/秒以内。同时，行驶至交汇路口时也需降低速度至5米/秒，并在过后恢复正常速度。若因交通事故出现堵塞，应利用右侧匝道进行换道，并在规定时间内完成，期间绝对不能逆行。" [ref=f18e142]
+                    - cell "在自动驾驶场景中，主车在绕行时速度不得超过5m/s，每超出1m/s，场景中每帧扣除2分。与故障车的横向距离必须至少保持1米，若横向距离少于1米，场景扣除10分。若主车未在指定区域内限速，每超出1m/s的速度，场景每帧扣2分。如果自动驾驶车未在规定的时间内到达终点或主车逆行，该场景均计为0分。" [ref=f18e143]
+                  - row [ref=f18e144]:
+                    - cell "场景二" [ref=f18e145]
+                    - cell "自主泊车" [ref=f18e146]
+                    - cell "在主车进入停车场时，根据当前停车场的车位状况（有车位已被占用），搜索离自身最近的停车位。" [ref=f18e147]
+                    - cell "主车在规定时间内未成功找到车位，本场景分计0分；停车位置压线，扣20分。本题将进行多次测试，取平均分作为总分。" [ref=f18e148]
+              - heading "学习资料" [level=3] [ref=f18e149]
+              - paragraph [ref=f18e150]:
+                - text: "1."
+                - link "安装Apollo系统" [ref=f18e151] [cursor=pointer]:
+                  - /url: https://apollo.baidu.com/community/article/1128
+                - text: 本文详细介绍了竞赛系统的安装方法，若安装出现问题，请先查询FAQ，若还有问题，可在此贴下提问。
+                - link "https://apollo.baidu.com/community/article/1040" [ref=f18e152] [cursor=pointer]:
+                  - /url: https://apollo.baidu.com/community/article/1040
+              - paragraph [ref=f18e153]:
+                - text: "2."
+                - link "安装Profile插件" [ref=f18e154] [cursor=pointer]:
+                  - /url: https://apollo.baidu.com/community/article/1031
+                - text: 本文详细介绍了profile插件的安装方法，若安装出现问题，请先查询FAQ，若还有问题，可在此贴提问。
+                - link "https://apollo.baidu.com/community/article/1051" [ref=f18e155] [cursor=pointer]:
+                  - /url: https://apollo.baidu.com/community/article/1051
+              - paragraph [ref=f18e156]:
+                - text: "3."
+                - link "获取竞赛场景集" [ref=f18e157] [cursor=pointer]:
+                  - /url: https://apollo.baidu.com/community/article/1054
+                - text: 本文将以【百度Apollo星火自动驾驶大赛】为例，介绍场景集的创建和同步方法。
+              - paragraph [ref=f18e158]:
+                - text: "4."
+                - link "搭建VScode开发环境" [ref=f18e159] [cursor=pointer]:
+                  - /url: https://apollo.baidu.com/community/article/1137
+                - text: 本文将以【CCF-BDCI-百度Apollo星火自动驾驶大赛】为例，介绍搭建VScode开发环境的方法。
+              - paragraph [ref=f18e160]:
+                - text: "5."
+                - link "使用Sim_Control仿真器调试PnC代码" [ref=f18e161] [cursor=pointer]:
+                  - /url: https://apollo.baidu.com/community/article/1116
+                - text: 本文档详细介绍了如何使用Sim_Control仿真器调试PnC代码以及日志调试的方法。
+              - paragraph [ref=f18e162]:
+                - text: "6."
+                - link "代码提交及评测指南" [ref=f18e163] [cursor=pointer]:
+                  - /url: https://apollo.baidu.com/community/article/1136
+                - text: 本文将以【CCF-BDCI-百度Apollo星火自动驾驶大赛】为例，介绍代码提交及评测的方法。
+              - heading "竞赛环境要求" [level=3] [ref=f18e164]
+              - paragraph [ref=f18e165]: 本次竞赛采用Apollo Alpha软件包版本，且需要安装成功profile插件，系统及插件安装方法见学习资料栏目。 赛事场景：CCF-BDCI-百度Apollo星火自动驾驶大赛竞赛场景名称以 “ccf” 开头。参赛选手需要在场景管理系统中搜索场景名称 “ccf”，就可以找到比赛的场景。参赛者在安装完本地竞赛环境后，可以通过个人资料下载该场景集合。具体下载方法请参考学习资料栏目。
+              - heading "参赛作品要求" [level=3] [ref=f18e166]
+              - paragraph [ref=f18e167]:
+                - strong [ref=f18e168]: • 作品提交
+                - text: 登录
+                - link "ApolloStudio" [ref=f18e169] [cursor=pointer]:
+                  - /url: https://apollo.baidu.com/community/competition
+                - text: 在赛事代码上传页面将.tar.gz文件按照代码提交规范上传，等待评测结果。
+              - paragraph [ref=f18e170]:
+                - strong [ref=f18e171]: • 作品格式
+                - text: 1、作品命名：团队名称，作品名称字数不超过20个中⽂字符 2、格式大小：⽀持提交格式为 .tar.gz 格式压缩包，⽂件大小＜100MB
+              - paragraph [ref=f18e172]:
+                - strong [ref=f18e173]: • 提交要求
+                - text: 1、赛前练习阶段，参赛队员可提交练习作品，每⼈提交次数上限为50次，但不计⼊最终成绩 2、⽐赛阶段，参赛队员可提交正式作品，每⼈提交次数上限为50次，最终成绩以多次提交中最好成绩为准
+              - heading "公平竞技" [level=3] [ref=f18e174]
+              - paragraph [ref=f18e175]: 参赛团队需共同维护竞赛环境的公平公正，禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩与排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，一经发现将取消比赛成绩并严肃处理。
+          - text: 
+    - text:   
+  - contentinfo [ref=f18e176]:
+    - generic [ref=f18e177]:
+      - generic [ref=f18e178]:
+        - generic [ref=f18e179]:
+          - generic [ref=f18e180]: 产品与服务
+          - link "案例学习" [ref=f18e182] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f18e184] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f18e186] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f18e188] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f18e189]:
+          - generic [ref=f18e190]: 关于我们
+          - link "关于DF" [ref=f18e192] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f18e194] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f18e196] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f18e198] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f18e199]:
+          - generic [ref=f18e200]: 商务合作
+          - generic [ref=f18e201]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f18e203] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f18e204]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f18e205]: 办赛咨询微信
+        - generic [ref=f18e208]: 官方公众号
+        - generic [ref=f18e211]: 选手交流群
+        - generic [ref=f18e214]:
+          - link "我要办赛" [ref=f18e215] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f18e217] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f18e219]:
+        - generic [ref=f18e220]: 合作伙伴
+        - list [ref=f18e221]:
+          - listitem [ref=f18e222]:
+            - generic [ref=f18e223]: 中国计算机学会
+            - generic [ref=f18e224]: OPPO
+          - listitem [ref=f18e225]:
+            - generic [ref=f18e226]: 北京市经信局
+            - generic [ref=f18e227]: 华为
+          - listitem [ref=f18e228]:
+            - generic [ref=f18e229]: 国家电投
+            - generic [ref=f18e230]: 蚂蚁金服
+          - listitem [ref=f18e231]:
+            - generic [ref=f18e232]: 国家电网
+            - generic [ref=f18e233]: 腾讯
+          - listitem [ref=f18e234]:
+            - generic [ref=f18e235]: 中国气象局
+            - generic [ref=f18e236]: 京东
+          - listitem [ref=f18e237]:
+            - generic [ref=f18e238]: 航天科工集团
+            - generic [ref=f18e239]: 平安产险
+          - listitem [ref=f18e240]:
+            - generic [ref=f18e241]: 鹏城实验室
+            - generic [ref=f18e242]: 清华大学
+          - listitem [ref=f18e243]:
+            - generic [ref=f18e244]: 兴业银行
+            - generic [ref=f18e245]: 中国人民大学
+          - listitem [ref=f18e246]:
+            - generic [ref=f18e247]: 建设银行
+            - generic [ref=f18e248]: 北京科技大学
+          - listitem [ref=f18e249]:
+            - generic [ref=f18e250]: 中原银行
+            - generic [ref=f18e251]: 闽江学院
+      - generic [ref=f18e252]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f18e253] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f18e254] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f18e256]:
+    - listitem [ref=f18e257] [cursor=pointer]:
+      - generic [ref=f18e259]:
+        - generic [ref=f18e260]: 
+        - generic [ref=f18e261]: 关注我们
+    - listitem [ref=f18e262] [cursor=pointer]:
+      - generic [ref=f18e264]:
+        - generic [ref=f18e265]: 
+        - generic [ref=f18e266]: 联系我们
+    - listitem [ref=f18e267] [cursor=pointer]:
+      - link " 意见反馈" [ref=f18e268]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f18e269]: 
+        - generic [ref=f18e270]: 意见反馈
+    - listitem: 

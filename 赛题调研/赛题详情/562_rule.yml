@@ -1,0 +1,605 @@
+- generic [ref=f31e4]:
+  - banner [ref=f31e6]:
+    - navigation [ref=f31e7]:
+      - generic [ref=f31e8]:
+        - link [ref=f31e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f31e12]:
+            - listitem [ref=f31e13]:
+              - link "首页" [ref=f31e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f31e15]:
+              - link "竞赛" [ref=f31e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f31e17]:
+              - link "实训" [ref=f31e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f31e19]:
+              - link "社区" [ref=f31e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f31e21]:
+              - link "数据集" [ref=f31e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f31e23]:
+              - link "活动" [ref=f31e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f31e25]
+            - listitem [ref=f31e27]:
+              - link "我要办赛" [ref=f31e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f31e29]:
+            - listitem [ref=f31e31] [cursor=pointer]: 中文
+            - listitem [ref=f31e33] [cursor=pointer]: 工作台
+            - listitem [ref=f31e34]:
+              - button "登录" [ref=f31e35] [cursor=pointer]
+              - button "注册" [ref=f31e36] [cursor=pointer]
+  - generic [ref=f31e38]:
+    - generic [ref=f31e39]:
+      - generic [ref=f31e41]:
+        - generic [ref=f31e42]:
+          - generic [ref=f31e43]: 大奖赛
+          - generic [ref=f31e46]:
+            - heading "数字经济创新应用案例征集" [level=2] [ref=f31e48]
+            - generic [ref=f31e49]: 中国计算机学会
+            - generic [ref=f31e56]:
+              - paragraph [ref=f31e58]:
+                - generic [ref=f31e59] [cursor=pointer]: 方案应用
+                - generic [ref=f31e60] [cursor=pointer]: 互联网
+                - generic [ref=f31e61] [cursor=pointer]: 社会
+              - generic [ref=f31e62]:
+                - strong [ref=f31e63]: 队伍 / 人数
+                - generic [ref=f31e64]: 262 / 381
+              - generic [ref=f31e65]:
+                - strong [ref=f31e66]: 奖金
+                - generic [ref=f31e67]: ￥90,000
+        - generic [ref=f31e75]:
+          - generic:
+            - generic [ref=f31e77] [cursor=pointer]: 开赛
+            - generic [ref=f31e78] [cursor=pointer]: 初赛 2022.04.26 ~ 2022.06.15
+            - generic [ref=f31e80] [cursor=pointer]: 决赛 2022.06.25 ~ 2022.07.10
+            - generic [ref=f31e82] [cursor=pointer]: 结束
+      - generic [ref=f31e85]:
+        - generic [ref=f31e87]:
+          - generic [ref=f31e88]: 不可报名
+          - menubar [ref=f31e89]:
+            - menuitem "赛制规则" [ref=f31e90] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f31e91] [cursor=pointer]
+            - menuitem "排行榜" [ref=f31e92] [cursor=pointer]
+            - menuitem "常见问题" [ref=f31e93] [cursor=pointer]
+            - menuitem "邀请有礼" [ref=f31e94] [cursor=pointer]
+        - generic [ref=f31e98]:
+          - list [ref=f31e101]:
+            - listitem "大赛介绍" [ref=f31e102]:
+              - link "大赛介绍" [ref=f31e103] [cursor=pointer]:
+                - /url: "#_0"
+            - listitem "大赛赛题" [ref=f31e104]:
+              - link "大赛赛题" [ref=f31e105] [cursor=pointer]:
+                - /url: "#_10"
+            - listitem "赛程赛制" [ref=f31e106]:
+              - link "赛程赛制" [ref=f31e107] [cursor=pointer]:
+                - /url: "#_17"
+            - listitem "大赛获奖名单" [ref=f31e108]:
+              - link "大赛获奖名单" [ref=f31e109] [cursor=pointer]:
+                - /url: "#_35"
+            - listitem "优秀案例集入选名单" [ref=f31e110]:
+              - link "优秀案例集入选名单" [ref=f31e111] [cursor=pointer]:
+                - /url: "#_43"
+            - listitem "参赛纪念礼包名单" [ref=f31e112]:
+              - link "参赛纪念礼包名单" [ref=f31e113] [cursor=pointer]:
+                - /url: "#_77"
+            - listitem "大赛奖励" [ref=f31e114]:
+              - link "大赛奖励" [ref=f31e115] [cursor=pointer]:
+                - /url: "#_100"
+              - list [ref=f31e116]:
+                - listitem "更多福利" [ref=f31e117]:
+                  - link "更多福利" [ref=f31e118] [cursor=pointer]:
+                    - /url: "#_109"
+            - listitem "参赛交流" [ref=f31e119]:
+              - link "参赛交流" [ref=f31e120] [cursor=pointer]:
+                - /url: "#_117"
+            - listitem "参赛规则" [ref=f31e121]:
+              - link "参赛规则" [ref=f31e122] [cursor=pointer]:
+                - /url: "#_120"
+          - generic [ref=f31e125]:
+            - heading "大赛介绍" [level=3] [ref=f31e126]
+            - paragraph [ref=f31e127]:
+              - strong [ref=f31e128]: CCF大数据与计算智能大赛
+              - text: （以下简称CCF BDCI）由中国计算机学会2013年创办。是大数据与人工智能领域的算法、应用、系统、行业大型挑战赛事。大赛面向重点行业和应用领域征集需求，以前沿技术与行业应用问题为导向，以促进行业发展及产业升级为目标，以众智、众包的方式，汇聚海内外产学研用多方智慧，为社会发现和培养了大量高质量数据人才。
+            - paragraph [ref=f31e129]: 大赛迄今已成功举办九届，参赛规模、影响力逐年增强，累计吸引到了全球1500余所高校、1800余家企事业单位及80余所科研机构的16万余人参与。大赛已经成为中国大数据与人工智能领域最具影响力的活动之一，是大数据综合赛事第一品牌。2022年，我们将迎来第十届CCF BDCI，十年磨砺，创新聚力再出发，CCF BDCI将进一步扩大影响力，关注数字经济技术发展与人才培养，助力推动我国大数据技术及产业生态发展。
+            - paragraph [ref=f31e130]:
+              - text: 为贯彻落实国务院《“十四五”数字经济发展规划》，大力推进产业数字化转型，加快苏州推进数字经济时代产业创新集群发展，经中国计算机学会（CCF）、苏州市科协、苏州市相城区等有关方面商议，拟定于第十届苏州国际精英创业周暨第三届苏州科学家日活动之际，依托CCF大数据与计算智能大赛，发起“
+              - strong [ref=f31e131]: 2022 CCF BDCI数字经济创新应用案例大赛
+              - text: ”。
+            - paragraph [ref=f31e132]:
+              - text: 通过举办大赛，将进一步助力推动我国数据资源潜力挖掘，充分发挥我国海量数据、广阔市场空间和丰富应用场景优势，推动数据技术产品、应用范式、商业模式和体制机制协同创新。大赛面向全国征集数字经济创新应用优秀案例，评优设奖，招才引智，促进数字经济优秀成果和优秀人才在苏州落地发展，打响“
+              - strong [ref=f31e133]: 人到苏州才有为
+              - text: ”和苏州科学家日品牌聚才作用。
+            - heading "大赛赛题" [level=3] [ref=f31e134]
+            - paragraph [ref=f31e135]:
+              - strong [ref=f31e136]: 数字经济创新应用案例征集
+            - paragraph [ref=f31e137]: 要求参赛团队围绕数据要素市场化建设、产业数字化转型、提升数字技术自主创新能力、数字化公共服务、数字化助力双碳目标实现、数字经济治理等参考方向（选手也可围绕数字经济自拟方向），从需求分析、场景设计、解决方案、落地实践四个环节开展设计，提交创新应用解决方案。
+            - heading "赛程赛制" [level=3] [ref=f31e138]
+            - paragraph [ref=f31e139]: 大赛采用初赛、决赛“二级赛制”，具体赛程安排如下：
+            - blockquote [ref=f31e140]:
+              - paragraph [ref=f31e141]: 2022/4/26，大赛启动仪式
+            - blockquote [ref=f31e142]:
+              - paragraph [ref=f31e143]: 2022/4/27-2022/6/15，大赛初赛，可持续报名、组队、提交作品
+            - blockquote [ref=f31e144]:
+              - paragraph [ref=f31e145]: 2022/6/15 24:00，大赛截止报名及作品提交
+            - blockquote [ref=f31e146]:
+              - paragraph [ref=f31e147]: 2022/6/16-2022/6/25，大赛初赛作品初筛，评审组将对作品进行初筛评审，评选5-10支团队进入决赛
+            - blockquote [ref=f31e148]:
+              - paragraph [ref=f31e149]: 2022/7月初，大赛决赛，开展大赛决赛评审工作，评选获奖团队
+            - blockquote [ref=f31e150]:
+              - paragraph [ref=f31e151]: 2022/7/10，大赛颁奖典礼
+              - paragraph
+            - paragraph [ref=f31e152]: 备注：赛程时间有根据实际情况调整的可能，请关注通知。
+            - heading "大赛获奖名单" [level=3] [ref=f31e153]
+            - table [ref=f31e154]:
+              - rowgroup [ref=f31e155]:
+                - row [ref=f31e156]:
+                  - columnheader "奖项" [ref=f31e157]
+                  - columnheader "获奖团队" [ref=f31e158]
+              - rowgroup [ref=f31e159]:
+                - row [ref=f31e160]:
+                  - cell "一等奖" [ref=f31e161]
+                  - cell "上海同陆云交通科技有限公司（ID:253891）" [ref=f31e162]
+                - row [ref=f31e163]:
+                  - cell "二等奖" [ref=f31e164]
+                  - cell "蚂蚁集团和上海交大爱立方团队（ID:254041） Traffic Go（ID:254264）" [ref=f31e165]: 蚂蚁集团和上海交大爱立方团队（ID:254041）Traffic Go（ID:254264）
+                - row [ref=f31e166]:
+                  - cell "三等奖" [ref=f31e167]
+                  - cell "东南大学交通学院-Tlab（ID:253079） 智行同源（ID:254265）" [ref=f31e168]: 东南大学交通学院-Tlab（ID:253079）智行同源（ID:254265）
+                - row [ref=f31e169]:
+                  - cell "优秀案例奖" [ref=f31e170]
+                  - cell "网易数帆数据治理团队（ID:254985） PROPHET（ID:253417） 睿询财税大脑（ID:253243） 云图数字视觉科技（杭州）有限公司（ID:253448） Smile同学智慧口腔（ID:254227）" [ref=f31e171]: 网易数帆数据治理团队（ID:254985）PROPHET（ID:253417）睿询财税大脑（ID:253243）云图数字视觉科技（杭州）有限公司（ID:253448）Smile同学智慧口腔（ID:254227）
+            - heading "优秀案例集入选名单" [level=3] [ref=f31e172]
+            - table [ref=f31e173]:
+              - rowgroup [ref=f31e174]:
+                - row [ref=f31e175]:
+                  - columnheader "团队ID" [ref=f31e176]
+                  - columnheader "团队名称" [ref=f31e177]
+                  - columnheader "入选作品名称" [ref=f31e178]
+              - rowgroup [ref=f31e179]:
+                - row [ref=f31e180]:
+                  - cell "253891" [ref=f31e181]
+                  - cell "上海同陆云交通科技有限公司" [ref=f31e182]
+                  - cell "新基建时代基础设施数字化管养系统" [ref=f31e183]
+                - row [ref=f31e184]:
+                  - cell "254041" [ref=f31e185]
+                  - cell "蚂蚁集团和上海交大爱立方团队" [ref=f31e186]
+                  - cell "面向视障人群的核身无障碍创新产品" [ref=f31e187]
+                - row [ref=f31e188]:
+                  - cell "254264" [ref=f31e189]
+                  - cell "Traffic Go" [ref=f31e190]
+                  - cell "城市交通优化控制与缓堵系统" [ref=f31e191]
+                - row [ref=f31e192]:
+                  - cell "253079" [ref=f31e193]
+                  - cell "东南大学交通学院-Tlab" [ref=f31e194]
+                  - cell "基于数字孪生的实时在线智慧高速管理系统" [ref=f31e195]
+                - row [ref=f31e196]:
+                  - cell "254265" [ref=f31e197]
+                  - cell "智行同源" [ref=f31e198]
+                  - cell "基于大数据和车联网的智慧公交解决方案" [ref=f31e199]
+                - row [ref=f31e200]:
+                  - cell "254985" [ref=f31e201]
+                  - cell "网易数帆数据治理团队" [ref=f31e202]
+                  - cell "网易数帆数据治理360平台" [ref=f31e203]
+                - row [ref=f31e204]:
+                  - cell "253417" [ref=f31e205]
+                  - cell "PROPHET" [ref=f31e206]
+                  - cell "基于自然语言理解的金融情报侦察系统" [ref=f31e207]
+                - row [ref=f31e208]:
+                  - cell "253243" [ref=f31e209]
+                  - cell "睿询财税大脑" [ref=f31e210]
+                  - cell "数字赋能中小企业服务" [ref=f31e211]
+                - row [ref=f31e212]:
+                  - cell "253448" [ref=f31e213]
+                  - cell "云图数字视觉科技（杭州）有限公司" [ref=f31e214]
+                  - cell "数字制作产业互联网综合服务平台" [ref=f31e215]
+                - row [ref=f31e216]:
+                  - cell "254227" [ref=f31e217]
+                  - cell "Smile同学智慧口腔" [ref=f31e218]
+                  - cell "Smile同学智慧口腔" [ref=f31e219]
+                - row [ref=f31e220]:
+                  - cell "253255" [ref=f31e221]
+                  - cell "default7772314" [ref=f31e222]
+                  - cell "智慧乡镇平台方案" [ref=f31e223]
+                - row [ref=f31e224]:
+                  - cell "253758" [ref=f31e225]
+                  - cell "中科天玑" [ref=f31e226]
+                  - cell "基于情报大数据科技产业创新服务平台" [ref=f31e227]
+                - row [ref=f31e228]:
+                  - cell "254314" [ref=f31e229]
+                  - cell "大地量子" [ref=f31e230]
+                  - cell "数字地球PaaS平台" [ref=f31e231]
+                - row [ref=f31e232]:
+                  - cell "253954" [ref=f31e233]
+                  - cell "想你" [ref=f31e234]
+                  - cell "虚拟货币挖矿行为识别" [ref=f31e235]
+                - row [ref=f31e236]:
+                  - cell "253419" [ref=f31e237]
+                  - cell "default7770339" [ref=f31e238]
+                  - cell "元宇宙虚拟明星生成系统" [ref=f31e239]
+                - row [ref=f31e240]:
+                  - cell "254050" [ref=f31e241]
+                  - cell "国网辽宁电力大数据应用柔性团队" [ref=f31e242]
+                  - cell "基于能源大数据的碳结构态势感知平台" [ref=f31e243]
+                - row [ref=f31e244]:
+                  - cell "252922" [ref=f31e245]
+                  - cell "Xdetection" [ref=f31e246]
+                  - cell "工业焊接缺陷检测数字化解决方案" [ref=f31e247]
+                - row [ref=f31e248]:
+                  - cell "253211" [ref=f31e249]
+                  - cell "国网（苏州）城市能源研究院" [ref=f31e250]
+                  - cell "基于区块链技术的能源双碳管理云平台" [ref=f31e251]
+                - row [ref=f31e252]:
+                  - cell "253965" [ref=f31e253]
+                  - cell "国网沈阳东北大学数智创新联队" [ref=f31e254]
+                  - cell "企业全景分析与服务平台解决方案" [ref=f31e255]
+                - row [ref=f31e256]:
+                  - cell "254464" [ref=f31e257]
+                  - cell "移动云商业洞察数智化团队" [ref=f31e258]
+                  - cell "数字+商业客群运营方案" [ref=f31e259]
+                - row [ref=f31e260]:
+                  - cell "254573" [ref=f31e261]
+                  - cell "数字生活队" [ref=f31e262]
+                  - cell "数字赋能城市消费券促消费" [ref=f31e263]
+                - row [ref=f31e264]:
+                  - cell "253313" [ref=f31e265]
+                  - cell "BITBrain" [ref=f31e266]
+                  - cell "基于微电极阵列的脑疾病数字诊疗平台" [ref=f31e267]
+                - row [ref=f31e268]:
+                  - cell "253509" [ref=f31e269]
+                  - cell "default13199940" [ref=f31e270]
+                  - cell "大型机组可预测性维护系统" [ref=f31e271]
+                - row [ref=f31e272]:
+                  - cell "254922" [ref=f31e273]
+                  - cell "联通数科白鸽队" [ref=f31e274]
+                  - cell "城市交通动态规划模型应用实践" [ref=f31e275]
+                - row [ref=f31e276]:
+                  - cell "252878" [ref=f31e277]
+                  - cell "INNO" [ref=f31e278]
+                  - cell "车间安全帽佩戴智能检测系统项目展示PPT" [ref=f31e279]
+                - row [ref=f31e280]:
+                  - cell "254394" [ref=f31e281]
+                  - cell "Finknow" [ref=f31e282]
+                  - cell "企业风险共振案例分析" [ref=f31e283]
+                - row [ref=f31e284]:
+                  - cell "253325" [ref=f31e285]
+                  - cell "袋鼠云" [ref=f31e286]
+                  - cell "券商数字化创新场景数据中台实践" [ref=f31e287]
+                - row [ref=f31e288]:
+                  - cell "255036" [ref=f31e289]
+                  - cell "default13202951" [ref=f31e290]
+                  - cell "分布式光伏智能全流程数据应用方案" [ref=f31e291]
+                - row [ref=f31e292]:
+                  - cell "255256" [ref=f31e293]
+                  - cell "default13203133" [ref=f31e294]
+                  - cell "大数据在文旅运营监管中的创新应用解决方案" [ref=f31e295]
+                - row [ref=f31e296]:
+                  - cell "255285" [ref=f31e297]
+                  - cell "人类守护者" [ref=f31e298]
+                  - cell "AI智能安检数字化系统建设" [ref=f31e299]
+            - heading "参赛纪念礼包名单" [level=3] [ref=f31e300]
+            - table [ref=f31e301]:
+              - rowgroup [ref=f31e302]:
+                - row [ref=f31e303]:
+                  - columnheader "团队ID" [ref=f31e304]
+                  - columnheader "初赛阶段团队名称" [ref=f31e305]
+                  - columnheader "团队ID" [ref=f31e306]
+                  - columnheader "初赛阶段团队名称" [ref=f31e307]
+                  - columnheader "团队ID" [ref=f31e308]
+                  - columnheader "初赛阶段团队名称" [ref=f31e309]
+              - rowgroup [ref=f31e310]:
+                - row [ref=f31e311]:
+                  - cell "252863" [ref=f31e312]
+                  - cell "default7697818" [ref=f31e313]
+                  - cell "253906" [ref=f31e314]
+                  - cell "default13201329" [ref=f31e315]
+                  - cell "253979" [ref=f31e316]
+                  - cell "default13201502" [ref=f31e317]
+                - row [ref=f31e318]:
+                  - cell "252883" [ref=f31e319]
+                  - cell "default7779009" [ref=f31e320]
+                  - cell "252896" [ref=f31e321]
+                  - cell "default13176840" [ref=f31e322]
+                  - cell "254298" [ref=f31e323]
+                  - cell "青春在沸腾" [ref=f31e324]
+                - row [ref=f31e325]:
+                  - cell "253243" [ref=f31e326]
+                  - cell "财税大脑" [ref=f31e327]
+                  - cell "253752" [ref=f31e328]
+                  - cell "薪火队" [ref=f31e329]
+                  - cell "253317" [ref=f31e330]
+                  - cell "福建鸣清科技有限公司" [ref=f31e331]
+                - row [ref=f31e332]:
+                  - cell "253313" [ref=f31e333]
+                  - cell "BITBrain" [ref=f31e334]
+                  - cell "254090" [ref=f31e335]
+                  - cell "default7692067" [ref=f31e336]
+                  - cell "254469" [ref=f31e337]
+                  - cell "格物" [ref=f31e338]
+                - row [ref=f31e339]:
+                  - cell "253250" [ref=f31e340]
+                  - cell "yeo2022" [ref=f31e341]
+                  - cell "254103" [ref=f31e342]
+                  - cell "default13173786" [ref=f31e343]
+                  - cell "254395" [ref=f31e344]
+                  - cell "default13202225" [ref=f31e345]
+                - row [ref=f31e346]:
+                  - cell "252878" [ref=f31e347]
+                  - cell "INNO" [ref=f31e348]
+                  - cell "252804" [ref=f31e349]
+                  - cell "铁甲小宝" [ref=f31e350]
+                  - cell "253419" [ref=f31e351]
+                  - cell "default7770339" [ref=f31e352]
+                - row [ref=f31e353]:
+                  - cell "253448" [ref=f31e354]
+                  - cell "default13200333" [ref=f31e355]
+                  - cell "254085" [ref=f31e356]
+                  - cell "Std::" [ref=f31e357]
+                  - cell "254105" [ref=f31e358]
+                  - cell "Yes!!!" [ref=f31e359]
+                - row [ref=f31e360]:
+                  - cell "253509" [ref=f31e361]
+                  - cell "default13199940" [ref=f31e362]
+                  - cell "253891" [ref=f31e363]
+                  - cell "default7776732" [ref=f31e364]
+                  - cell "252922" [ref=f31e365]
+                  - cell "Xdetection" [ref=f31e366]
+                - row [ref=f31e367]:
+                  - cell "252833" [ref=f31e368]
+                  - cell "蜜柚MeetYou团队" [ref=f31e369]
+                  - cell "254227" [ref=f31e370]
+                  - cell "Smile同学智慧口腔" [ref=f31e371]
+                  - cell "253965" [ref=f31e372]
+                  - cell "国网沈阳东北大学数智创新联队" [ref=f31e373]
+                - row [ref=f31e374]:
+                  - cell "253550" [ref=f31e375]
+                  - cell "南创团队" [ref=f31e376]
+                  - cell "254234" [ref=f31e377]
+                  - cell "Magic小队" [ref=f31e378]
+                  - cell "253923" [ref=f31e379]
+                  - cell "253923" [ref=f31e380]
+                - row [ref=f31e381]:
+                  - cell "252690" [ref=f31e382]
+                  - cell "开车创业的路上" [ref=f31e383]
+                  - cell "254264" [ref=f31e384]
+                  - cell "Traffic Go" [ref=f31e385]
+                  - cell "254826" [ref=f31e386]
+                  - cell "default7691442" [ref=f31e387]
+                - row [ref=f31e388]:
+                  - cell "253652" [ref=f31e389]
+                  - cell "default13200820" [ref=f31e390]
+                  - cell "254265" [ref=f31e391]
+                  - cell "智行同源" [ref=f31e392]
+                  - cell "254862" [ref=f31e393]
+                  - cell "default13202740" [ref=f31e394]
+                - row [ref=f31e395]:
+                  - cell "253720" [ref=f31e396]
+                  - cell "HEU" [ref=f31e397]
+                  - cell "254050" [ref=f31e398]
+                  - cell "国网辽宁电力大数据应用柔性团队" [ref=f31e399]
+                  - cell "254889" [ref=f31e400]
+                  - cell "default13202787" [ref=f31e401]
+                - row [ref=f31e402]:
+                  - cell "253255" [ref=f31e403]
+                  - cell "default7772314" [ref=f31e404]
+                  - cell "254045" [ref=f31e405]
+                  - cell "IMAG" [ref=f31e406]
+                  - cell "253817" [ref=f31e407]
+                  - cell "模型压缩轻量化小分队" [ref=f31e408]
+                - row [ref=f31e409]:
+                  - cell "253767" [ref=f31e410]
+                  - cell "MangoY24" [ref=f31e411]
+                  - cell "253369" [ref=f31e412]
+                  - cell "国网河北省电力" [ref=f31e413]
+                  - cell "254460" [ref=f31e414]
+                  - cell "DocMind" [ref=f31e415]
+                - row [ref=f31e416]:
+                  - cell "253205" [ref=f31e417]
+                  - cell "AIFT PLATFORM" [ref=f31e418]
+                  - cell "254314" [ref=f31e419]
+                  - cell "大地量子" [ref=f31e420]
+                  - cell "253954" [ref=f31e421]
+                  - cell "想你" [ref=f31e422]
+                - row [ref=f31e423]:
+                  - cell "253902" [ref=f31e424]
+                  - cell "default13201321" [ref=f31e425]
+                  - cell "254195" [ref=f31e426]
+                  - cell "数联队" [ref=f31e427]
+                  - cell [ref=f31e428]
+                  - cell [ref=f31e429]
+            - paragraph [ref=f31e430]: 以上团队代表请添加DF工作人员微信：dfxzl01 通过好友申请后，请说明团队名称及来意即可。
+            - heading "大赛奖励" [level=3] [ref=f31e431]
+            - table [ref=f31e432]:
+              - rowgroup [ref=f31e433]:
+                - row [ref=f31e434]:
+                  - columnheader "奖项" [ref=f31e435]
+                  - columnheader "数量" [ref=f31e436]
+                  - columnheader "奖金（税前）" [ref=f31e437]
+              - rowgroup [ref=f31e438]:
+                - row [ref=f31e439]:
+                  - cell "一等奖" [ref=f31e440]
+                  - cell "1支团队" [ref=f31e441]
+                  - cell "每支队伍￥30,000元，颁发证书" [ref=f31e442]
+                - row [ref=f31e443]:
+                  - cell "二等奖" [ref=f31e444]
+                  - cell "2支团队" [ref=f31e445]
+                  - cell "每支队伍￥20,000元，颁发证书" [ref=f31e446]
+                - row [ref=f31e447]:
+                  - cell "三等奖" [ref=f31e448]
+                  - cell "2支团队" [ref=f31e449]
+                  - cell "每支队伍￥10,000元，颁发证书" [ref=f31e450]
+                - row [ref=f31e451]:
+                  - cell "优秀案例奖" [ref=f31e452]
+                  - cell "5支团队" [ref=f31e453]
+                  - cell "颁发证书" [ref=f31e454]
+            - heading "更多福利" [level=4] [ref=f31e455]
+            - blockquote [ref=f31e456]:
+              - paragraph [ref=f31e457]:
+                - strong [ref=f31e458]: 落地实践
+                - text: ：评审结束后，获奖团队有机会获得在苏州落地实践合作机会。
+                - strong [ref=f31e459]: CCF证书
+                - text: ：获奖团队将获得由CCF颁发的获奖证书。
+                - strong [ref=f31e460]: 大咖交流
+                - text: ：“数字经济50人论坛苏州专题研讨会”现场与大咖面对面交流。
+                - strong [ref=f31e461]: 优秀案例集入选
+                - text: ：大赛将汇集30份作品（视实际情况调整作品数量）案例入选优秀案例集，并编制成册，通过线上/线下方式向苏州各方展示和推介，入选团队将获得作品入选证书及案例集。
+                - strong [ref=f31e462]: 参赛证明及纪念礼包
+                - text: ：提交完整作品，并经过大赛评审委员会初筛的参赛团队将获得平台参赛证明，和大赛纪念礼包一份（限50份），按照作品提交顺序计算，先到先得。
+            - heading "参赛交流" [level=3] [ref=f31e463]
+            - paragraph [ref=f31e464]:
+              - img "群和客服二维码.jpg" [ref=f31e465]
+            - heading "参赛规则" [level=3] [ref=f31e466]
+            - paragraph [ref=f31e467]:
+              - strong [ref=f31e468]: 报名组队
+            - blockquote [ref=f31e469]:
+              - paragraph [ref=f31e470]:
+                - strong [ref=f31e471]: 参赛人群
+                - text: ：大赛面向全球征集参赛团队，不限年龄、国籍，高校、科研院所、企业从业人员等均可登录官网报名参赛。
+                - strong [ref=f31e472]: 报名要求
+                - text: ：参赛选手仅能报名参加一支团队。报名时所有团队成员需提供个人基本信息，并进行实名认证；参赛选手应当保证身份信息的真实性。大赛组委会承诺其中涉及个人隐私的内容予以保密。
+                - strong [ref=f31e473]: 组队要求
+                - text: ：所有报名的参赛者，可进行组队操作，所有参赛选手应在截止日期前自行完成组队，每队1-5人，不可重复组队，一旦进入团队，不可退出队伍，团队成员已实际组队成员为准。
+                - strong [ref=f31e474]: 队长责任制
+                - text: ：各团队队长作为团队的负责人，需自行进行团队内部分工和协调，并承担与大赛组委会对接沟通（包括但不限于晋级入围、团队信息收集、作品审核、线下活动、奖金发放等）的责任。
+                - strong [ref=f31e475]: 回避原则
+                - text: ：大赛出题的人员及所在部门人员禁止参赛，直接参与大赛策划、组织、技术服务的工作人员等相关人士禁止参赛，禁止委托他人参赛或违规指导参赛团队。
+            - paragraph [ref=f31e476]:
+              - strong [ref=f31e477]: 作品要求
+            - blockquote [ref=f31e478]:
+              - paragraph [ref=f31e479]:
+                - strong [ref=f31e480]: 作品原创
+                - text: ：参赛作品必须保证原创性，不违反任何中华人民共和国有关法律法规，不侵犯任何第三方知识产权或其他权利，一经发现或经权利人提出并查证，大赛组委会将取消其比赛资格和成绩并进行严肃处理。
+                - strong [ref=f31e481]: 作品知识产权
+                - text: ：参赛作品（包含但不限于算法、模型、方案等）知识产权归参赛者所有，大赛组织单位拥有对参赛作品组织投资对接和产品孵化服务的优先权利；大赛组织方及竞赛平台均有权利将参赛作品、比赛信息、参赛团队信息用于宣传品、相关出版物、制定及授权媒体发布、官方网站浏览及下载、展览（含巡展）等活动项目。
+                - strong [ref=f31e482]: 作品合规性
+                - text: ：参赛团队需保证提交作品的合规性，若出现下列或其他重大违规的情况，经大赛组委会合议后，取消参赛团队的参赛资格和成绩，获奖团队名单依次顺延。重大违规情况如下：
+            - list [ref=f31e483]:
+              - listitem [ref=f31e484]: （1）使用小号、串通、剽窃他人代码等涉嫌违规、作弊行为；
+              - listitem [ref=f31e485]: （2）团队提交的材料内容不完整，或提交任何虚假信息；
+              - listitem [ref=f31e486]: （3）参赛团队无法就作品疑议进行足够信服的解释说明；
+              - listitem [ref=f31e487]: （4）提交的作品包含不健康、淫秽、色情或诽谤任何第三方的内容等其他重大违规行为。
+            - paragraph [ref=f31e488]:
+              - strong [ref=f31e489]: 评审规则
+            - blockquote [ref=f31e490]:
+              - paragraph [ref=f31e491]:
+                - strong [ref=f31e492]: 评审条件
+                - text: ：所有符合资格的参赛团队在初赛截止日期前最后一次提交的作品均会纳入评审。大赛组委会不对任何因电脑、互联网、移动网络故障而造成的参赛作品损坏、缺失、提交延时等后果承担责任。
+                - strong [ref=f31e493]: 公平竞技
+                - text: ：参赛团队禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩与排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，一经发现将取消比赛成绩并严肃处理。
+                - strong [ref=f31e494]: 评审方向
+                - text: ：大赛组委会将组织评审专家对作品进行评审，包括但不限于作品的成熟度、先进性、创新性、实用性、普适性、社会效益、商业价值等因素。
+                - strong [ref=f31e495]: 作品复现及验证
+                - text: ：参赛选手需要配合大赛组委会对比赛作品的有效性与真实性进行验证，同时自行检查提交作品的正确性，确认无误后再进行提交，大赛组委会不负责对比赛作品进行更改和调整。
+                - strong [ref=f31e496]: 评审结果确认
+                - text: ：大赛专家委员会对作品的评审结果一旦给出则为最终结果，不另对评审结果给出反馈意见。
+            - paragraph [ref=f31e497]:
+              - strong [ref=f31e498]: 通知和获奖
+            - blockquote [ref=f31e499]:
+              - paragraph [ref=f31e500]:
+                - strong [ref=f31e501]: 选手通知
+                - text: ：大赛组委会将通过参赛团队预留的联系方式邀请参赛团队参与大赛各项活动，若参赛团队在相关通知发出后3日内未答复，则视为自动放弃相应机会，主办方有权顺位递补其他参赛团队。
+                - strong [ref=f31e502]: 奖金纳税
+                - text: ：所有获奖的参赛团队将得到相应比赛奖金（奖金以人民币计算）或配套基金，奖金个人所得税或其他形式税费将由获奖者承担，由大赛组委会代缴。
+                - strong [ref=f31e503]: 奖金分配
+                - text: ：获奖团队的奖金统一发放给团队队长，团队队长应自行负责在其成员之间分配和分发奖金与奖品，主办方对此将不承担任何责任。
+            - paragraph [ref=f31e504]:
+              - strong [ref=f31e505]: 组织方权利
+            - blockquote [ref=f31e506]:
+              - paragraph [ref=f31e507]: 1.大赛组委会保留拒绝某人、某团队参赛或提交作品的权利。 2.大赛组委会拥有对比赛违规、作弊行为的判定权利和处置权利，对影响比赛组织及比赛公平性的参赛团队，大赛组委会保留收回或拒绝授予其奖项、奖金的权利。 3.若因故出现数据更新、评审代码更新、作弊检查等原因，大赛组委会有权对参赛结果进行重新测评并更新排行榜。 4.大赛组委会保留修改比赛各环节时间，包括但不限于作品提交截止日期、线上线下活动日期以及路演、颁奖典礼日期的权利。 5.大赛组委会保留调整比赛各阶段入围团队数量的权利，调整奖项设置及奖金数额的权利，收回或拒绝授予某个特定参赛团队奖项、奖金的权利。 6.大赛组委会保留对比赛规则进行调整修改的权利，大赛主办方拥有对大赛的最终解释权。
+    - text:   
+  - contentinfo [ref=f31e508]:
+    - generic [ref=f31e509]:
+      - generic [ref=f31e510]:
+        - generic [ref=f31e511]:
+          - generic [ref=f31e512]: 产品与服务
+          - link "案例学习" [ref=f31e514] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f31e516] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f31e518] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f31e520] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f31e521]:
+          - generic [ref=f31e522]: 关于我们
+          - link "关于DF" [ref=f31e524] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f31e526] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f31e528] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f31e530] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f31e531]:
+          - generic [ref=f31e532]: 商务合作
+          - generic [ref=f31e533]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f31e535] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f31e536]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f31e537]: 办赛咨询微信
+        - generic [ref=f31e540]: 官方公众号
+        - generic [ref=f31e543]: 选手交流群
+        - generic [ref=f31e546]:
+          - link "我要办赛" [ref=f31e547] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f31e549] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f31e551]:
+        - generic [ref=f31e552]: 合作伙伴
+        - list [ref=f31e553]:
+          - listitem [ref=f31e554]:
+            - generic [ref=f31e555]: 中国计算机学会
+            - generic [ref=f31e556]: OPPO
+          - listitem [ref=f31e557]:
+            - generic [ref=f31e558]: 北京市经信局
+            - generic [ref=f31e559]: 华为
+          - listitem [ref=f31e560]:
+            - generic [ref=f31e561]: 国家电投
+            - generic [ref=f31e562]: 蚂蚁金服
+          - listitem [ref=f31e563]:
+            - generic [ref=f31e564]: 国家电网
+            - generic [ref=f31e565]: 腾讯
+          - listitem [ref=f31e566]:
+            - generic [ref=f31e567]: 中国气象局
+            - generic [ref=f31e568]: 京东
+          - listitem [ref=f31e569]:
+            - generic [ref=f31e570]: 航天科工集团
+            - generic [ref=f31e571]: 平安产险
+          - listitem [ref=f31e572]:
+            - generic [ref=f31e573]: 鹏城实验室
+            - generic [ref=f31e574]: 清华大学
+          - listitem [ref=f31e575]:
+            - generic [ref=f31e576]: 兴业银行
+            - generic [ref=f31e577]: 中国人民大学
+          - listitem [ref=f31e578]:
+            - generic [ref=f31e579]: 建设银行
+            - generic [ref=f31e580]: 北京科技大学
+          - listitem [ref=f31e581]:
+            - generic [ref=f31e582]: 中原银行
+            - generic [ref=f31e583]: 闽江学院
+      - generic [ref=f31e584]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f31e585] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f31e586] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f31e588]:
+    - listitem [ref=f31e589] [cursor=pointer]:
+      - generic [ref=f31e591]:
+        - generic [ref=f31e592]: 
+        - generic [ref=f31e593]: 关注我们
+    - listitem [ref=f31e594] [cursor=pointer]:
+      - generic [ref=f31e596]:
+        - generic [ref=f31e597]: 
+        - generic [ref=f31e598]: 联系我们
+    - listitem [ref=f31e599] [cursor=pointer]:
+      - link " 意见反馈" [ref=f31e600]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f31e601]: 
+        - generic [ref=f31e602]: 意见反馈
+    - listitem: 

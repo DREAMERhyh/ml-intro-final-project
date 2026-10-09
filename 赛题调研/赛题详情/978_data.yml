@@ -1,0 +1,214 @@
+- generic [ref=f12e4]:
+  - banner [ref=f12e6]:
+    - navigation [ref=f12e7]:
+      - generic [ref=f12e8]:
+        - link [ref=f12e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f12e12]:
+            - listitem [ref=f12e13]:
+              - link "首页" [ref=f12e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f12e15]:
+              - link "竞赛" [ref=f12e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f12e17]:
+              - link "实训" [ref=f12e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f12e19]:
+              - link "社区" [ref=f12e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f12e21]:
+              - link "数据集" [ref=f12e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f12e23]:
+              - link "活动" [ref=f12e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f12e25]
+            - listitem [ref=f12e27]:
+              - link "我要办赛" [ref=f12e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f12e29]:
+            - listitem [ref=f12e31] [cursor=pointer]: 中文
+            - listitem [ref=f12e33] [cursor=pointer]: 工作台
+            - listitem [ref=f12e34]:
+              - button "登录" [ref=f12e35] [cursor=pointer]
+              - button "注册" [ref=f12e36] [cursor=pointer]
+  - generic [ref=f12e38]:
+    - generic [ref=f12e39]:
+      - generic [ref=f12e41]:
+        - generic [ref=f12e42]:
+          - generic [ref=f12e43]: 经典赛
+          - generic [ref=f12e46]:
+            - heading "「智谱清言」Prompt优化大师会盟之旅" [level=2] [ref=f12e48]
+            - generic [ref=f12e49]: 中国计算机学会 & 智谱清言
+            - generic [ref=f12e56]:
+              - paragraph [ref=f12e58]:
+                - generic [ref=f12e59] [cursor=pointer]: 智能算法
+                - generic [ref=f12e60] [cursor=pointer]: 大语言模型
+                - generic [ref=f12e61] [cursor=pointer]: 人工智能
+                - generic [ref=f12e62] [cursor=pointer]: 互联网
+              - generic [ref=f12e63]:
+                - strong [ref=f12e64]: 队伍 / 人数
+                - generic [ref=f12e65]: 840 / 1089
+              - generic [ref=f12e66]:
+                - strong [ref=f12e67]: 奖金
+                - generic [ref=f12e68]: ￥50,000
+        - generic [ref=f12e78]:
+          - generic:
+            - generic [ref=f12e80] [cursor=pointer]: 开赛
+            - generic [ref=f12e81] [cursor=pointer]: 初赛 2023.09.25 ~ 2023.11.27
+            - generic [ref=f12e83] [cursor=pointer]: 决赛 2023.12.15 ~ 2023.12.25
+            - generic [ref=f12e85] [cursor=pointer]: A 榜
+            - generic [ref=f12e87] [cursor=pointer]: B 榜
+            - generic [ref=f12e89] [cursor=pointer]: 结束
+      - generic [ref=f12e92]:
+        - generic [ref=f12e94]:
+          - generic [ref=f12e95]: 报名经典赛
+          - menubar [ref=f12e97]:
+            - menuitem "赛制规则" [ref=f12e98] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f12e99] [cursor=pointer]
+            - menuitem "排行榜" [ref=f12e100] [cursor=pointer]
+            - menuitem "常见问题" [ref=f12e101] [cursor=pointer]
+            - menuitem "邀请有礼" [ref=f12e102] [cursor=pointer]
+        - generic [ref=f12e105]:
+          - generic [ref=f12e106]:
+            - list [ref=f12e109]:
+              - listitem "赛题任务" [ref=f12e110]:
+                - link "赛题任务" [ref=f12e111] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "提交步骤" [ref=f12e112]:
+                - link "提交步骤" [ref=f12e113] [cursor=pointer]:
+                  - /url: "#_16"
+              - listitem "提交示例" [ref=f12e114]:
+                - link "提交示例" [ref=f12e115] [cursor=pointer]:
+                  - /url: "#_22"
+              - listitem "评测标准" [ref=f12e116]:
+                - link "评测标准" [ref=f12e117] [cursor=pointer]:
+                  - /url: "#_32"
+              - listitem "公平竞技" [ref=f12e118]:
+                - link "公平竞技" [ref=f12e119] [cursor=pointer]:
+                  - /url: "#_42"
+            - generic [ref=f12e122]:
+              - heading "赛题任务" [level=3] [ref=f12e123]
+              - paragraph [ref=f12e124]: Prompt也叫提示词，简单的理解成它是向AI大模型传达任务指令的语句，包括文本生成、翻译等任务。简单来说，如果你希望AI大模型按照你的要求完成某项工作，你所使用的指令就是Prompt。
+              - paragraph [ref=f12e125]: • 举例说明：考虑以下场景「为X洗面奶新品撰写」，可能会设置的Prompt如下：
+              - paragraph [ref=f12e126]:
+                - img "智谱改1.png" [ref=f12e127]
+                - img "智谱改2.png" [ref=f12e128]
+              - paragraph [ref=f12e129]:
+                - text: Prompt好坏直接影响生成文本的质量，在本次智谱清言Prompt大赛中，参赛者需要基于
+                - link "「智谱清言」" [ref=f12e130] [cursor=pointer]:
+                  - /url: https://chatglm.cn/
+                - text: 平台为特定任务场景构建一系列Prompt，使得大语言模型能够为该场景提供高质量回复。此任务的核心在于多次试错理解模型的工作方式，并为其提供输入框架，从而引导模型产生高质量的输出。
+              - paragraph [ref=f12e131]: 本次比赛共设定「工作总结」、「发言稿」、「文献综述」、「活动策划」、「营销文案」五个不同的场景任务。对于每个场景，参赛者需要提交一个Prompt，共提交5个Prompt作为他们的参赛作品。评审过程中，智谱自研的Prompt评估模型将为这五个Prompt分别评估打分，总分将汇总展示，为确定最终的竞赛排名提供依据。
+              - paragraph [ref=f12e132]:
+                - img "123.png" [ref=f12e133]
+              - heading "提交步骤" [level=3] [ref=f12e134]
+              - paragraph [ref=f12e135]:
+                - text: 1.在
+                - link "智谱清言" [ref=f12e136] [cursor=pointer]:
+                  - /url: https://chatglm.cn/
+                - text: 平台上调试完成后，填写【
+                - link "飞书问卷" [ref=f12e137] [cursor=pointer]:
+                  - /url: https://lslfd0slxc.feishu.cn/share/base/form/shrcnkDOA4gBxU046w5zQABon41
+                - text: 】并提交 2.按照【示范案例】格式，将问卷的输入内容【保存为Excel】，并上传至DataFountain平台。 3.提交prompt的顺序需要严格按照题目顺序，分别是：工作总结、发言稿、文献综述、活动策划、营销文案。
+              - heading "提交示例" [level=3] [ref=f12e138]
+              - paragraph [ref=f12e139]: "「工作总结」场景： 请帮我用清晰、完整、逻辑性强的语言，为以下工作内容生成一篇工作总结： 工作时间:$ {工作时间} 工作内容:$ {工作内容} 工作成果:$ {工作成果} 注意：工作总结要全面反映工作情况，突出工作重点和成果 语言表达：简洁明了、条理清晰"
+              - heading "评测标准" [level=3] [ref=f12e140]
+              - paragraph [ref=f12e141]: 在本次比赛中，评分将由智谱自研的Prompt评估模型进行自动化评估。评分侧重于「准确性」、「相关性」、「完整性」、「语言流畅性」、「语言组织结构」五个关键维度： 1.准确性：评估回应是否与给定的信息或事实相符，以及是否没有误导或错误的内容。 2.相关性：判断回应内容是否与prompt的主题和要求紧密相关，避免偏离主题或包含无关的信息。 3.完整性：评估回应是否全面地涵盖了prompt的所有要求和方面，没有遗漏关键信息。 4.语言流畅性：检查回应的语言是否自然、连贯，没有语法或拼写错误。 5.语言组织结构：评估回应的结构是否有逻辑，内容是否组织得当，使读者容易理解。 该Prompt评估模型得到了大量数据集的支持和训练，确保其判断的精准度和可靠性。在每个场景任务背后，都有20条由智谱内部验证并在上述五个维度上表现优异的Prompt数据集作为参考标准。为保证比赛的透明性和公正性，这些数据集将在赛后向公众公布。
+              - heading "公平竞技" [level=3] [ref=f12e142]
+              - paragraph [ref=f12e143]: 1.参赛团队需共同维护竞赛环境的公平公正，禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩与排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，一经发现将取消比赛成绩并严肃处理。 2.DataFountain基于自动化反作弊系统、结合人工审核，赛中动态反违规、反作弊，若收到团队封禁通知，可在指定页面申诉。
+          - text: 
+    - text:   
+  - contentinfo [ref=f12e144]:
+    - generic [ref=f12e145]:
+      - generic [ref=f12e146]:
+        - generic [ref=f12e147]:
+          - generic [ref=f12e148]: 产品与服务
+          - link "案例学习" [ref=f12e150] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f12e152] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f12e154] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f12e156] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f12e157]:
+          - generic [ref=f12e158]: 关于我们
+          - link "关于DF" [ref=f12e160] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f12e162] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f12e164] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f12e166] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f12e167]:
+          - generic [ref=f12e168]: 商务合作
+          - generic [ref=f12e169]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f12e171] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f12e172]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f12e173]: 办赛咨询微信
+        - generic [ref=f12e176]: 官方公众号
+        - generic [ref=f12e179]: 选手交流群
+        - generic [ref=f12e182]:
+          - link "我要办赛" [ref=f12e183] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f12e185] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f12e187]:
+        - generic [ref=f12e188]: 合作伙伴
+        - list [ref=f12e189]:
+          - listitem [ref=f12e190]:
+            - generic [ref=f12e191]: 中国计算机学会
+            - generic [ref=f12e192]: OPPO
+          - listitem [ref=f12e193]:
+            - generic [ref=f12e194]: 北京市经信局
+            - generic [ref=f12e195]: 华为
+          - listitem [ref=f12e196]:
+            - generic [ref=f12e197]: 国家电投
+            - generic [ref=f12e198]: 蚂蚁金服
+          - listitem [ref=f12e199]:
+            - generic [ref=f12e200]: 国家电网
+            - generic [ref=f12e201]: 腾讯
+          - listitem [ref=f12e202]:
+            - generic [ref=f12e203]: 中国气象局
+            - generic [ref=f12e204]: 京东
+          - listitem [ref=f12e205]:
+            - generic [ref=f12e206]: 航天科工集团
+            - generic [ref=f12e207]: 平安产险
+          - listitem [ref=f12e208]:
+            - generic [ref=f12e209]: 鹏城实验室
+            - generic [ref=f12e210]: 清华大学
+          - listitem [ref=f12e211]:
+            - generic [ref=f12e212]: 兴业银行
+            - generic [ref=f12e213]: 中国人民大学
+          - listitem [ref=f12e214]:
+            - generic [ref=f12e215]: 建设银行
+            - generic [ref=f12e216]: 北京科技大学
+          - listitem [ref=f12e217]:
+            - generic [ref=f12e218]: 中原银行
+            - generic [ref=f12e219]: 闽江学院
+      - generic [ref=f12e220]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f12e221] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f12e222] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f12e224]:
+    - listitem [ref=f12e225] [cursor=pointer]:
+      - generic [ref=f12e227]:
+        - generic [ref=f12e228]: 
+        - generic [ref=f12e229]: 关注我们
+    - listitem [ref=f12e230] [cursor=pointer]:
+      - generic [ref=f12e232]:
+        - generic [ref=f12e233]: 
+        - generic [ref=f12e234]: 联系我们
+    - listitem [ref=f12e235] [cursor=pointer]:
+      - link " 意见反馈" [ref=f12e236]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f12e237]: 
+        - generic [ref=f12e238]: 意见反馈
+    - listitem: 

@@ -1,0 +1,224 @@
+- generic [ref=f74e4]:
+  - banner [ref=f74e6]:
+    - navigation [ref=f74e7]:
+      - generic [ref=f74e8]:
+        - link [ref=f74e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f74e12]:
+            - listitem [ref=f74e13]:
+              - link "首页" [ref=f74e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f74e15]:
+              - link "竞赛" [ref=f74e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f74e17]:
+              - link "实训" [ref=f74e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f74e19]:
+              - link "社区" [ref=f74e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f74e21]:
+              - link "数据集" [ref=f74e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f74e23]:
+              - link "活动" [ref=f74e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f74e25]
+            - listitem [ref=f74e27]:
+              - link "我要办赛" [ref=f74e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f74e29]:
+            - listitem [ref=f74e31] [cursor=pointer]: 中文
+            - listitem [ref=f74e33] [cursor=pointer]: 工作台
+            - listitem [ref=f74e34]:
+              - button "登录" [ref=f74e35] [cursor=pointer]
+              - button "注册" [ref=f74e36] [cursor=pointer]
+  - generic [ref=f74e38]:
+    - generic [ref=f74e39]:
+      - generic [ref=f74e41]:
+        - generic [ref=f74e42]:
+          - generic [ref=f74e43]: 经典赛
+          - generic [ref=f74e46]:
+            - heading "智能人机交互自然语言理解" [level=2] [ref=f74e48]
+            - generic [ref=f74e49]: 中国计算机学会 & 中国中文信息学会 & 中国移动研究院
+            - generic [ref=f74e56]:
+              - paragraph [ref=f74e58]:
+                - generic [ref=f74e59] [cursor=pointer]: 智能算法
+                - generic [ref=f74e60] [cursor=pointer]: 对话系统
+                - generic [ref=f74e61] [cursor=pointer]: 大数据
+              - generic [ref=f74e62]:
+                - strong [ref=f74e63]: 队伍 / 人数
+                - generic [ref=f74e64]: 447 / 495
+              - generic [ref=f74e65]:
+                - strong [ref=f74e66]: 奖金
+                - generic [ref=f74e67]: ￥25,000
+        - generic [ref=f74e75]:
+          - generic:
+            - generic [ref=f74e77] [cursor=pointer]: 开赛
+            - generic [ref=f74e78] [cursor=pointer]: 初赛 2021.07.19 ~ 2021.09.24
+            - generic [ref=f74e80] [cursor=pointer]: A 榜
+            - generic [ref=f74e82] [cursor=pointer]: B 榜
+            - generic [ref=f74e84] [cursor=pointer]: 结束
+      - generic [ref=f74e87]:
+        - generic [ref=f74e89]:
+          - generic [ref=f74e90]: 报名经典赛
+          - menubar [ref=f74e92]:
+            - menuitem "赛制规则" [ref=f74e93] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f74e94] [cursor=pointer]
+            - menuitem "排行榜" [ref=f74e95] [cursor=pointer]
+            - menuitem "交流讨论" [ref=f74e96] [cursor=pointer]
+            - menuitem "常见问题" [ref=f74e97] [cursor=pointer]
+        - generic [ref=f74e99]:
+          - generic [ref=f74e100]:
+            - list [ref=f74e103]:
+              - listitem "数据简介" [ref=f74e104]:
+                - link "数据简介" [ref=f74e105] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "数据说明" [ref=f74e106]:
+                - link "数据说明" [ref=f74e107] [cursor=pointer]:
+                  - /url: "#_6"
+              - listitem "提交示例" [ref=f74e108]:
+                - link "提交示例" [ref=f74e109] [cursor=pointer]:
+                  - /url: "#_16"
+              - listitem "评测标准" [ref=f74e110]:
+                - link "评测标准" [ref=f74e111] [cursor=pointer]:
+                  - /url: "#_21"
+            - generic [ref=f74e112]:
+              - generic [ref=f74e113]:
+                - generic [ref=f74e114]:
+                  - paragraph [ref=f74e115]: 2021/07/19 12:27:36 赛题数据
+                  - paragraph [ref=f74e116]:
+                    - generic [ref=f74e118]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f74e119]: 
+                    - text: "A榜测试集 - MD5: 6A72203B652E6EFDEBF81A89272F8F3B"
+                - generic [ref=f74e120]:
+                  - paragraph [ref=f74e121]: 2021/07/19 12:28:03 赛题数据
+                  - paragraph [ref=f74e122]:
+                    - generic [ref=f74e124]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f74e125]: 
+                    - text: "训练集 - MD5: C1310D287763E21EBB554F58459476C6"
+                - generic [ref=f74e126]:
+                  - paragraph [ref=f74e127]: 2021/09/23 18:37:52 赛题数据
+                  - paragraph [ref=f74e128]:
+                    - generic [ref=f74e130]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f74e131]: 
+                    - text: "B榜测试集 - MD5: AA8CF42F4C937AAADBF5915214A2172C"
+                - generic [ref=f74e132]:
+                  - paragraph [ref=f74e133]: 2021/07/23 15:17:09 提交样例
+                  - paragraph [ref=f74e134]:
+                    - generic [ref=f74e136]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f74e137]: 
+                    - text: "提交样例 - MD5: E9C347EAF2DDDBA137FF1136351C421C"
+              - generic [ref=f74e139]:
+                - heading "数据简介" [level=4] [ref=f74e140]
+                - paragraph [ref=f74e141]: 数据集包含用户与音箱等智能设备进行单轮对话的文本数据，包含共11个意图类别，共计约47个槽位类型。 注：本赛题允许使用外部数据集。
+                - heading "数据说明" [level=4] [ref=f74e142]
+                - paragraph [ref=f74e143]: 竞赛数据以json格式存储，包括train.json及test.json两个文件。 train.json为训练数据，共约9100条，其文本由ASR语音识别技术转写得到，因此可能需要进一步处理，文本标注包含用户意图、槽位及槽值三个字段，具体数据构成如下： 1）基础任务数据：包含9个意图类别，共约9000条，各类别数据分布均衡。 2）小样本任务数据：包含2个意图类别，每个意图类别含标注数据约50条，且任意一个意图类别和槽位至少被5条语料覆盖。 3）域外检测任务数据：不提供训练数据，将以上11个类别之外的数据识别为“Other”意图类别即可，不需进行槽位填充。 test.json为测试数据，A、B榜数据各3000条，共约6000条。
+                - heading "提交示例" [level=4] [ref=f74e144]
+                - paragraph [ref=f74e145]: 提交测试格式为json格式，使用UTF-8编码，包含数据编号、意图、槽位及槽值四个字段，具体格式可参考示例文件。
+                - heading "评测标准" [level=4] [ref=f74e146]
+                - paragraph [ref=f74e147]:
+                  - text: 本赛题输出意图识别准确率、槽位F1值、句准确率三项指标，最终比赛排名以句准确率指标为准，其余两项指标成绩作为参考，小样本学习及域外检测两项子任务的各项指标将公布作为参考。具体评测指标如下： 1）意图识别准确率（Intent Accuracy）：对识别结果中“意图”字段进行评判。
+                  - img "公式1.png" [ref=f74e148]
+                  - text: 2）槽位F1值：对于识别结果中“槽位:槽值”字段进行评判。
+                  - img "公式2.png" [ref=f74e149]
+                  - text: 注：①槽位填充与意图识别结果相关，如意图类别预测错误，则该样本槽位填充结果均记为FP。②对于槽位F1值指标，采用精准匹配对“槽位：槽值”键值对整体进行评判，如槽位及槽值中任意一项预测错误，则该样本槽位填充结果记为FP。 3）句准确率（Sentence Accuracy）：对模型意图识别及槽位填充结果进行综合评判，仅当意图预测正确且各槽位填充均正确时，认定该样本预测正确，否则认定为预测错误。
+                  - img "公式3.png" [ref=f74e150]
+          - text: 
+    - text:   
+  - contentinfo [ref=f74e151]:
+    - generic [ref=f74e152]:
+      - generic [ref=f74e153]:
+        - generic [ref=f74e154]:
+          - generic [ref=f74e155]: 产品与服务
+          - link "案例学习" [ref=f74e157] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f74e159] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f74e161] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f74e163] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f74e164]:
+          - generic [ref=f74e165]: 关于我们
+          - link "关于DF" [ref=f74e167] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f74e169] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f74e171] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f74e173] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f74e174]:
+          - generic [ref=f74e175]: 商务合作
+          - generic [ref=f74e176]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f74e178] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f74e179]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f74e180]: 办赛咨询微信
+        - generic [ref=f74e183]: 官方公众号
+        - generic [ref=f74e186]: 选手交流群
+        - generic [ref=f74e189]:
+          - link "我要办赛" [ref=f74e190] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f74e192] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f74e194]:
+        - generic [ref=f74e195]: 合作伙伴
+        - list [ref=f74e196]:
+          - listitem [ref=f74e197]:
+            - generic [ref=f74e198]: 中国计算机学会
+            - generic [ref=f74e199]: OPPO
+          - listitem [ref=f74e200]:
+            - generic [ref=f74e201]: 北京市经信局
+            - generic [ref=f74e202]: 华为
+          - listitem [ref=f74e203]:
+            - generic [ref=f74e204]: 国家电投
+            - generic [ref=f74e205]: 蚂蚁金服
+          - listitem [ref=f74e206]:
+            - generic [ref=f74e207]: 国家电网
+            - generic [ref=f74e208]: 腾讯
+          - listitem [ref=f74e209]:
+            - generic [ref=f74e210]: 中国气象局
+            - generic [ref=f74e211]: 京东
+          - listitem [ref=f74e212]:
+            - generic [ref=f74e213]: 航天科工集团
+            - generic [ref=f74e214]: 平安产险
+          - listitem [ref=f74e215]:
+            - generic [ref=f74e216]: 鹏城实验室
+            - generic [ref=f74e217]: 清华大学
+          - listitem [ref=f74e218]:
+            - generic [ref=f74e219]: 兴业银行
+            - generic [ref=f74e220]: 中国人民大学
+          - listitem [ref=f74e221]:
+            - generic [ref=f74e222]: 建设银行
+            - generic [ref=f74e223]: 北京科技大学
+          - listitem [ref=f74e224]:
+            - generic [ref=f74e225]: 中原银行
+            - generic [ref=f74e226]: 闽江学院
+      - generic [ref=f74e227]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f74e228] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f74e229] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f74e231]:
+    - listitem [ref=f74e232] [cursor=pointer]:
+      - generic [ref=f74e234]:
+        - generic [ref=f74e235]: 
+        - generic [ref=f74e236]: 关注我们
+    - listitem [ref=f74e237] [cursor=pointer]:
+      - generic [ref=f74e239]:
+        - generic [ref=f74e240]: 
+        - generic [ref=f74e241]: 联系我们
+    - listitem [ref=f74e242] [cursor=pointer]:
+      - link " 意见反馈" [ref=f74e243]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f74e244]: 
+        - generic [ref=f74e245]: 意见反馈
+    - listitem: 

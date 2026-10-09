@@ -1,0 +1,341 @@
+- generic [ref=f28e4]:
+  - banner [ref=f28e6]:
+    - navigation [ref=f28e7]:
+      - generic [ref=f28e8]:
+        - link [ref=f28e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f28e12]:
+            - listitem [ref=f28e13]:
+              - link "首页" [ref=f28e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f28e15]:
+              - link "竞赛" [ref=f28e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f28e17]:
+              - link "实训" [ref=f28e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f28e19]:
+              - link "社区" [ref=f28e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f28e21]:
+              - link "数据集" [ref=f28e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f28e23]:
+              - link "活动" [ref=f28e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f28e25]
+            - listitem [ref=f28e27]:
+              - link "我要办赛" [ref=f28e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f28e29]:
+            - listitem [ref=f28e31] [cursor=pointer]: 中文
+            - listitem [ref=f28e33] [cursor=pointer]: 工作台
+            - listitem [ref=f28e34]:
+              - button "登录" [ref=f28e35] [cursor=pointer]
+              - button "注册" [ref=f28e36] [cursor=pointer]
+  - generic [ref=f28e38]:
+    - generic [ref=f28e39]:
+      - generic [ref=f28e42]:
+        - generic [ref=f28e43]: 训练赛
+        - generic [ref=f28e46]:
+          - heading "多语言混合模型机器翻译挑战赛" [level=2] [ref=f28e48]
+          - generic [ref=f28e49]: 中国计算机学会
+          - generic [ref=f28e56]:
+            - paragraph [ref=f28e58]:
+              - generic [ref=f28e59] [cursor=pointer]: 智能算法
+              - generic [ref=f28e60] [cursor=pointer]: 机器翻译
+              - generic [ref=f28e61] [cursor=pointer]: 大数据
+            - generic [ref=f28e62]:
+              - strong [ref=f28e63]: 队伍 / 人数
+              - generic [ref=f28e64]: 159 / 192
+            - generic [ref=f28e65]:
+              - strong [ref=f28e66]: 奖励
+              - generic [ref=f28e67]: CCF权威证书
+      - generic [ref=f28e69]:
+        - generic [ref=f28e71]:
+          - generic [ref=f28e72]: 报名参赛
+          - menubar [ref=f28e74]:
+            - menuitem "赛制规则" [ref=f28e75] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f28e76] [cursor=pointer]
+            - menuitem "排行榜" [ref=f28e77] [cursor=pointer]
+            - menuitem "常见问题" [ref=f28e78] [cursor=pointer]
+            - menuitem "邀请有礼" [ref=f28e79] [cursor=pointer]
+        - generic [ref=f28e82]:
+          - generic [ref=f28e83]:
+            - list [ref=f28e86]:
+              - listitem "数据简介" [ref=f28e87]:
+                - link "数据简介" [ref=f28e88] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "数据说明" [ref=f28e89]:
+                - link "数据说明" [ref=f28e90] [cursor=pointer]:
+                  - /url: "#_8"
+              - listitem "提交要求" [ref=f28e91]:
+                - link "提交要求" [ref=f28e92] [cursor=pointer]:
+                  - /url: "#_20"
+              - listitem "提交示例" [ref=f28e93]:
+                - link "提交示例" [ref=f28e94] [cursor=pointer]:
+                  - /url: "#_26"
+              - listitem "评测标准" [ref=f28e95]:
+                - link "评测标准" [ref=f28e96] [cursor=pointer]:
+                  - /url: "#_31"
+            - generic [ref=f28e97]:
+              - generic [ref=f28e98]:
+                - generic [ref=f28e99]:
+                  - paragraph [ref=f28e100]: 2023/10/14 18:27:05 赛题数据
+                  - paragraph [ref=f28e101]:
+                    - generic [ref=f28e103]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f28e104]: 
+                    - text: "train - MD5: 554594B12689BC41909CBA7DD209C34E"
+                - generic [ref=f28e105]:
+                  - paragraph [ref=f28e106]: 2023/10/14 18:27:43 赛题数据
+                  - paragraph [ref=f28e107]:
+                    - generic [ref=f28e109]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f28e110]: 
+                    - text: "dev - MD5: E3394727FEE10BA96A3504942BF03E20"
+                - generic [ref=f28e111]:
+                  - paragraph [ref=f28e112]: 2023/10/14 18:28:12 赛题数据
+                  - paragraph [ref=f28e113]:
+                    - generic [ref=f28e115]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f28e116]: 
+                    - text: "test - MD5: 7FF93664C5711BDCE1BB3C2D5A830D8D"
+                - generic [ref=f28e117]:
+                  - paragraph [ref=f28e118]: 2023/10/14 18:28:49 赛题数据
+                  - paragraph [ref=f28e119]:
+                    - generic [ref=f28e121]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f28e122]: 
+                    - text: "submit_example - MD5: 7E5FACAEF2A6363D8FE46612B2C87F4D"
+              - generic [ref=f28e124]:
+                - heading "数据简介" [level=3] [ref=f28e125]
+                - paragraph [ref=f28e126]: 训练集：中英、中西班牙、中法、中俄双语数据各20万双语句对 开发集：中英、中西班牙、中法、中俄双语数据各500双语句对 测试集：中英、中西班牙、中法、中俄双语数据各500双语句对（注：参赛队伍只发放中文源语言） 以上所有数据皆来源于OPUS。
+                - heading "数据说明" [level=3] [ref=f28e127]
+                - paragraph [ref=f28e128]: 数据文件夹包含3个文件夹，依次为：
+                - table [ref=f28e129]:
+                  - rowgroup [ref=f28e130]:
+                    - row [ref=f28e131]:
+                      - columnheader "文件类别" [ref=f28e132]
+                      - columnheader "文件名" [ref=f28e133]
+                      - columnheader "文件内容" [ref=f28e134]
+                  - rowgroup [ref=f28e135]:
+                    - row [ref=f28e136]:
+                      - cell "训练集 train" [ref=f28e137]
+                      - cell "train.zh2en train.zh2es train.zh2fr train.zh2ru" [ref=f28e138]
+                      - cell "train.zh2en包含20万中英双语句对、 train.zh2es包含20万中西班牙双语句对、 train.zh2fr包含20万中法双语句对、 train.zh2ru包含20万中俄双语句对" [ref=f28e139]
+                    - row [ref=f28e140]:
+                      - cell "开发集 dev" [ref=f28e141]
+                      - cell "dev.zh2en dev.zh2es dev.zh2fr dev.zh2ru" [ref=f28e142]
+                      - cell "开发集，中英双语句对、中西班牙双语句、中法双语句对、中俄双语句对各500条。" [ref=f28e143]
+                    - row [ref=f28e144]:
+                      - cell "测试集 test" [ref=f28e145]
+                      - cell "test-en.zh test-es.zh test-fr.zh test-ru.zh" [ref=f28e146]
+                      - cell "test-en.zh用于中英测试中文单语500条、 test-es.zh用于中西班牙测试中文单语500条、 test-fr.zh用于中法测试中文单语500条、 test-ru.zh用于中俄测试中文单语500条。" [ref=f28e147]
+                - paragraph [ref=f28e148]: 注意：测评阶段测试集只发放中文源语言 每个双语文件，文件内内容为“中文+\t+外语”,文件编码皆采用UTF-8编码方式。
+                - heading "提交要求" [level=3] [ref=f28e149]
+                - paragraph [ref=f28e150]: 建议提交方式：txt结果提交：针对算法竞赛，参赛者以txt文件格式，结果文件提交格式应符合评测程序读取文件要求，提交模型结果到大数据竞赛平台，平台进行在线评分，实时排名。
+                - heading "提交示例" [level=3] [ref=f28e151]
+                - paragraph [ref=f28e152]:
+                  - text: 提交文件为submit_example.txt,要求每一行与源语对译，提交文件采用UTF-8编码。
+                  - img "图片1.png" [ref=f28e153]
+                - heading "评测标准" [level=3] [ref=f28e154]
+                - paragraph [ref=f28e155]:
+                  - text: 本次比赛将依据参赛队伍提交的测试集翻译结果文件，采用自动评价指标BLEU-4进行评价,具体工具使用sacrebleu开源版本。 计算公式如下：
+                  - math [ref=f28e156]:
+                    - generic [ref=f28e157]: b
+                    - generic [ref=f28e158]: l
+                    - generic [ref=f28e159]: e
+                    - generic [ref=f28e160]:
+                      - generic [ref=f28e161]: u
+                      - generic [ref=f28e162]: "4"
+                    - generic [ref=f28e164]: =
+                    - generic [ref=f28e165]:
+                      - generic [ref=f28e166]:
+                        - generic [ref=f28e169]:
+                          - generic [ref=f28e170]: ∑
+                          - generic [ref=f28e171]:
+                            - generic [ref=f28e172]: c
+                            - generic [ref=f28e173]: ∈
+                            - generic [ref=f28e174]: c
+                            - generic [ref=f28e175]: a
+                            - generic [ref=f28e176]: "n"
+                            - generic [ref=f28e177]: d
+                            - generic [ref=f28e178]: i
+                            - generic [ref=f28e179]: d
+                            - generic [ref=f28e180]: a
+                            - generic [ref=f28e181]: t
+                            - generic [ref=f28e182]: e
+                            - generic [ref=f28e183]: s
+                        - generic [ref=f28e186]:
+                          - generic [ref=f28e187]: ∑
+                          - generic [ref=f28e188]:
+                            - generic [ref=f28e189]: "4"
+                            - generic [ref=f28e190]: −
+                            - generic [ref=f28e191]: g
+                            - generic [ref=f28e192]: r
+                            - generic [ref=f28e193]: a
+                            - generic [ref=f28e194]: m
+                            - generic [ref=f28e195]: ∈
+                            - generic [ref=f28e196]: c
+                        - generic [ref=f28e197]: C
+                        - generic [ref=f28e198]: o
+                        - generic [ref=f28e199]: u
+                        - generic [ref=f28e200]: "n"
+                        - generic [ref=f28e201]:
+                          - generic [ref=f28e202]: t
+                          - generic [ref=f28e203]:
+                            - generic [ref=f28e204]: c
+                            - generic [ref=f28e205]: l
+                            - generic [ref=f28e206]: i
+                            - generic [ref=f28e207]: p
+                        - generic [ref=f28e208]: (
+                        - generic [ref=f28e209]: "4"
+                        - generic [ref=f28e210]: −
+                        - generic [ref=f28e211]: g
+                        - generic [ref=f28e212]: r
+                        - generic [ref=f28e213]: a
+                        - generic [ref=f28e214]: m
+                        - generic [ref=f28e215]: )
+                      - generic [ref=f28e216]:
+                        - generic [ref=f28e219]:
+                          - generic [ref=f28e220]: ∑
+                          - generic [ref=f28e221]:
+                            - generic [ref=f28e222]:
+                              - generic [ref=f28e223]: c
+                              - generic [ref=f28e224]: ′
+                            - generic [ref=f28e225]: ∈
+                            - generic [ref=f28e226]: c
+                            - generic [ref=f28e227]: a
+                            - generic [ref=f28e228]: "n"
+                            - generic [ref=f28e229]: d
+                            - generic [ref=f28e230]: i
+                            - generic [ref=f28e231]: d
+                            - generic [ref=f28e232]: a
+                            - generic [ref=f28e233]: t
+                            - generic [ref=f28e234]: e
+                            - generic [ref=f28e235]: s
+                        - generic [ref=f28e238]:
+                          - generic [ref=f28e239]: ∑
+                          - generic [ref=f28e240]:
+                            - generic [ref=f28e241]: "4"
+                            - generic [ref=f28e242]: −
+                            - generic [ref=f28e243]: g
+                            - generic [ref=f28e244]: r
+                            - generic [ref=f28e245]: a
+                            - generic [ref=f28e246]:
+                              - generic [ref=f28e247]: m
+                              - generic [ref=f28e248]: ′
+                            - generic [ref=f28e249]: ∈
+                            - generic [ref=f28e250]:
+                              - generic [ref=f28e251]: c
+                              - generic [ref=f28e252]: ′
+                        - generic [ref=f28e253]: C
+                        - generic [ref=f28e254]: o
+                        - generic [ref=f28e255]: u
+                        - generic [ref=f28e256]: "n"
+                        - generic [ref=f28e257]: t
+                        - generic [ref=f28e258]: (
+                        - generic [ref=f28e259]: "4"
+                        - generic [ref=f28e260]: −
+                        - generic [ref=f28e261]: g
+                        - generic [ref=f28e262]: r
+                        - generic [ref=f28e263]: a
+                        - generic [ref=f28e264]:
+                          - generic [ref=f28e265]: m
+                          - generic [ref=f28e266]: ′
+                        - generic [ref=f28e267]: )
+          - text: 
+    - text:   
+  - contentinfo [ref=f28e268]:
+    - generic [ref=f28e269]:
+      - generic [ref=f28e270]:
+        - generic [ref=f28e271]:
+          - generic [ref=f28e272]: 产品与服务
+          - link "案例学习" [ref=f28e274] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f28e276] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f28e278] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f28e280] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f28e281]:
+          - generic [ref=f28e282]: 关于我们
+          - link "关于DF" [ref=f28e284] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f28e286] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f28e288] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f28e290] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f28e291]:
+          - generic [ref=f28e292]: 商务合作
+          - generic [ref=f28e293]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f28e295] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f28e296]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f28e297]: 办赛咨询微信
+        - generic [ref=f28e300]: 官方公众号
+        - generic [ref=f28e303]: 选手交流群
+        - generic [ref=f28e306]:
+          - link "我要办赛" [ref=f28e307] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f28e309] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f28e311]:
+        - generic [ref=f28e312]: 合作伙伴
+        - list [ref=f28e313]:
+          - listitem [ref=f28e314]:
+            - generic [ref=f28e315]: 中国计算机学会
+            - generic [ref=f28e316]: OPPO
+          - listitem [ref=f28e317]:
+            - generic [ref=f28e318]: 北京市经信局
+            - generic [ref=f28e319]: 华为
+          - listitem [ref=f28e320]:
+            - generic [ref=f28e321]: 国家电投
+            - generic [ref=f28e322]: 蚂蚁金服
+          - listitem [ref=f28e323]:
+            - generic [ref=f28e324]: 国家电网
+            - generic [ref=f28e325]: 腾讯
+          - listitem [ref=f28e326]:
+            - generic [ref=f28e327]: 中国气象局
+            - generic [ref=f28e328]: 京东
+          - listitem [ref=f28e329]:
+            - generic [ref=f28e330]: 航天科工集团
+            - generic [ref=f28e331]: 平安产险
+          - listitem [ref=f28e332]:
+            - generic [ref=f28e333]: 鹏城实验室
+            - generic [ref=f28e334]: 清华大学
+          - listitem [ref=f28e335]:
+            - generic [ref=f28e336]: 兴业银行
+            - generic [ref=f28e337]: 中国人民大学
+          - listitem [ref=f28e338]:
+            - generic [ref=f28e339]: 建设银行
+            - generic [ref=f28e340]: 北京科技大学
+          - listitem [ref=f28e341]:
+            - generic [ref=f28e342]: 中原银行
+            - generic [ref=f28e343]: 闽江学院
+      - generic [ref=f28e344]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f28e345] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f28e346] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f28e348]:
+    - listitem [ref=f28e349] [cursor=pointer]:
+      - generic [ref=f28e351]:
+        - generic [ref=f28e352]: 
+        - generic [ref=f28e353]: 关注我们
+    - listitem [ref=f28e354] [cursor=pointer]:
+      - generic [ref=f28e356]:
+        - generic [ref=f28e357]: 
+        - generic [ref=f28e358]: 联系我们
+    - listitem [ref=f28e359] [cursor=pointer]:
+      - link " 意见反馈" [ref=f28e360]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f28e361]: 
+        - generic [ref=f28e362]: 意见反馈
+    - listitem: 

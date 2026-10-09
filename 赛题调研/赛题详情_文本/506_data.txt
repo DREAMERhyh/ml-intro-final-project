@@ -1,0 +1,83 @@
+javascript:;
+【首届】工业安全生产环境违规使用手机的识别
+中国计算机学会 & 大数据协同安全技术国家工程研究中心 & 360集团
+异常检测
+互联网
+队伍 / 人数
+755 / 811
+CCF会员名额&平台电子
+初赛 2022.06.06 ~ 2022.08.20
+赛制规则
+数据与评测
+排行榜
+交流讨论
+数据简介
+"#_0"
+"#_4"
+"#_19"
+提交示例
+"#_32"
+"#_51"
+2022/06/06 14:48:54 赛题数据
+（报名后可下载数据）
+"training_dataset - MD5: 32f7aa6529ae962b9b238e24565d24a7"
+2022/06/06 14:50:44 赛题数据
+（报名后可下载数据）
+"test_dataset - MD5: 4f7d8d688968f9f291c1ab114bec4b68"
+2022/06/06 14:54:06 提交样例
+（报名后可下载数据）
+"submit_example - MD5: f876828c92396b27428a24d87ba8d586"
+数据简介
+训练集和测试集，有含手机或不含手机的图片。
+train.zip：
+训练集图片，包含正例和反例数据。0_phone表示正例图片目录，1_no_phone表示反例图片目录，详细数据说明参考压缩包内的readme.txt文件
+"test1.zip:"
+初赛A榜测试集，主要包含以下文件 1.images:测试集原图片 2.readme.txt 测试集说明文件
+test2.zip：
+初赛B榜测试集，目录结构同test1。 对训练数据和预训练模型的说明： 1：禁止使用比赛数据以外的其他手机相关数据 2：可以使用预训练模型，预训练模型只能使用基于coco，ImageNet等公开数据集的预训练模型。
+初赛A，B榜提交测试结果csv文件,csv文件提交格式如下 predict_result.csv
+image_name,class_id yRjeNfUoIzhDQlvq6n1tiFd0Gr3MB2Sb.jpg,1 QPbpKEvtqY5GNnWf41ZVTljkihamzLU.jpg,0
+1.第1列对应测试数据的样本图片名称，第2该图片对应的分类id，其中phone（0），no_phone(1) 2.文件名格式和内容格式不符合格式、测试样本条数不全的测试结果视作无效结果。
+提交示例
+image_name
+class_id
+yRjeNfUoIzhDQlvq6n1tiFd0Gr3MB2Sb.jpg
+JQPbpKEvtqY5GNnWf41ZVTljkihamzLU.jpg
+5qzOcoIJuYUE0baWVTmX2KpRgHBsiC8L.jpg
+TaPJ2sLQ9EdBt5nqxFgphcirj6fumIbR.jpg
+kzxJUfHnRo1hSV0vs2TZAc9bIPeq8gy5.jpg
+hmsuAMwbW7fB2vgKoSOtTCkLQNGx3Xay.jpg
+dv8JClyRcoOHT5NubZzL3KIrh07kAG2q.jpg
+NuSCgX7hTUEincvpzyBs98653jWPamJx.jpg
+7GzFBeO3hogsQbPTdSEip6j0xNWZ1KDL.jpg
+gOaFowlzj6TsQkHqudUJcMtvIGNh5m4b.jpg
+JTL8fkeYpEFCuwVnj0SaH4t2dMKDRZBv.jpg
+uATWlzdpFne8trID6EiJyo2ZMPSgmQ3R.jpg
+UTyDlj8MhBNWkpZFw2exXuO9vzscKGiY.jpg
+精度说明： TP：正例预测正确的个数 FP：负例预测错误的个数 TN：负例预测正确的个数 FN：正例预测错误的个数 精确率：Precision=TP/(TP+FP) 召回率：Recall=TP/(TP+FN) F1 score：F1=2 * Precision * Recall/(Precision+Recall) 评估玩手机类F1 score 和非玩手机类F1 score,按照一定权重进行综合计算，计算公式如下 F1 score = 0.6 * phone_f1_score + 0.4 * no_phone_f1_score 按照分数进行排序。 考虑到模型会在边缘设备端应用的适用性，所以参赛团队在做算法选择时要综合考虑模型的资源占用和推理耗时，模型大小的上限不能超过300MB，平均推理耗时不能超过700ms。最终模型大小和推理耗时会做为决赛成绩的加分项决定最终排名。当出现参赛团队得分一致，我们会采用相同真实环境进行测试，模型参数越少，模型预测耗时越短者取胜。
+  
+商务经理 ：张老师
+邮箱 ：contact@datafountain.cn
+mailto:contact@datafountain.cn
+咨询电话：(010) 62381637 / 82249592
+中国计算机学会
+OPPO
+北京市经信局
+国家电投
+蚂蚁金服
+国家电网
+中国气象局
+航天科工集团
+平安产险
+鹏城实验室
+清华大学
+兴业银行
+中国人民大学
+建设银行
+北京科技大学
+中原银行
+闽江学院
+Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+京ICP备2024092277号-3
+京公网安备11010802025622
+ 意见反馈

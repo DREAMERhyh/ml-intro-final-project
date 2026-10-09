@@ -1,0 +1,406 @@
+- generic [ref=f26e4]:
+  - banner [ref=f26e6]:
+    - navigation [ref=f26e7]:
+      - generic [ref=f26e8]:
+        - link [ref=f26e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f26e12]:
+            - listitem [ref=f26e13]:
+              - link "首页" [ref=f26e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f26e15]:
+              - link "竞赛" [ref=f26e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f26e17]:
+              - link "实训" [ref=f26e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f26e19]:
+              - link "社区" [ref=f26e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f26e21]:
+              - link "数据集" [ref=f26e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f26e23]:
+              - link "活动" [ref=f26e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f26e25]
+            - listitem [ref=f26e27]:
+              - link "我要办赛" [ref=f26e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f26e29]:
+            - listitem [ref=f26e31] [cursor=pointer]: 中文
+            - listitem [ref=f26e33] [cursor=pointer]: 工作台
+            - listitem [ref=f26e34]:
+              - button "登录" [ref=f26e35] [cursor=pointer]
+              - button "注册" [ref=f26e36] [cursor=pointer]
+  - generic [ref=f26e38]:
+    - generic [ref=f26e39]:
+      - generic [ref=f26e42]:
+        - generic [ref=f26e43]: 训练赛
+        - generic [ref=f26e46]:
+          - heading "多模态会话情感分析" [level=2] [ref=f26e48]
+          - generic [ref=f26e49]: 中国计算机学会
+          - generic [ref=f26e56]:
+            - paragraph [ref=f26e58]:
+              - generic [ref=f26e59] [cursor=pointer]: 智能算法
+              - generic [ref=f26e60] [cursor=pointer]: 情感分析
+              - generic [ref=f26e61] [cursor=pointer]: 大数据
+            - generic [ref=f26e62]:
+              - strong [ref=f26e63]: 队伍 / 人数
+              - generic [ref=f26e64]: 160 / 186
+            - generic [ref=f26e65]:
+              - strong [ref=f26e66]: 奖励
+              - generic [ref=f26e67]: CCF权威证书
+      - generic [ref=f26e69]:
+        - generic [ref=f26e71]:
+          - generic [ref=f26e72]: 报名参赛
+          - menubar [ref=f26e74]:
+            - menuitem "赛制规则" [ref=f26e75] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f26e76] [cursor=pointer]
+            - menuitem "排行榜" [ref=f26e77] [cursor=pointer]
+            - menuitem "常见问题" [ref=f26e78] [cursor=pointer]
+            - menuitem "邀请有礼" [ref=f26e79] [cursor=pointer]
+        - generic [ref=f26e82]:
+          - generic [ref=f26e83]:
+            - list [ref=f26e86]:
+              - listitem "数据简介" [ref=f26e87]:
+                - link "数据简介" [ref=f26e88] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "数据说明" [ref=f26e89]:
+                - link "数据说明" [ref=f26e90] [cursor=pointer]:
+                  - /url: "#_8"
+              - listitem "提交要求" [ref=f26e91]:
+                - link "提交要求" [ref=f26e92] [cursor=pointer]:
+                  - /url: "#_23"
+              - listitem "提交示例" [ref=f26e93]:
+                - link "提交示例" [ref=f26e94] [cursor=pointer]:
+                  - /url: "#_31"
+              - listitem "评测标准" [ref=f26e95]:
+                - link "评测标准" [ref=f26e96] [cursor=pointer]:
+                  - /url: "#_42"
+            - generic [ref=f26e97]:
+              - generic [ref=f26e98]:
+                - generic [ref=f26e99]:
+                  - paragraph [ref=f26e100]: 2023/10/14 19:50:15 赛题数据
+                  - paragraph [ref=f26e101]:
+                    - generic [ref=f26e103]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f26e104]: 
+                    - text: "audio_features - MD5: AEC1B6ED6C7B572C1178F16D12AAD6EF"
+                - generic [ref=f26e105]:
+                  - paragraph [ref=f26e106]: 2023/10/14 19:50:36 赛题数据
+                  - paragraph [ref=f26e107]:
+                    - generic [ref=f26e109]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f26e110]: 
+                    - text: "IDs - MD5: CC7B7E4F8BAB7684D58774D9100FD952"
+                - generic [ref=f26e111]:
+                  - paragraph [ref=f26e112]: 2023/10/14 19:50:55 赛题数据
+                  - paragraph [ref=f26e113]:
+                    - generic [ref=f26e115]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f26e116]: 
+                    - text: "Speakers - MD5: 61CE379A06F0BBBA00E9877B9FD5CD7D"
+                - generic [ref=f26e117]:
+                  - paragraph [ref=f26e118]: 2023/10/14 19:51:17 赛题数据
+                  - paragraph [ref=f26e119]:
+                    - generic [ref=f26e121]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f26e122]: 
+                    - text: "test_ids - MD5: 5B0E438CD487C63D3E4CD2CA90072A66"
+                - generic [ref=f26e123]:
+                  - paragraph [ref=f26e124]: 2023/10/14 19:51:50 赛题数据
+                  - paragraph [ref=f26e125]:
+                    - generic [ref=f26e127]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f26e128]: 
+                    - text: "text_features - MD5: B92D4F44592767403E58979A40A9EAC0"
+                - generic [ref=f26e129]:
+                  - paragraph [ref=f26e130]: 2023/10/14 19:52:07 赛题数据
+                  - paragraph [ref=f26e131]:
+                    - generic [ref=f26e133]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f26e134]: 
+                    - text: "train_ids - MD5: A179564B9A9BC7B7F73FFCBFC3A9033B"
+                - generic [ref=f26e135]:
+                  - paragraph [ref=f26e136]: 2023/10/14 19:52:25 赛题数据
+                  - paragraph [ref=f26e137]:
+                    - generic [ref=f26e139]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f26e140]: 
+                    - text: "train_label - MD5: F23E5A7D99EDCE2420F413BE3E011883"
+                - generic [ref=f26e141]:
+                  - paragraph [ref=f26e142]: 2023/10/14 19:52:44 赛题数据
+                  - paragraph [ref=f26e143]:
+                    - generic [ref=f26e145]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f26e146]: 
+                    - text: "visual_features - MD5: 3F7331AD382EFD25777839C4797DCB20"
+                - generic [ref=f26e147]:
+                  - paragraph [ref=f26e148]: 2023/12/12 14:52:50 赛题数据
+                  - paragraph [ref=f26e149]:
+                    - generic [ref=f26e151]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f26e152]: 
+                    - text: "最终数据 - MD5: A7E390F05A1003256A21B7BA487F1461"
+              - generic [ref=f26e154]:
+                - heading "数据简介" [level=3] [ref=f26e155]
+                - paragraph [ref=f26e156]: IEMOCAP（Interactive Emotional Dyadic Motion Capture）是一个常用的情绪识别研究数据集，其由美国南加州大学的SAIL实验室创建，并于2003年至2005年之间收集。 IEMOCAP数据集的目标是为多模态情感识别提供一个资源丰富、真实生动的数据集，以实现情绪在交互式对话中的自然表达和识别。数据集主要基于采集到的大量脸部动作捕捉、音频和文本记录。该数据集包含来自10对演员（5男5女）进行的大约12小时的自然面对面对话，并分成了151段对话。每段对话都有所对应的ID标识符、每段对话的男女对话顺序、每段对话里面的对话句子文本特征、音频特征和该对话句子所对应说话者的脸部图像特征以及真实的情感标签。 这些对话场景包括了两人的合作任务、角色扮演和自由聊天等情境。参与者在对话期间佩戴了高精度的面部表情捕捉设备，还通过麦克风录制音频，同时记录下了他们的文本转录。 IEMOCAP数据集在情感识别研究中被广泛使用，可以用于开发和评估多种情感识别任务和模型。这个数据集使得研究人员能够对情绪表达和交互式对话的各个方面进行深入研究，探索情绪在语音、面部表情和对话内容之间的关联。使用IEMOCAP数据集可以有助于改进情感智能技术，例如情感识别、情感合成、情感驱动对话系统等。此外，该数据集还可以用于开发和评估人机交互、心理学研究以及情感相关领域的其他应用。
+                - heading "数据说明" [level=3] [ref=f26e157]
+                - paragraph [ref=f26e158]: 数据文件夹包含8个数据文件：
+                - table [ref=f26e159]:
+                  - rowgroup [ref=f26e160]:
+                    - row [ref=f26e161]:
+                      - columnheader "文件类别" [ref=f26e162]
+                      - columnheader "文件名" [ref=f26e163]
+                      - columnheader "文件内容" [ref=f26e164]
+                  - rowgroup [ref=f26e165]:
+                    - row [ref=f26e166]:
+                      - cell "训练集" [ref=f26e167]
+                      - cell "train_ids.csv" [ref=f26e168]
+                      - cell "训练样本对话的ID" [ref=f26e169]
+                    - row [ref=f26e170]:
+                      - cell "测试集" [ref=f26e171]
+                      - cell "test_ids.csv" [ref=f26e172]
+                      - cell "测试样本对话的ID" [ref=f26e173]
+                    - row [ref=f26e174]:
+                      - cell "数据文件" [ref=f26e175]
+                      - cell "text_features.pkl" [ref=f26e176]
+                      - cell "所有对话的文本特征" [ref=f26e177]
+                    - row [ref=f26e178]:
+                      - cell "数据文件" [ref=f26e179]
+                      - cell "audio_features.pkl" [ref=f26e180]
+                      - cell "所有对话的音频特征" [ref=f26e181]
+                    - row [ref=f26e182]:
+                      - cell "数据文件" [ref=f26e183]
+                      - cell "visual_features.pkl" [ref=f26e184]
+                      - cell "所有对话的图像特征" [ref=f26e185]
+                    - row [ref=f26e186]:
+                      - cell "数据文件" [ref=f26e187]
+                      - cell "IDs.pkl" [ref=f26e188]
+                      - cell "每个对话的ID" [ref=f26e189]
+                    - row [ref=f26e190]:
+                      - cell "数据文件" [ref=f26e191]
+                      - cell "train_label.pkl" [ref=f26e192]
+                      - cell "训练样本对话中对话句子的真实标签" [ref=f26e193]
+                    - row [ref=f26e194]:
+                      - cell "数据文件" [ref=f26e195]
+                      - cell "Speakers.pkl" [ref=f26e196]
+                      - cell "所有对话中男女人物对话的顺序，其中M代表男性，F代表女性" [ref=f26e197]
+                - heading "提交要求" [level=3] [ref=f26e198]
+                - paragraph [ref=f26e199]: 建议提交方式： 参赛者以csv文件格式提交，提交模型结果到大数据竞赛平台，平台进行在线评分，实时排名。目前平台仅支持单文件提交，即所有提交内容需要放在一个文件中；submission.csv文件字段如下：
+                - table [ref=f26e200]:
+                  - rowgroup [ref=f26e201]:
+                    - row [ref=f26e202]:
+                      - columnheader "字段名" [ref=f26e203]
+                      - columnheader "类型" [ref=f26e204]
+                      - columnheader "取值范围" [ref=f26e205]
+                      - columnheader "字段解释" [ref=f26e206]
+                  - rowgroup [ref=f26e207]:
+                    - row [ref=f26e208]:
+                      - cell "test_pred" [ref=f26e209]
+                      - cell "Int" [ref=f26e210]
+                      - 'cell "{0,5}" [ref=f26e211]'
+                      - cell "模型的预测标签" [ref=f26e212]
+                - heading "提交示例" [level=3] [ref=f26e213]
+                - paragraph [ref=f26e214]: 示例如下：
+                - table [ref=f26e215]:
+                  - rowgroup [ref=f26e216]:
+                    - row [ref=f26e217]:
+                      - columnheader "test_pred" [ref=f26e218]
+                  - rowgroup [ref=f26e219]:
+                    - row [ref=f26e220]:
+                      - cell "0" [ref=f26e221]
+                    - row [ref=f26e222]:
+                      - cell "2" [ref=f26e223]
+                    - row [ref=f26e224]:
+                      - cell "2" [ref=f26e225]
+                    - row [ref=f26e226]:
+                      - cell "3" [ref=f26e227]
+                    - row [ref=f26e228]:
+                      - cell "5" [ref=f26e229]
+                - heading "评测标准" [level=3] [ref=f26e230]
+                - paragraph [ref=f26e231]:
+                  - text: 本赛题采用Weight-F1值进行评价： 下面是计算一个类别的F1分数：
+                  - math [ref=f26e232]:
+                    - generic [ref=f26e233]:
+                      - generic [ref=f26e234]: "{"
+                      - generic [ref=f26e235]:
+                        - generic [ref=f26e237]:
+                          - generic [ref=f26e238]: P
+                          - generic [ref=f26e239]: =
+                          - generic [ref=f26e240]:
+                            - generic [ref=f26e241]:
+                              - generic [ref=f26e242]: T
+                              - generic [ref=f26e243]: P
+                            - generic [ref=f26e244]:
+                              - generic [ref=f26e245]: T
+                              - generic [ref=f26e246]: P
+                              - generic [ref=f26e247]: +
+                              - generic [ref=f26e248]: F
+                              - generic [ref=f26e249]: P
+                          - generic [ref=f26e250]: ","
+                          - generic [ref=f26e251]: 精准率
+                        - generic [ref=f26e253]:
+                          - generic [ref=f26e254]: R
+                          - generic [ref=f26e255]: =
+                          - generic [ref=f26e256]:
+                            - generic [ref=f26e257]:
+                              - generic [ref=f26e258]: T
+                              - generic [ref=f26e259]: P
+                            - generic [ref=f26e260]:
+                              - generic [ref=f26e261]: T
+                              - generic [ref=f26e262]: P
+                              - generic [ref=f26e263]: +
+                              - generic [ref=f26e264]: F
+                              - generic [ref=f26e265]: "N"
+                          - generic [ref=f26e266]: ","
+                          - generic [ref=f26e267]: 召回率
+                        - generic [ref=f26e269]:
+                          - generic [ref=f26e270]: F
+                          - generic [ref=f26e271]: "1"
+                          - generic [ref=f26e272]: =
+                          - generic [ref=f26e273]:
+                            - generic [ref=f26e274]:
+                              - generic [ref=f26e275]: "2"
+                              - generic [ref=f26e276]: ∗
+                              - generic [ref=f26e277]: P
+                              - generic [ref=f26e278]: ∗
+                              - generic [ref=f26e279]: R
+                            - generic [ref=f26e280]:
+                              - generic [ref=f26e281]: P
+                              - generic [ref=f26e282]: +
+                              - generic [ref=f26e283]: R
+                          - generic [ref=f26e284]: ","
+                          - generic [ref=f26e285]: F
+                          - generic [ref=f26e286]: "1"
+                          - generic [ref=f26e287]: 得分
+                - paragraph [ref=f26e288]:
+                  - text: Weight-F1 Score就是对所有类别的F1分数进行一个加权求和，其中的权重为类别数量的比例
+                  - math [ref=f26e289]:
+                    - generic [ref=f26e290]: W
+                    - generic [ref=f26e291]: e
+                    - generic [ref=f26e292]: i
+                    - generic [ref=f26e293]: g
+                    - generic [ref=f26e294]: h
+                    - generic [ref=f26e295]: t
+                    - generic [ref=f26e296]: F
+                    - generic [ref=f26e297]: "1"
+                    - generic [ref=f26e298]: S
+                    - generic [ref=f26e299]: c
+                    - generic [ref=f26e300]: o
+                    - generic [ref=f26e301]: r
+                    - generic [ref=f26e302]: e
+                    - generic [ref=f26e303]: =
+                    - generic [ref=f26e304]:
+                      - generic [ref=f26e305]: ∑
+                      - generic [ref=f26e306]:
+                        - generic [ref=f26e307]: i
+                        - generic [ref=f26e308]: =
+                        - generic [ref=f26e309]: "1"
+                      - generic [ref=f26e310]: "n"
+                    - generic [ref=f26e312]:
+                      - generic [ref=f26e313]: w
+                      - generic [ref=f26e314]: i
+                    - generic [ref=f26e316]: ×
+                    - generic [ref=f26e317]: F
+                    - generic [ref=f26e318]: "1"
+                    - generic [ref=f26e319]: S
+                    - generic [ref=f26e320]: c
+                    - generic [ref=f26e321]: o
+                    - generic [ref=f26e322]: r
+                    - generic [ref=f26e323]: e
+          - text: 
+    - text:   
+  - contentinfo [ref=f26e324]:
+    - generic [ref=f26e325]:
+      - generic [ref=f26e326]:
+        - generic [ref=f26e327]:
+          - generic [ref=f26e328]: 产品与服务
+          - link "案例学习" [ref=f26e330] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f26e332] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f26e334] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f26e336] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f26e337]:
+          - generic [ref=f26e338]: 关于我们
+          - link "关于DF" [ref=f26e340] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f26e342] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f26e344] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f26e346] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f26e347]:
+          - generic [ref=f26e348]: 商务合作
+          - generic [ref=f26e349]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f26e351] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f26e352]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f26e353]: 办赛咨询微信
+        - generic [ref=f26e356]: 官方公众号
+        - generic [ref=f26e359]: 选手交流群
+        - generic [ref=f26e362]:
+          - link "我要办赛" [ref=f26e363] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f26e365] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f26e367]:
+        - generic [ref=f26e368]: 合作伙伴
+        - list [ref=f26e369]:
+          - listitem [ref=f26e370]:
+            - generic [ref=f26e371]: 中国计算机学会
+            - generic [ref=f26e372]: OPPO
+          - listitem [ref=f26e373]:
+            - generic [ref=f26e374]: 北京市经信局
+            - generic [ref=f26e375]: 华为
+          - listitem [ref=f26e376]:
+            - generic [ref=f26e377]: 国家电投
+            - generic [ref=f26e378]: 蚂蚁金服
+          - listitem [ref=f26e379]:
+            - generic [ref=f26e380]: 国家电网
+            - generic [ref=f26e381]: 腾讯
+          - listitem [ref=f26e382]:
+            - generic [ref=f26e383]: 中国气象局
+            - generic [ref=f26e384]: 京东
+          - listitem [ref=f26e385]:
+            - generic [ref=f26e386]: 航天科工集团
+            - generic [ref=f26e387]: 平安产险
+          - listitem [ref=f26e388]:
+            - generic [ref=f26e389]: 鹏城实验室
+            - generic [ref=f26e390]: 清华大学
+          - listitem [ref=f26e391]:
+            - generic [ref=f26e392]: 兴业银行
+            - generic [ref=f26e393]: 中国人民大学
+          - listitem [ref=f26e394]:
+            - generic [ref=f26e395]: 建设银行
+            - generic [ref=f26e396]: 北京科技大学
+          - listitem [ref=f26e397]:
+            - generic [ref=f26e398]: 中原银行
+            - generic [ref=f26e399]: 闽江学院
+      - generic [ref=f26e400]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f26e401] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f26e402] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f26e404]:
+    - listitem [ref=f26e405] [cursor=pointer]:
+      - generic [ref=f26e407]:
+        - generic [ref=f26e408]: 
+        - generic [ref=f26e409]: 关注我们
+    - listitem [ref=f26e410] [cursor=pointer]:
+      - generic [ref=f26e412]:
+        - generic [ref=f26e413]: 
+        - generic [ref=f26e414]: 联系我们
+    - listitem [ref=f26e415] [cursor=pointer]:
+      - link " 意见反馈" [ref=f26e416]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f26e417]: 
+        - generic [ref=f26e418]: 意见反馈
+    - listitem: 

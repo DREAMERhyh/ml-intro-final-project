@@ -1,0 +1,286 @@
+- generic [ref=f20e4]:
+  - banner [ref=f20e6]:
+    - navigation [ref=f20e7]:
+      - generic [ref=f20e8]:
+        - link [ref=f20e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f20e12]:
+            - listitem [ref=f20e13]:
+              - link "首页" [ref=f20e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f20e15]:
+              - link "竞赛" [ref=f20e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f20e17]:
+              - link "实训" [ref=f20e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f20e19]:
+              - link "社区" [ref=f20e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f20e21]:
+              - link "数据集" [ref=f20e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f20e23]:
+              - link "活动" [ref=f20e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f20e25]
+            - listitem [ref=f20e27]:
+              - link "我要办赛" [ref=f20e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f20e29]:
+            - listitem [ref=f20e31] [cursor=pointer]: 中文
+            - listitem [ref=f20e33] [cursor=pointer]: 工作台
+            - listitem [ref=f20e34]:
+              - button "登录" [ref=f20e35] [cursor=pointer]
+              - button "注册" [ref=f20e36] [cursor=pointer]
+  - generic [ref=f20e38]:
+    - generic [ref=f20e39]:
+      - generic [ref=f20e41]:
+        - generic [ref=f20e42]:
+          - generic [ref=f20e43]: 经典赛
+          - generic [ref=f20e46]:
+            - heading "基于TPU平台实现超分辨率重建模型部署" [level=2] [ref=f20e48]
+            - generic [ref=f20e49]: 中国计算机学会 & 算能
+            - generic [ref=f20e56]:
+              - paragraph [ref=f20e58]:
+                - generic [ref=f20e59] [cursor=pointer]: 智能算法
+                - generic [ref=f20e60] [cursor=pointer]: 人工智能
+                - generic [ref=f20e61] [cursor=pointer]: 工业
+              - generic [ref=f20e62]:
+                - strong [ref=f20e63]: 队伍 / 人数
+                - generic [ref=f20e64]: 193 / 263
+              - generic [ref=f20e65]:
+                - strong [ref=f20e66]: 奖金
+                - generic [ref=f20e67]: ￥50,000
+        - generic [ref=f20e78]:
+          - generic:
+            - generic [ref=f20e80] [cursor=pointer]: 开赛
+            - generic [ref=f20e81] [cursor=pointer]: 初赛 2023.09.25 ~ 2023.11.27
+            - generic [ref=f20e83] [cursor=pointer]: A 榜
+            - generic [ref=f20e85] [cursor=pointer]: B 榜
+            - generic [ref=f20e87] [cursor=pointer]: 决赛 2023.12.15 ~ 2023.12.25
+            - generic [ref=f20e89] [cursor=pointer]: A 榜
+            - generic [ref=f20e91] [cursor=pointer]: B 榜
+            - generic [ref=f20e93] [cursor=pointer]: 结束
+      - generic [ref=f20e96]:
+        - generic [ref=f20e98]:
+          - generic [ref=f20e99]: 报名经典赛
+          - menubar [ref=f20e101]:
+            - menuitem "赛制规则" [ref=f20e102] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f20e103] [cursor=pointer]
+            - menuitem "排行榜" [ref=f20e104] [cursor=pointer]
+            - menuitem "交流讨论" [ref=f20e105] [cursor=pointer]
+            - menuitem "常见问题" [ref=f20e106] [cursor=pointer]
+            - menuitem "邀请有礼" [ref=f20e107] [cursor=pointer]
+        - generic [ref=f20e110]:
+          - generic [ref=f20e111]:
+            - list [ref=f20e114]:
+              - listitem "赛题任务" [ref=f20e115]:
+                - link "赛题任务" [ref=f20e116] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "数据说明" [ref=f20e117]:
+                - link "数据说明" [ref=f20e118] [cursor=pointer]:
+                  - /url: "#_8"
+              - listitem "算能TPU使用" [ref=f20e119]:
+                - link "算能TPU使用" [ref=f20e120] [cursor=pointer]:
+                  - /url: "#TPU_15"
+              - listitem "提交要求" [ref=f20e121]:
+                - link "提交要求" [ref=f20e122] [cursor=pointer]:
+                  - /url: "#_31"
+              - listitem "评测标准" [ref=f20e123]:
+                - link "评测标准" [ref=f20e124] [cursor=pointer]:
+                  - /url: "#_50"
+              - listitem "公平竞技" [ref=f20e125]:
+                - link "公平竞技" [ref=f20e126] [cursor=pointer]:
+                  - /url: "#_56"
+            - generic [ref=f20e127]:
+              - generic [ref=f20e128]:
+                - generic [ref=f20e129]:
+                  - paragraph [ref=f20e130]: 2023/09/26 17:27:14 赛题数据
+                  - paragraph [ref=f20e131]:
+                    - generic [ref=f20e133]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f20e134]: 
+                    - text: "tpu-mlir_v1.2.8-g32d7b3ec-20230802 - MD5: 58C62E8283255322579C90811A7AE361"
+                - generic [ref=f20e135]:
+                  - paragraph [ref=f20e136]: 2023/09/26 17:31:13 赛题数据
+                  - paragraph [ref=f20e137]:
+                    - generic [ref=f20e139]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f20e140]: 
+                    - text: "A榜测试集 - MD5: E223DFE14BAB1E383F9E48BCB713E760"
+                - generic [ref=f20e141]:
+                  - paragraph [ref=f20e142]: 2023/10/12 09:55:59 赛题数据
+                  - paragraph [ref=f20e143]:
+                    - generic [ref=f20e145]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f20e146]: 
+                    - text: "训练集 - MD5: E5953642DA5249050FE85EA432E9FCD5"
+                - generic [ref=f20e147]:
+                  - paragraph [ref=f20e148]: 2023/09/27 16:13:36 赛题数据
+                  - paragraph [ref=f20e149]:
+                    - generic [ref=f20e151]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f20e152]: 
+                    - text: "json结果提交样例 - MD5: 04B920357047C3AE2E800A1561F5277F"
+                - generic [ref=f20e153]:
+                  - paragraph [ref=f20e154]: 2023/11/26 08:34:50 赛题数据
+                  - paragraph [ref=f20e155]:
+                    - generic [ref=f20e157]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f20e158]: 
+                    - text: "B榜测试集 - MD5: BED15DAC08F26FB36F6D0B5A2A49E4FD"
+                - generic [ref=f20e159]:
+                  - paragraph [ref=f20e160]: 2023/10/13 14:22:34 提交样例
+                  - paragraph [ref=f20e161]:
+                    - generic [ref=f20e163]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f20e164]: 
+                    - text: "提交样例 - MD5: 383774522936D48CA260C2ECABF21137"
+                - generic [ref=f20e165]:
+                  - paragraph [ref=f20e166]: 2023/11/26 08:39:53 提交样例
+                  - paragraph [ref=f20e167]:
+                    - generic [ref=f20e169]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f20e170]: 
+                    - text: "B榜提交样例 - MD5: 588DF36CD17681B67C53485D46341A90"
+              - generic [ref=f20e172]:
+                - heading "赛题任务" [level=3] [ref=f20e173]
+                - paragraph [ref=f20e174]: 本次比赛致力于超分辨率重建模型在TPU平台的落地，参赛者自行选择超分辨率模型部署在算能TPU芯片上，参赛者在实现模型部署的过程中需要兼顾精度与推理速度。具体如下： 1.超分辨率重构模型研究：参赛者需要研究和选择适合的超分辨率重构模型，以提高图像的清晰度和细节层次。可以考虑使用最新的超分辨率重构算法，如基于卷积神经网络的方法（如SRCNN、ESPCN等）。 2.TPU部署：参赛者需要将选择的超分辨率重构模型部署到TPU平台上，包括将模型转换为TPU可接受的格式、编写相应的推理代码、在TPU上进行模型加载和推理操作。 3.性能优化：参赛者需要对超分辨率重构模型进行性能优化，以减少运行速度，并保证图像重构质量有较低的NIQE指标。可以考虑模型压缩、量化和图优化等方法以提高推理速度。
+                - heading "数据说明" [level=3] [ref=f20e175]
+                - table [ref=f20e176]:
+                  - rowgroup [ref=f20e177]:
+                    - row [ref=f20e178]:
+                      - columnheader "名称" [ref=f20e179]
+                      - columnheader "说明" [ref=f20e180]
+                  - rowgroup [ref=f20e181]:
+                    - row [ref=f20e182]:
+                      - cell "测试集A" [ref=f20e183]
+                      - cell "从网络中搜集的2k/8k高清高分辨率图像获得4缩小因子的低分辨率图像，在A榜阶段对选手开放。选手在限定时间内使用该数据集进行测试，生成A榜分数与排名。" [ref=f20e184]
+                    - row [ref=f20e185]:
+                      - cell "测试集B" [ref=f20e186]
+                      - cell "从网络中搜集的2k/8k高清高分辨率图像获得4缩小因子的低分辨率图像。在进行A榜成绩核算阶段，发布测试集B。选手在限定时间内使用该数据集进行测试，生成B榜分数与排名。" [ref=f20e187]
+                - heading "算能TPU使用" [level=3] [ref=f20e188]
+                - paragraph [ref=f20e189]:
+                  - strong [ref=f20e190]: • 参考demo
+                - paragraph [ref=f20e191]:
+                  - link "https://github.com/sophgo/TPU-Coder-Cup/tree/main/CCF2023" [ref=f20e192] [cursor=pointer]:
+                    - /url: https://github.com/sophgo/TPU-Coder-Cup/tree/main/CCF2023
+                - paragraph [ref=f20e193]:
+                  - strong [ref=f20e194]: • demo说明
+                  - text: 点击下载
+                  - link "算能-超分辨率重构-模型迁移指南" [ref=f20e195] [cursor=pointer]:
+                    - /url: https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/images/competitions/665/%E7%AE%97%E8%83%BD-%E8%B6%85%E5%88%86%E8%BE%A8%E7%8E%87%E9%87%8D%E6%9E%84-%E6%A8%A1%E5%9E%8B%E8%BF%81%E7%A7%BB%E6%8C%87%E5%8D%97-103637.pdf
+                  - text: 备注：demo说明会持续在demo链接中的readme优化更新。
+                - paragraph [ref=f20e196]:
+                  - strong [ref=f20e197]: • 算能云开发平台使用说明
+                - paragraph [ref=f20e198]:
+                  - text: 点击下载
+                  - link "CCF BDCI-算能竞赛云空间使用说明" [ref=f20e199] [cursor=pointer]:
+                    - /url: https://competition-oss.datafountain.cn/files-datafountain-cn/uploads/images/competitions/666/SOPHNET%20%E4%BA%91%E5%BC%80%E5%8F%91%E7%A9%BA%E9%97%B4%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8Cv2.0-928128.pdf
+                - heading "提交要求" [level=3] [ref=f20e200]
+                - paragraph [ref=f20e201]:
+                  - strong [ref=f20e202]: • 初赛阶段
+                - paragraph [ref=f20e203]: json结果提交： 参赛者将结果以单个json文件提交到大数据竞赛平台，平台进行在线评分，实时排名，以截止日排名决出入围决赛的队伍； 参赛者需要提交在TPU平台上对训练集进行推理后的结果文件，文件名为“test.json”。推理结果需包括模型大小、平均生成每张图的推理时间（以s为单位）、平均每张图的NIQE值、每张图片的名字、生成每张图的推理时间、每张图对应的NIQE值。详情： [test.json文件]
+                - paragraph [ref=f20e204]: • 详见数据栏中的《json结果提交样例》
+                - paragraph [ref=f20e205]:
+                  - strong [ref=f20e206]: • 复现阶段
+                  - text: 初赛B榜TOP5队伍进入复现阶段，需要按照要求提交复现资料，复现结束后公布入围决赛团队名单。 参赛者需要提交能在BM1684x平台上运行的bmodel模型及相应测试代码。详情： 1.测试代码应保存为test.py格式 2.原模型权重和bmodel模型（bmodel模型应保存为out.bmodel格式） 3.测试代码和模型应置于同一文件夹下，将文件夹压缩成.zip文件后提交
+                - heading "评测标准" [level=3] [ref=f20e207]
+                - paragraph [ref=f20e208]: 1.平均每张图的自然图像质量评估器（NIQE）指标评估模型精度； 2.通过模型推理时间i_time评估模型性能，i_time应为数据集图片推理的平均时间，单位为s； 3.最终得分公式为：score= sqrt(7-niqe_score)/i_time * 200
+                - heading "公平竞技" [level=3] [ref=f20e209]
+                - paragraph [ref=f20e210]: 1.参赛团队需共同维护竞赛环境的公平公正，禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩与排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，一经发现将取消比赛成绩并严肃处理。 2.DataFountain基于自动化反作弊系统、结合人工审核，赛中动态反违规、反作弊，若收到团队封禁通知，可在指定页面申诉。
+          - text: 
+    - text:   
+  - contentinfo [ref=f20e211]:
+    - generic [ref=f20e212]:
+      - generic [ref=f20e213]:
+        - generic [ref=f20e214]:
+          - generic [ref=f20e215]: 产品与服务
+          - link "案例学习" [ref=f20e217] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f20e219] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f20e221] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f20e223] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f20e224]:
+          - generic [ref=f20e225]: 关于我们
+          - link "关于DF" [ref=f20e227] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f20e229] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f20e231] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f20e233] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f20e234]:
+          - generic [ref=f20e235]: 商务合作
+          - generic [ref=f20e236]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f20e238] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f20e239]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f20e240]: 办赛咨询微信
+        - generic [ref=f20e243]: 官方公众号
+        - generic [ref=f20e246]: 选手交流群
+        - generic [ref=f20e249]:
+          - link "我要办赛" [ref=f20e250] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f20e252] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f20e254]:
+        - generic [ref=f20e255]: 合作伙伴
+        - list [ref=f20e256]:
+          - listitem [ref=f20e257]:
+            - generic [ref=f20e258]: 中国计算机学会
+            - generic [ref=f20e259]: OPPO
+          - listitem [ref=f20e260]:
+            - generic [ref=f20e261]: 北京市经信局
+            - generic [ref=f20e262]: 华为
+          - listitem [ref=f20e263]:
+            - generic [ref=f20e264]: 国家电投
+            - generic [ref=f20e265]: 蚂蚁金服
+          - listitem [ref=f20e266]:
+            - generic [ref=f20e267]: 国家电网
+            - generic [ref=f20e268]: 腾讯
+          - listitem [ref=f20e269]:
+            - generic [ref=f20e270]: 中国气象局
+            - generic [ref=f20e271]: 京东
+          - listitem [ref=f20e272]:
+            - generic [ref=f20e273]: 航天科工集团
+            - generic [ref=f20e274]: 平安产险
+          - listitem [ref=f20e275]:
+            - generic [ref=f20e276]: 鹏城实验室
+            - generic [ref=f20e277]: 清华大学
+          - listitem [ref=f20e278]:
+            - generic [ref=f20e279]: 兴业银行
+            - generic [ref=f20e280]: 中国人民大学
+          - listitem [ref=f20e281]:
+            - generic [ref=f20e282]: 建设银行
+            - generic [ref=f20e283]: 北京科技大学
+          - listitem [ref=f20e284]:
+            - generic [ref=f20e285]: 中原银行
+            - generic [ref=f20e286]: 闽江学院
+      - generic [ref=f20e287]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f20e288] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f20e289] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f20e291]:
+    - listitem [ref=f20e292] [cursor=pointer]:
+      - generic [ref=f20e294]:
+        - generic [ref=f20e295]: 
+        - generic [ref=f20e296]: 关注我们
+    - listitem [ref=f20e297] [cursor=pointer]:
+      - generic [ref=f20e299]:
+        - generic [ref=f20e300]: 
+        - generic [ref=f20e301]: 联系我们
+    - listitem [ref=f20e302] [cursor=pointer]:
+      - link " 意见反馈" [ref=f20e303]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f20e304]: 
+        - generic [ref=f20e305]: 意见反馈
+    - listitem: 

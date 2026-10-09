@@ -1,0 +1,303 @@
+- generic [ref=f68e4]:
+  - banner [ref=f68e6]:
+    - navigation [ref=f68e7]:
+      - generic [ref=f68e8]:
+        - link [ref=f68e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f68e12]:
+            - listitem [ref=f68e13]:
+              - link "首页" [ref=f68e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f68e15]:
+              - link "竞赛" [ref=f68e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f68e17]:
+              - link "实训" [ref=f68e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f68e19]:
+              - link "社区" [ref=f68e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f68e21]:
+              - link "数据集" [ref=f68e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f68e23]:
+              - link "活动" [ref=f68e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f68e25]
+            - listitem [ref=f68e27]:
+              - link "我要办赛" [ref=f68e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f68e29]:
+            - listitem [ref=f68e31] [cursor=pointer]: 中文
+            - listitem [ref=f68e33] [cursor=pointer]: 工作台
+            - listitem [ref=f68e34]:
+              - button "登录" [ref=f68e35] [cursor=pointer]
+              - button "注册" [ref=f68e36] [cursor=pointer]
+  - generic [ref=f68e38]:
+    - generic [ref=f68e39]:
+      - generic [ref=f68e41]:
+        - generic [ref=f68e42]:
+          - generic [ref=f68e43]: 经典赛
+          - generic [ref=f68e46]:
+            - heading "【首届】基于人工智能的恶意软件家族分类" [level=2] [ref=f68e48]
+            - generic [ref=f68e49]: 中国计算机学会 & 大数据协同安全技术国家工程研究中心 & 360集团
+            - generic [ref=f68e56]:
+              - paragraph [ref=f68e58]:
+                - generic [ref=f68e59] [cursor=pointer]: 智能算法
+                - generic [ref=f68e60] [cursor=pointer]: 异常检测
+                - generic [ref=f68e61] [cursor=pointer]: 互联网
+              - generic [ref=f68e62]:
+                - strong [ref=f68e63]: 队伍 / 人数
+                - generic [ref=f68e64]: 1071 / 1184
+              - generic [ref=f68e65]:
+                - strong [ref=f68e66]: 奖励
+                - generic [ref=f68e67]: CCF会员名额&平台电子
+        - generic [ref=f68e73]:
+          - generic:
+            - generic [ref=f68e75] [cursor=pointer]: 开赛
+            - generic [ref=f68e76] [cursor=pointer]: 初赛 2022.06.06 ~ 2022.08.20
+            - generic [ref=f68e78] [cursor=pointer]: 结束
+      - generic [ref=f68e81]:
+        - generic [ref=f68e83]:
+          - generic [ref=f68e84]: 报名经典赛
+          - menubar [ref=f68e86]:
+            - menuitem "赛制规则" [ref=f68e87] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f68e88] [cursor=pointer]
+            - menuitem "排行榜" [ref=f68e89] [cursor=pointer]
+            - menuitem "交流讨论" [ref=f68e90] [cursor=pointer]
+            - menuitem "常见问题" [ref=f68e91] [cursor=pointer]
+        - generic [ref=f68e93]:
+          - generic [ref=f68e94]:
+            - list [ref=f68e97]:
+              - listitem "数据简介" [ref=f68e98]:
+                - link "数据简介" [ref=f68e99] [cursor=pointer]:
+                  - /url: "#_2"
+              - listitem "提交要求" [ref=f68e100]:
+                - link "提交要求" [ref=f68e101] [cursor=pointer]:
+                  - /url: "#_10"
+              - listitem "提交示例" [ref=f68e102]:
+                - link "提交示例" [ref=f68e103] [cursor=pointer]:
+                  - /url: "#_20"
+              - listitem "评测标准" [ref=f68e104]:
+                - link "评测标准" [ref=f68e105] [cursor=pointer]:
+                  - /url: "#_26"
+            - generic [ref=f68e106]:
+              - generic [ref=f68e107]:
+                - generic [ref=f68e108]:
+                  - paragraph [ref=f68e109]: 2021/08/23 16:06:51 赛题数据
+                  - paragraph [ref=f68e110]:
+                    - generic [ref=f68e112]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f68e113]: 
+                    - text: "训练集 - MD5: 8E264B8C31887266034D8B2492964E15"
+                - generic [ref=f68e114]:
+                  - paragraph [ref=f68e115]: 2021/08/23 10:33:25 赛题数据
+                  - paragraph [ref=f68e116]:
+                    - generic [ref=f68e118]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f68e119]: 
+                    - text: "测试集 - MD5: 06E76148FD63B0647A621BA2F462196D"
+                - generic [ref=f68e120]:
+                  - paragraph [ref=f68e121]: 2021/08/23 15:28:08 赛题数据
+                  - paragraph [ref=f68e122]:
+                    - generic [ref=f68e124]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f68e125]: 
+                    - text: "训练集标注 - MD5: 12805F75A46788B306EEA7E1C027F0D6"
+              - generic [ref=f68e127]:
+                - paragraph [ref=f68e128]:
+                  - strong [ref=f68e130]: 数据风险提示：因本赛题数据的特殊性，部分数据有可能被杀毒软件识别为恶意并处理，大家直接对此部分数据自行恢复就可以。
+                - heading "数据简介" [level=4] [ref=f68e131]
+                - paragraph [ref=f68e132]: "赛题数据集包含了来自10个恶意软件家族，10000多个恶意软件的PE文件(No header)和使用IDA Pro生成的asm文件，并将其分为训练集与测试集两部分。 -PE：去除头部信息的PE文件 -ASM: 使用IDA Pro生成的PE源文件对应的.asm文件 -train_label.csv: 标签文件，标记文件所属家族。"
+                - heading "提交要求" [level=4] [ref=f68e133]
+                - paragraph [ref=f68e134]: 参赛团队需提交测试集恶意软件家族分类的预测结果submit.csv文件（以","进行分割），其中包含测试集中全部恶意软件的文件名及分类为各个恶意软件家族的概率值。 参赛团队提交的submit.csv文件包含11个字段： 文件名（filename）和该PE文件属于10个恶意软件家族的概率 (family_0,family_1,family_2,family_3,family_4,family_5,family_6,family_7,family_8,family_9) 参赛团队需保证文件的首行为表头并按照如下顺序进行写入： filename,family_0,family_1,family_2,family_3,family_4,family_5,family_6,family_7,family_8,family_9。
+                - heading "提交示例" [level=4] [ref=f68e135]
+                - paragraph [ref=f68e136]:
+                  - text: 提交示例如下：
+                  - img "恶意软件内容图片1.png" [ref=f68e137]
+                - heading "评测标准" [level=4] [ref=f68e138]
+                - paragraph [ref=f68e139]: 采用多分类对数损失函数对结果进行评价：
+                - paragraph [ref=f68e140]:
+                  - generic [ref=f68e142]:
+                    - math [ref=f68e144]:
+                      - generic [ref=f68e146]:
+                        - generic [ref=f68e147]: logloss
+                        - generic [ref=f68e148]: =
+                        - generic [ref=f68e149]: −
+                        - generic [ref=f68e150]:
+                          - generic [ref=f68e151]: "1"
+                          - generic [ref=f68e152]: "N"
+                        - generic [ref=f68e153]:
+                          - generic [ref=f68e154]: ∑
+                          - generic [ref=f68e155]:
+                            - generic [ref=f68e156]: i
+                            - generic [ref=f68e157]: =
+                            - generic [ref=f68e158]: "1"
+                          - generic [ref=f68e159]: "N"
+                        - generic [ref=f68e160]:
+                          - generic [ref=f68e161]: ∑
+                          - generic [ref=f68e162]:
+                            - generic [ref=f68e163]: j
+                            - generic [ref=f68e164]: =
+                            - generic [ref=f68e165]: "1"
+                          - generic [ref=f68e166]: M
+                        - generic [ref=f68e167]:
+                          - generic [ref=f68e168]: "y"
+                          - generic [ref=f68e169]:
+                            - generic [ref=f68e170]: i
+                            - generic [ref=f68e171]: j
+                        - generic [ref=f68e172]: log
+                        - generic: ⁡
+                        - generic [ref=f68e173]:
+                          - generic [ref=f68e174]: (
+                          - generic [ref=f68e175]:
+                            - generic [ref=f68e176]: p
+                            - generic [ref=f68e177]:
+                              - generic [ref=f68e178]: i
+                              - generic [ref=f68e179]: j
+                          - generic [ref=f68e180]: )
+                    - generic [ref=f68e181]:
+                      - generic [ref=f68e182]:
+                        - generic [ref=f68e183]: logloss
+                        - text: =
+                      - generic [ref=f68e184]:
+                        - text: −
+                        - generic [ref=f68e189]:
+                          - generic [ref=f68e190]: "N"
+                          - generic [ref=f68e192]: "1"
+                        - generic [ref=f68e199]:
+                          - generic [ref=f68e200]: i=1
+                          - generic [ref=f68e202]: ∑
+                          - generic [ref=f68e203]: "N"
+                        - generic [ref=f68e211]:
+                          - generic [ref=f68e212]: j=1
+                          - generic [ref=f68e214]: ∑
+                          - generic [ref=f68e215]: M
+                        - generic [ref=f68e220]:
+                          - text: "y"
+                          - generic [ref=f68e221]: ij
+                        - generic [ref=f68e230]: log
+                        - generic [ref=f68e231]:
+                          - text: (
+                          - generic [ref=f68e232]:
+                            - text: p
+                            - generic [ref=f68e233]: ij
+                          - text: )
+                - paragraph [ref=f68e242]:
+                  - text: 其中，N为测试集中的软件数，M是标签数，
+                  - generic [ref=f68e243]:
+                    - math [ref=f68e245]:
+                      - generic [ref=f68e248]:
+                        - generic [ref=f68e249]: "y"
+                        - generic [ref=f68e250]:
+                          - generic [ref=f68e251]: i
+                          - generic [ref=f68e252]: j
+                    - generic [ref=f68e255]:
+                      - text: "y"
+                      - generic [ref=f68e256]: ij
+                  - text: 当软件i属于类别j时为1，否则为0，
+                  - generic [ref=f68e265]:
+                    - math [ref=f68e267]:
+                      - generic [ref=f68e270]:
+                        - generic [ref=f68e271]: p
+                        - generic [ref=f68e272]:
+                          - generic [ref=f68e273]: i
+                          - generic [ref=f68e274]: j
+                    - generic [ref=f68e277]:
+                      - text: p
+                      - generic [ref=f68e278]: ij
+                  - text: 为参赛团队提交的软件i属于j类的概率。 初赛最终得分将根据如下公式计算得出： score=1-min(logloss,1)
+          - text: 
+    - text:   
+  - contentinfo [ref=f68e287]:
+    - generic [ref=f68e288]:
+      - generic [ref=f68e289]:
+        - generic [ref=f68e290]:
+          - generic [ref=f68e291]: 产品与服务
+          - link "案例学习" [ref=f68e293] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f68e295] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f68e297] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f68e299] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f68e300]:
+          - generic [ref=f68e301]: 关于我们
+          - link "关于DF" [ref=f68e303] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f68e305] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f68e307] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f68e309] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f68e310]:
+          - generic [ref=f68e311]: 商务合作
+          - generic [ref=f68e312]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f68e314] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f68e315]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f68e316]: 办赛咨询微信
+        - generic [ref=f68e319]: 官方公众号
+        - generic [ref=f68e322]: 选手交流群
+        - generic [ref=f68e325]:
+          - link "我要办赛" [ref=f68e326] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f68e328] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f68e330]:
+        - generic [ref=f68e331]: 合作伙伴
+        - list [ref=f68e332]:
+          - listitem [ref=f68e333]:
+            - generic [ref=f68e334]: 中国计算机学会
+            - generic [ref=f68e335]: OPPO
+          - listitem [ref=f68e336]:
+            - generic [ref=f68e337]: 北京市经信局
+            - generic [ref=f68e338]: 华为
+          - listitem [ref=f68e339]:
+            - generic [ref=f68e340]: 国家电投
+            - generic [ref=f68e341]: 蚂蚁金服
+          - listitem [ref=f68e342]:
+            - generic [ref=f68e343]: 国家电网
+            - generic [ref=f68e344]: 腾讯
+          - listitem [ref=f68e345]:
+            - generic [ref=f68e346]: 中国气象局
+            - generic [ref=f68e347]: 京东
+          - listitem [ref=f68e348]:
+            - generic [ref=f68e349]: 航天科工集团
+            - generic [ref=f68e350]: 平安产险
+          - listitem [ref=f68e351]:
+            - generic [ref=f68e352]: 鹏城实验室
+            - generic [ref=f68e353]: 清华大学
+          - listitem [ref=f68e354]:
+            - generic [ref=f68e355]: 兴业银行
+            - generic [ref=f68e356]: 中国人民大学
+          - listitem [ref=f68e357]:
+            - generic [ref=f68e358]: 建设银行
+            - generic [ref=f68e359]: 北京科技大学
+          - listitem [ref=f68e360]:
+            - generic [ref=f68e361]: 中原银行
+            - generic [ref=f68e362]: 闽江学院
+      - generic [ref=f68e363]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f68e364] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f68e365] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f68e367]:
+    - listitem [ref=f68e368] [cursor=pointer]:
+      - generic [ref=f68e370]:
+        - generic [ref=f68e371]: 
+        - generic [ref=f68e372]: 关注我们
+    - listitem [ref=f68e373] [cursor=pointer]:
+      - generic [ref=f68e375]:
+        - generic [ref=f68e376]: 
+        - generic [ref=f68e377]: 联系我们
+    - listitem [ref=f68e378] [cursor=pointer]:
+      - link " 意见反馈" [ref=f68e379]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f68e380]: 
+        - generic [ref=f68e381]: 意见反馈
+    - listitem: 

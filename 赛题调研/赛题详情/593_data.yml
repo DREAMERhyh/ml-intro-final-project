@@ -1,0 +1,322 @@
+- generic [ref=f60e4]:
+  - banner [ref=f60e6]:
+    - navigation [ref=f60e7]:
+      - generic [ref=f60e8]:
+        - link [ref=f60e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f60e12]:
+            - listitem [ref=f60e13]:
+              - link "首页" [ref=f60e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f60e15]:
+              - link "竞赛" [ref=f60e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f60e17]:
+              - link "实训" [ref=f60e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f60e19]:
+              - link "社区" [ref=f60e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f60e21]:
+              - link "数据集" [ref=f60e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f60e23]:
+              - link "活动" [ref=f60e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f60e25]
+            - listitem [ref=f60e27]:
+              - link "我要办赛" [ref=f60e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f60e29]:
+            - listitem [ref=f60e31] [cursor=pointer]: 中文
+            - listitem [ref=f60e33] [cursor=pointer]: 工作台
+            - listitem [ref=f60e34]:
+              - button "登录" [ref=f60e35] [cursor=pointer]
+              - button "注册" [ref=f60e36] [cursor=pointer]
+  - generic [ref=f60e38]:
+    - generic [ref=f60e39]:
+      - generic [ref=f60e41]:
+        - generic [ref=f60e42]:
+          - generic [ref=f60e43]: 经典赛
+          - generic [ref=f60e46]:
+            - heading "Linux跨平台二进制函数识别" [level=2] [ref=f60e48]
+            - generic [ref=f60e49]: 中国计算机学会 & 大数据协同安全技术国家工程研究中心 & 360网络安全研究院 & 360未来安全研究院AI安全实验室
+            - generic [ref=f60e56]:
+              - paragraph [ref=f60e58]:
+                - generic [ref=f60e59] [cursor=pointer]: 智能算法
+                - generic [ref=f60e60] [cursor=pointer]: 文本预处理
+                - generic [ref=f60e61] [cursor=pointer]: 大数据
+                - generic [ref=f60e62] [cursor=pointer]: 互联网
+                - generic [ref=f60e63] [cursor=pointer]: 安全
+              - generic [ref=f60e64]:
+                - strong [ref=f60e65]: 队伍 / 人数
+                - generic [ref=f60e66]: 326 / 365
+              - generic [ref=f60e67]:
+                - strong [ref=f60e68]: 奖金
+                - generic [ref=f60e69]: ￥80,000
+        - generic [ref=f60e76]:
+          - generic:
+            - generic [ref=f60e78] [cursor=pointer]: 开赛
+            - generic [ref=f60e79] [cursor=pointer]: 初赛 2022.08.20 ~ 2022.11.30
+            - generic [ref=f60e81] [cursor=pointer]: 结束
+      - generic [ref=f60e84]:
+        - generic [ref=f60e86]:
+          - generic [ref=f60e87]: 报名经典赛
+          - menubar [ref=f60e89]:
+            - menuitem "赛制规则" [ref=f60e90] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f60e91] [cursor=pointer]
+            - menuitem "排行榜" [ref=f60e92] [cursor=pointer]
+            - menuitem "交流讨论" [ref=f60e93] [cursor=pointer]
+            - menuitem "常见问题" [ref=f60e94] [cursor=pointer]
+            - menuitem "邀请有礼" [ref=f60e95] [cursor=pointer]
+        - generic [ref=f60e98]:
+          - generic [ref=f60e99]:
+            - list [ref=f60e102]:
+              - listitem "数据简介" [ref=f60e103]:
+                - link "数据简介" [ref=f60e104] [cursor=pointer]:
+                  - /url: "#_4"
+              - listitem "提交要求" [ref=f60e105]:
+                - link "提交要求" [ref=f60e106] [cursor=pointer]:
+                  - /url: "#_22"
+              - listitem "提交示例" [ref=f60e107]:
+                - link "提交示例" [ref=f60e108] [cursor=pointer]:
+                  - /url: "#_29"
+              - listitem "评测标准" [ref=f60e109]:
+                - link "评测标准" [ref=f60e110] [cursor=pointer]:
+                  - /url: "#_35"
+              - listitem "限制规则" [ref=f60e111]:
+                - link "限制规则" [ref=f60e112] [cursor=pointer]:
+                  - /url: "#_44"
+            - generic [ref=f60e113]:
+              - generic [ref=f60e114]:
+                - generic [ref=f60e115]:
+                  - paragraph [ref=f60e116]: 2022/09/21 15:14:27 赛题数据
+                  - paragraph [ref=f60e117]:
+                    - generic [ref=f60e119]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f60e120]: 
+                    - text: "test.func - MD5: d5eb2059a6aac209f3e076aff42fc3df"
+                - generic [ref=f60e121]:
+                  - paragraph [ref=f60e122]: 2022/09/21 15:16:14 赛题数据
+                  - paragraph [ref=f60e123]:
+                    - generic [ref=f60e125]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f60e126]: 
+                    - text: "test.question - MD5: a47df85eeebf614d0fd9cce010962ce7"
+                - generic [ref=f60e127]:
+                  - paragraph [ref=f60e128]: 2022/09/21 15:16:39 赛题数据
+                  - paragraph [ref=f60e129]:
+                    - generic [ref=f60e131]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f60e132]: 
+                    - text: "train.group - MD5: 8d9ee0a31961b66e830d1f7debd8bced"
+                - generic [ref=f60e133]:
+                  - paragraph [ref=f60e134]: 2022/09/21 15:45:24 赛题数据
+                  - paragraph [ref=f60e135]:
+                    - generic [ref=f60e137]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f60e138]: 
+                    - text: "train.func - MD5: 7418e934e7f3254e0ae55a217eab8958"
+                - generic [ref=f60e139]:
+                  - paragraph [ref=f60e140]: 2022/08/26 23:07:59 提交样例
+                  - paragraph [ref=f60e141]:
+                    - generic [ref=f60e143]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f60e144]: 
+                    - text: "submit_example - MD5: 8C8DF7A3F47B9F75C8B6E5D26370607D"
+              - generic [ref=f60e146]:
+                - paragraph [ref=f60e147]:
+                  - generic [ref=f60e148]:
+                    - strong [ref=f60e149]: 数据更新
+                    - text: ：只更新了测试数据集(test.func.json)，更新后的测试数据集做了地址脱敏处理，请选手及时下载测试，并保证最新测试分数与榜上分数一致。
+                - heading "数据简介" [level=4] [ref=f60e150]
+                - paragraph [ref=f60e151]:
+                  - text: "赛题数据集总共包含数百万条不同的函数记录，平台环境由2种编译器，6种CPU架构以及5种优化选项的组合构成。数据集分为训练集和测试集两部分： ●训练集函数记录（train.func.json），每条记录包含以下字段： ◎ fid: 函数id ◎ arch: CPU架构 ◎ compiler: 编译器 ◎ opti: 编译优化选项 ◎ code：函数汇编指令代码，每条指令的内容格式为 [偏移地址，原始字节数据，汇编指令] ◎ block：函数代码块信息，格式为[块id，块起始偏移地址，块结束偏移地址] ◎ cfg: 函数控制流图的块邻接信息列表，列表中每个元素的格式为[块id1，块id2]，表示块id1有指向块id2 的边。 ●训练集函数分组标记记录（train.group.csv），每条记录包含组ID和属于该组的函数ID，以逗号分隔。同一组函数由相同的源代码生成。其格式为：gid,fid1,fid2,fid3,…,fidn ●测试集函数记录(test.func.json)，格式与训练集函数记录格式相同 ●测试集中需要预测的目标函数（test.question.csv）: 每条记录包含一个需要做匹配的目标函数ID，以及候选的函数ID列表，以逗号分隔。参赛者需要在该指定候选列表里找出与目标函数最相似的函数ID。其格式为：fid_dst,fid1,fid2,fid3,…,fidn 训练集函数记录样例（train.func.json）："
+                  - img "图片1.jpg" [ref=f60e152]
+                - heading "提交要求" [level=4] [ref=f60e153]
+                - paragraph [ref=f60e154]: 参赛团队需提交测试集中给出的所有目标函数的预测结果。对于每个目标函数，预测结果是指定所有函数记录中，与目标函数最相似的前10个函数（也就是最有可能源码相同的函数）。 预测结果保存为submission.csv文件，每行内容包括：目标函数fid，最相似的前10个函数id及其相似度，其中函数id与其相似度以冒号为分隔符，不同的相似函数之间以逗号为分隔符。注意，这10个函数id需要根据相似度从大到小来排序，并且函数id不要重复。例如： fid,fid0:sim0,fid1:sim1,fid2:sim2,fid3:sim3,fid4:sim4,fid5:sim5,fid6:sim6,fid7:sim7,fid8:sim8,fid9:sim9
+                - heading "提交示例" [level=4] [ref=f60e155]
+                - paragraph [ref=f60e156]:
+                  - text: 提交文件submission.csv内容示例如下（注意，文件内容的第一行是 header）：
+                  - img "图片2.jpg" [ref=f60e157]
+                - heading "评测标准" [level=4] [ref=f60e158]
+                - paragraph [ref=f60e159]: 本赛题采用 Mean Average Precision（MAP）来评价预测结果：
+                - paragraph [ref=f60e160]:
+                  - generic [ref=f60e162]:
+                    - math [ref=f60e164]:
+                      - generic [ref=f60e166]:
+                        - generic [ref=f60e167]: A
+                        - generic [ref=f60e168]: P
+                        - generic [ref=f60e169]: =
+                        - generic [ref=f60e170]:
+                          - generic [ref=f60e171]:
+                            - generic [ref=f60e172]:
+                              - generic [ref=f60e173]: ∑
+                              - generic [ref=f60e174]:
+                                - generic [ref=f60e175]: k
+                                - generic [ref=f60e176]: =
+                                - generic [ref=f60e177]: "1"
+                              - generic [ref=f60e178]: "n"
+                            - generic [ref=f60e179]: (
+                            - generic [ref=f60e180]: P
+                            - generic [ref=f60e181]: (
+                            - generic [ref=f60e182]: k
+                            - generic [ref=f60e183]: )
+                            - generic [ref=f60e184]: ×
+                            - generic [ref=f60e185]: rel
+                            - generic: ⁡
+                            - generic [ref=f60e186]: (
+                            - generic [ref=f60e187]: k
+                            - generic [ref=f60e188]: )
+                            - generic [ref=f60e189]: )
+                          - generic [ref=f60e190]:
+                            - generic [ref=f60e191]: "N"
+                            - generic [ref=f60e192]:
+                              - generic [ref=f60e193]: r
+                              - generic [ref=f60e194]: e
+                              - generic [ref=f60e195]: l
+                    - generic [ref=f60e196]:
+                      - generic [ref=f60e197]: AP =
+                      - generic [ref=f60e203]:
+                        - generic [ref=f60e205]:
+                          - text: "N"
+                          - generic [ref=f60e206]: rel
+                        - generic [ref=f60e216]:
+                          - generic [ref=f60e217]:
+                            - text: ∑
+                            - generic [ref=f60e221]:
+                              - generic [ref=f60e222]: k=1
+                              - generic [ref=f60e224]: "n"
+                          - text: (P(k) × rel(k))
+                - paragraph [ref=f60e232]: AP为一次预测结果的平均准确率，其中：n为预测函数总数，本赛题中n定为10；k为预测函数的排序位置；P(k)为前k个预测函数中真正相关的函数占比；rel(k)表示第k个预测函数是否相关，相关为1，反之为0；Nrel表示测试数据集中真正相关的函数总数。
+                - paragraph [ref=f60e233]:
+                  - generic [ref=f60e235]:
+                    - math [ref=f60e237]:
+                      - generic [ref=f60e239]:
+                        - generic [ref=f60e240]: M
+                        - generic [ref=f60e241]: A
+                        - generic [ref=f60e242]: P
+                        - generic [ref=f60e243]: =
+                        - generic [ref=f60e244]:
+                          - generic [ref=f60e245]:
+                            - generic [ref=f60e246]:
+                              - generic [ref=f60e247]: ∑
+                              - generic [ref=f60e248]:
+                                - generic [ref=f60e249]: q
+                                - generic [ref=f60e250]: =
+                                - generic [ref=f60e251]: "1"
+                              - generic [ref=f60e252]: Q
+                            - generic [ref=f60e253]: A
+                            - generic [ref=f60e254]: P
+                            - generic [ref=f60e255]: (
+                            - generic [ref=f60e256]: q
+                            - generic [ref=f60e257]: )
+                          - generic [ref=f60e258]: Q
+                    - generic [ref=f60e259]:
+                      - generic [ref=f60e260]: MAP =
+                      - generic [ref=f60e266]:
+                        - generic [ref=f60e267]: Q
+                        - generic [ref=f60e269]:
+                          - generic [ref=f60e270]:
+                            - text: ∑
+                            - generic [ref=f60e274]:
+                              - generic [ref=f60e275]: q=1
+                              - generic [ref=f60e277]: Q
+                          - text: AP(q)
+                - paragraph [ref=f60e285]: MAP为多次预测结果的平均准确率的均值，其中：q为预测的序号，Q为总的预测次数，AP(q)为第q次预测结果的平均准确率。
+                - heading "限制规则" [level=4] [ref=f60e286]
+                - paragraph [ref=f60e287]: ● 可以参考和基于已有技术方案做改进，但要引用说明。 ● 禁止使用任何利用外部数据预训练好的模型。 ● 原则上不限制模型的大小，但决赛是会作为参考标准决定最终排名，同等情况下，模型参数小者更优。 ● 提交结果中的相似度，不作为排名计算依据，仅作为额外数据维度供参考。参赛选手直接提交模型计算结果，请勿擅自更改。 ● 如果使用深度学习算法模型，其开发框架必须基于Pytorch或Tensorflow。 ● 模型（预）训练过程只能使用训练集里的数据，不能使用测试集数据或者任何外部数据。 ● 函数记录中的偏移地址信息仅限用于构建程序控制流图，不能作为特征参与其他任何运算。 ● 复现过程分为训练和预测两个步骤：训练步骤不超过64小时，并且只使用训练集数据；预测步骤不超过8小时，并且只使用更新后的地址脱敏测试集数据。
+          - text: 
+    - text:   
+  - contentinfo [ref=f60e288]:
+    - generic [ref=f60e289]:
+      - generic [ref=f60e290]:
+        - generic [ref=f60e291]:
+          - generic [ref=f60e292]: 产品与服务
+          - link "案例学习" [ref=f60e294] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f60e296] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f60e298] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f60e300] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f60e301]:
+          - generic [ref=f60e302]: 关于我们
+          - link "关于DF" [ref=f60e304] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f60e306] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f60e308] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f60e310] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f60e311]:
+          - generic [ref=f60e312]: 商务合作
+          - generic [ref=f60e313]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f60e315] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f60e316]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f60e317]: 办赛咨询微信
+        - generic [ref=f60e320]: 官方公众号
+        - generic [ref=f60e323]: 选手交流群
+        - generic [ref=f60e326]:
+          - link "我要办赛" [ref=f60e327] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f60e329] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f60e331]:
+        - generic [ref=f60e332]: 合作伙伴
+        - list [ref=f60e333]:
+          - listitem [ref=f60e334]:
+            - generic [ref=f60e335]: 中国计算机学会
+            - generic [ref=f60e336]: OPPO
+          - listitem [ref=f60e337]:
+            - generic [ref=f60e338]: 北京市经信局
+            - generic [ref=f60e339]: 华为
+          - listitem [ref=f60e340]:
+            - generic [ref=f60e341]: 国家电投
+            - generic [ref=f60e342]: 蚂蚁金服
+          - listitem [ref=f60e343]:
+            - generic [ref=f60e344]: 国家电网
+            - generic [ref=f60e345]: 腾讯
+          - listitem [ref=f60e346]:
+            - generic [ref=f60e347]: 中国气象局
+            - generic [ref=f60e348]: 京东
+          - listitem [ref=f60e349]:
+            - generic [ref=f60e350]: 航天科工集团
+            - generic [ref=f60e351]: 平安产险
+          - listitem [ref=f60e352]:
+            - generic [ref=f60e353]: 鹏城实验室
+            - generic [ref=f60e354]: 清华大学
+          - listitem [ref=f60e355]:
+            - generic [ref=f60e356]: 兴业银行
+            - generic [ref=f60e357]: 中国人民大学
+          - listitem [ref=f60e358]:
+            - generic [ref=f60e359]: 建设银行
+            - generic [ref=f60e360]: 北京科技大学
+          - listitem [ref=f60e361]:
+            - generic [ref=f60e362]: 中原银行
+            - generic [ref=f60e363]: 闽江学院
+      - generic [ref=f60e364]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f60e365] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f60e366] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f60e368]:
+    - listitem [ref=f60e369] [cursor=pointer]:
+      - generic [ref=f60e371]:
+        - generic [ref=f60e372]: 
+        - generic [ref=f60e373]: 关注我们
+    - listitem [ref=f60e374] [cursor=pointer]:
+      - generic [ref=f60e376]:
+        - generic [ref=f60e377]: 
+        - generic [ref=f60e378]: 联系我们
+    - listitem [ref=f60e379] [cursor=pointer]:
+      - link " 意见反馈" [ref=f60e380]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f60e381]: 
+        - generic [ref=f60e382]: 意见反馈
+    - listitem: 

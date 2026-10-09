@@ -1,0 +1,224 @@
+- generic [ref=f32e4]:
+  - banner [ref=f32e6]:
+    - navigation [ref=f32e7]:
+      - generic [ref=f32e8]:
+        - link [ref=f32e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f32e12]:
+            - listitem [ref=f32e13]:
+              - link "首页" [ref=f32e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f32e15]:
+              - link "竞赛" [ref=f32e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f32e17]:
+              - link "实训" [ref=f32e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f32e19]:
+              - link "社区" [ref=f32e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f32e21]:
+              - link "数据集" [ref=f32e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f32e23]:
+              - link "活动" [ref=f32e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f32e25]
+            - listitem [ref=f32e27]:
+              - link "我要办赛" [ref=f32e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f32e29]:
+            - listitem [ref=f32e31] [cursor=pointer]: 中文
+            - listitem [ref=f32e33] [cursor=pointer]: 工作台
+            - listitem [ref=f32e34]:
+              - button "登录" [ref=f32e35] [cursor=pointer]
+              - button "注册" [ref=f32e36] [cursor=pointer]
+  - generic [ref=f32e38]:
+    - generic [ref=f32e39]:
+      - generic [ref=f32e41]:
+        - generic [ref=f32e42]:
+          - generic [ref=f32e43]: 大奖赛
+          - generic [ref=f32e46]:
+            - heading "数字经济创新应用案例征集" [level=2] [ref=f32e48]
+            - generic [ref=f32e49]: 中国计算机学会
+            - generic [ref=f32e56]:
+              - paragraph [ref=f32e58]:
+                - generic [ref=f32e59] [cursor=pointer]: 方案应用
+                - generic [ref=f32e60] [cursor=pointer]: 互联网
+                - generic [ref=f32e61] [cursor=pointer]: 社会
+              - generic [ref=f32e62]:
+                - strong [ref=f32e63]: 队伍 / 人数
+                - generic [ref=f32e64]: 262 / 381
+              - generic [ref=f32e65]:
+                - strong [ref=f32e66]: 奖金
+                - generic [ref=f32e67]: ￥90,000
+        - generic [ref=f32e75]:
+          - generic:
+            - generic [ref=f32e77] [cursor=pointer]: 开赛
+            - generic [ref=f32e78] [cursor=pointer]: 初赛 2022.04.26 ~ 2022.06.15
+            - generic [ref=f32e80] [cursor=pointer]: 决赛 2022.06.25 ~ 2022.07.10
+            - generic [ref=f32e82] [cursor=pointer]: 结束
+      - generic [ref=f32e85]:
+        - generic [ref=f32e87]:
+          - generic [ref=f32e88]: 不可报名
+          - menubar [ref=f32e89]:
+            - menuitem "赛制规则" [ref=f32e90] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f32e91] [cursor=pointer]
+            - menuitem "排行榜" [ref=f32e92] [cursor=pointer]
+            - menuitem "常见问题" [ref=f32e93] [cursor=pointer]
+            - menuitem "邀请有礼" [ref=f32e94] [cursor=pointer]
+        - generic [ref=f32e97]:
+          - generic [ref=f32e98]:
+            - list [ref=f32e101]:
+              - listitem "赛题说明" [ref=f32e102]:
+                - link "赛题说明" [ref=f32e103] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "作品要求" [ref=f32e104]:
+                - link "作品要求" [ref=f32e105] [cursor=pointer]:
+                  - /url: "#_20"
+              - listitem "提交要求" [ref=f32e106]:
+                - link "提交要求" [ref=f32e107] [cursor=pointer]:
+                  - /url: "#_29"
+              - listitem "初赛评审" [ref=f32e108]:
+                - link "初赛评审" [ref=f32e109] [cursor=pointer]:
+                  - /url: "#_39"
+              - listitem "决赛评审" [ref=f32e110]:
+                - link "决赛评审" [ref=f32e111] [cursor=pointer]:
+                  - /url: "#_46"
+              - listitem "评审标准" [ref=f32e112]:
+                - link "评审标准" [ref=f32e113] [cursor=pointer]:
+                  - /url: "#_52"
+            - generic [ref=f32e114]:
+              - generic [ref=f32e116]:
+                - paragraph [ref=f32e117]: 2022/04/25 16:01:11 赛题数据
+                - paragraph [ref=f32e118]:
+                  - generic [ref=f32e120]:
+                    - text: （报名后可下载数据）
+                    - generic [ref=f32e121]: 
+                  - text: "此处下载《报名表》 - MD5: 2216415A4F3DA95102D48E8E50C163AD"
+              - generic [ref=f32e123]:
+                - heading "赛题说明" [level=4] [ref=f32e124]
+                - paragraph [ref=f32e125]:
+                  - strong [ref=f32e126]: 数字经济创新应用案例征集
+                - blockquote [ref=f32e127]:
+                  - paragraph [ref=f32e128]: 赛题要求参赛团队围绕数据要素市场化建设、产业数字化转型、提升数字技术自主创新能力、数字化公共服务、数字化助力双碳目标实现、数字经济治理等参考方向（选手也可围绕数字经济自拟方向），从需求分析、场景设计、解决方案、落地实践四个环节开展设计，提交创新应用解决方案。
+                - paragraph [ref=f32e129]:
+                  - strong [ref=f32e130]: 案例方向示例：
+                - blockquote [ref=f32e131]:
+                  - paragraph [ref=f32e132]: 数字+交通：智慧交通、拥堵预测、停车导航、重点车辆追踪、路线规划等； 数字+教育：教育资源共享、智慧校园、智能评测等； 数字+金融：企业风险评估、大数据与企业信用评级、普惠金融等； 数字+公共服务：重点群体智慧服务、社区智慧服务、民生诉求分析、智慧公共设施等； 数字+医疗：智慧健康服务、卫生事件溯源、AI辅助诊断、智慧就医问诊等；
+                - blockquote [ref=f32e133]:
+                  - paragraph [ref=f32e134]: 所有利用数据资源推动研发、生产、服务、消费等相关场景的创新应用； 农业、工业、服务业等产业数字化转型过程中的创新应用； 能源领域数字化转型中的设备设施、工艺流程的数字化应用，助力双碳目标的创新应用； 数字基础设施在政务服务、公共服务、民生保障、社会治理领域中的创新应用； …… …… 诸如此类，都是我们期待已久的作品。
+                - heading "作品要求" [level=4] [ref=f32e135]
+                - paragraph [ref=f32e136]: 参赛者应对参赛作品进行详细的说明，包括但不限于：
+                - blockquote [ref=f32e137]:
+                  - paragraph [ref=f32e138]: （1）需求分析：捕捉有较强社会意义、具有普适性、影响重大的问题，清楚说明所解决的问题和受众，充分使用各类开放数据并与自带数据融合，结合真实情况，有效把握需求痛点、难点、堵点； （2）场景设计：基于需求分析，设计数字化应用场景，提出可解决问题、减少社会成本、提高效益的创新思路； （3）解决方案：基于场景设计，提出解决方案，形成较完善的分析报告、产品原型或其它形式的综合方案； （4）落地验证：对作品的可验证、可落地性做充分论证，提出作品验证的具体思路步骤，说明作品的预期应用效果、商业价值和社会价值，并指出未来的发展、改进方向。
+                - heading "提交要求" [level=4] [ref=f32e139]
+                - paragraph [ref=f32e140]: 报名团队需通过大赛官网报名，在规定时间内提交作品资料包，作品资料包应包含：
+                - blockquote [ref=f32e141]:
+                  - paragraph [ref=f32e142]: （1）填写完整的报名表（在上方数据栏下载） （2）一个对参赛作品应用进行综合详细介绍的文档或PPT（需转存为PDF格式） （3）数据分析工具、应用程序、网页、APP、应用图解演示等其他辅助资料（如有）
+                - paragraph [ref=f32e143]: 以上作品资料包请压缩为ZIP格式，并以“队伍名称-作品名称”命名上传。
+                - heading "初赛评审" [level=4] [ref=f32e144]
+                - blockquote [ref=f32e145]:
+                  - paragraph [ref=f32e146]: （1）参赛团队在作品提交截止时间前，可多次提交作品，大赛评审委员会以最后1次提交的作品作为待评审作品； （2）大赛评审委员会对征集到的作品进行初步筛选； （3）大赛评审委员会根据评审标准，对经过初步筛选的参赛作品评分； （4）大赛评审委员会统计作品最终得分，并按作品得分由高到低确定并公布5-10名入围决赛团队；
+                - heading "决赛评审" [level=4] [ref=f32e147]
+                - blockquote [ref=f32e148]:
+                  - paragraph [ref=f32e149]: （1）参赛团队对作品介绍展示10分钟，并回答专家提问，大赛评审委员根据评审标准，对参赛团队评分； （2）大赛评审委员会统计作品最终得分，并按作品得分由高到低进行排列，确定各参赛团队决赛名次； （3）大赛评审委员会确定并公布决赛获奖团队名单。
+                - heading "评审标准" [level=4] [ref=f32e150]
+                - paragraph [ref=f32e151]: 大赛评审委员会根据各指标比例及对应参考描述，以百分制方式，对参赛者作品进行打分。
+                - blockquote [ref=f32e152]:
+                  - paragraph [ref=f32e153]: 作品成熟度（40%）：需求分析、场景设计、解决方案、落地验证 作品技术水准（20%）：先进性、创新性 应用潜力（30%）：实用性、社会效益、商业价值 答辩表现（10%）：路演答辩综合表现
+                - paragraph [ref=f32e154]: 备注：具体评审方式有根据实际情况进行调整的可能。
+          - text: 
+    - text:   
+  - contentinfo [ref=f32e155]:
+    - generic [ref=f32e156]:
+      - generic [ref=f32e157]:
+        - generic [ref=f32e158]:
+          - generic [ref=f32e159]: 产品与服务
+          - link "案例学习" [ref=f32e161] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f32e163] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f32e165] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f32e167] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f32e168]:
+          - generic [ref=f32e169]: 关于我们
+          - link "关于DF" [ref=f32e171] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f32e173] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f32e175] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f32e177] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f32e178]:
+          - generic [ref=f32e179]: 商务合作
+          - generic [ref=f32e180]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f32e182] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f32e183]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f32e184]: 办赛咨询微信
+        - generic [ref=f32e187]: 官方公众号
+        - generic [ref=f32e190]: 选手交流群
+        - generic [ref=f32e193]:
+          - link "我要办赛" [ref=f32e194] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f32e196] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f32e198]:
+        - generic [ref=f32e199]: 合作伙伴
+        - list [ref=f32e200]:
+          - listitem [ref=f32e201]:
+            - generic [ref=f32e202]: 中国计算机学会
+            - generic [ref=f32e203]: OPPO
+          - listitem [ref=f32e204]:
+            - generic [ref=f32e205]: 北京市经信局
+            - generic [ref=f32e206]: 华为
+          - listitem [ref=f32e207]:
+            - generic [ref=f32e208]: 国家电投
+            - generic [ref=f32e209]: 蚂蚁金服
+          - listitem [ref=f32e210]:
+            - generic [ref=f32e211]: 国家电网
+            - generic [ref=f32e212]: 腾讯
+          - listitem [ref=f32e213]:
+            - generic [ref=f32e214]: 中国气象局
+            - generic [ref=f32e215]: 京东
+          - listitem [ref=f32e216]:
+            - generic [ref=f32e217]: 航天科工集团
+            - generic [ref=f32e218]: 平安产险
+          - listitem [ref=f32e219]:
+            - generic [ref=f32e220]: 鹏城实验室
+            - generic [ref=f32e221]: 清华大学
+          - listitem [ref=f32e222]:
+            - generic [ref=f32e223]: 兴业银行
+            - generic [ref=f32e224]: 中国人民大学
+          - listitem [ref=f32e225]:
+            - generic [ref=f32e226]: 建设银行
+            - generic [ref=f32e227]: 北京科技大学
+          - listitem [ref=f32e228]:
+            - generic [ref=f32e229]: 中原银行
+            - generic [ref=f32e230]: 闽江学院
+      - generic [ref=f32e231]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f32e232] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f32e233] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f32e235]:
+    - listitem [ref=f32e236] [cursor=pointer]:
+      - generic [ref=f32e238]:
+        - generic [ref=f32e239]: 
+        - generic [ref=f32e240]: 关注我们
+    - listitem [ref=f32e241] [cursor=pointer]:
+      - generic [ref=f32e243]:
+        - generic [ref=f32e244]: 
+        - generic [ref=f32e245]: 联系我们
+    - listitem [ref=f32e246] [cursor=pointer]:
+      - link " 意见反馈" [ref=f32e247]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f32e248]: 
+        - generic [ref=f32e249]: 意见反馈
+    - listitem: 

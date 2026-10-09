@@ -1,0 +1,190 @@
+- generic [ref=f44e4]:
+  - banner [ref=f44e6]:
+    - navigation [ref=f44e7]:
+      - generic [ref=f44e8]:
+        - link [ref=f44e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f44e12]:
+            - listitem [ref=f44e13]:
+              - link "首页" [ref=f44e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f44e15]:
+              - link "竞赛" [ref=f44e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f44e17]:
+              - link "实训" [ref=f44e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f44e19]:
+              - link "社区" [ref=f44e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f44e21]:
+              - link "数据集" [ref=f44e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f44e23]:
+              - link "活动" [ref=f44e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f44e25]
+            - listitem [ref=f44e27]:
+              - link "我要办赛" [ref=f44e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f44e29]:
+            - listitem [ref=f44e31] [cursor=pointer]: 中文
+            - listitem [ref=f44e33] [cursor=pointer]: 工作台
+            - listitem [ref=f44e34]:
+              - button "登录" [ref=f44e35] [cursor=pointer]
+              - button "注册" [ref=f44e36] [cursor=pointer]
+  - generic [ref=f44e38]:
+    - generic [ref=f44e39]:
+      - generic [ref=f44e41]:
+        - generic [ref=f44e42]:
+          - generic [ref=f44e43]: 大奖赛
+          - generic [ref=f44e46]:
+            - heading "互联网金融平台用户评价观点提取" [level=2] [ref=f44e48]
+            - generic [ref=f44e49]: 中国计算机学会 & 中科天玑 & 中科院计算技术研究所
+            - generic [ref=f44e56]:
+              - paragraph [ref=f44e58]:
+                - generic [ref=f44e59] [cursor=pointer]: 方案应用
+                - generic [ref=f44e60] [cursor=pointer]: 文本预处理
+                - generic [ref=f44e61] [cursor=pointer]: 情感分析
+                - generic [ref=f44e62] [cursor=pointer]: 互联网
+              - generic [ref=f44e63]:
+                - strong [ref=f44e64]: 队伍 / 人数
+                - generic [ref=f44e65]: 1139 / 1330
+              - generic [ref=f44e66]:
+                - strong [ref=f44e67]: 奖金
+                - generic [ref=f44e68]: ￥1,000,000
+        - generic [ref=f44e75]:
+          - generic:
+            - generic [ref=f44e77] [cursor=pointer]: 开赛
+            - generic [ref=f44e78] [cursor=pointer]: 初赛 2018.08.28 ~ 2018.11.11
+            - generic [ref=f44e80] [cursor=pointer]: 结束
+      - generic [ref=f44e83]:
+        - generic [ref=f44e85]:
+          - generic [ref=f44e86]: 不可报名
+          - menubar [ref=f44e87]:
+            - menuitem "赛制规则" [ref=f44e88] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f44e89] [cursor=pointer]
+            - menuitem "排行榜" [ref=f44e90] [cursor=pointer]
+            - menuitem "常见问题" [ref=f44e91] [cursor=pointer]
+        - generic [ref=f44e93]:
+          - generic [ref=f44e94]:
+            - list [ref=f44e97]:
+              - listitem "数据说明" [ref=f44e98]:
+                - link "数据说明" [ref=f44e99] [cursor=pointer]:
+                  - /url: "#_2"
+              - listitem "作品要求" [ref=f44e100]:
+                - link "作品要求" [ref=f44e101] [cursor=pointer]:
+                  - /url: "#_6"
+              - listitem "评分方式" [ref=f44e102]:
+                - link "评分方式" [ref=f44e103] [cursor=pointer]:
+                  - /url: "#_10"
+            - generic [ref=f44e104]:
+              - generic [ref=f44e106]:
+                - paragraph [ref=f44e107]: 2018/09/05 12:21:39 赛题数据
+                - paragraph [ref=f44e108]:
+                  - generic [ref=f44e110]:
+                    - text: （报名后可下载数据）
+                    - generic [ref=f44e111]: 
+                  - text: "BDCI 2018-互联网金融平台用户评价观点提取-数据集-MD5: 9F09F00EAE283336DAEDD07BE2CC616F"
+              - generic [ref=f44e113]:
+                - paragraph [ref=f44e114]: 注：成功报名本赛题后才可以下载数据。
+                - heading "数据说明" [level=4] [ref=f44e115]
+                - paragraph [ref=f44e116]: 评论数据来源于爬取的互联网金融平台评论数据，共14万条，每一条包括：评论ID，评论内容，评论时间，平台名称，用户名称等。新闻数据来源于网页、微信、BBS、手机app、论坛、电子报等。每条新闻内容包含文章ID，新闻标题，新闻内容，发布时间，和新闻发布平台名称。
+                - heading "作品要求" [level=4] [ref=f44e117]
+                - paragraph [ref=f44e118]: 要求参赛者将评论分析的模型、算法、结果及相关重要细节以PDF文档的方式进行提交。如果有额外爬取的数据，要求参赛者上传其爬取的数据及相关数据的说明。
+                - heading "评分方式" [level=4] [ref=f44e119]
+                - paragraph [ref=f44e120]: 本题目为开放式题目，请参赛者将分析结果以合理的方式展现，届时会有相关专家对其数据是否丰富可靠模型是否有效，内容是否丰富，结果是否合理，以及分析方法是否新颖性各方面进行评测。
+          - text: 
+    - text:  
+  - contentinfo [ref=f44e121]:
+    - generic [ref=f44e122]:
+      - generic [ref=f44e123]:
+        - generic [ref=f44e124]:
+          - generic [ref=f44e125]: 产品与服务
+          - link "案例学习" [ref=f44e127] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f44e129] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f44e131] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f44e133] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f44e134]:
+          - generic [ref=f44e135]: 关于我们
+          - link "关于DF" [ref=f44e137] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f44e139] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f44e141] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f44e143] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f44e144]:
+          - generic [ref=f44e145]: 商务合作
+          - generic [ref=f44e146]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f44e148] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f44e149]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f44e150]: 办赛咨询微信
+        - generic [ref=f44e153]: 官方公众号
+        - generic [ref=f44e156]: 选手交流群
+        - generic [ref=f44e159]:
+          - link "我要办赛" [ref=f44e160] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f44e162] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f44e164]:
+        - generic [ref=f44e165]: 合作伙伴
+        - list [ref=f44e166]:
+          - listitem [ref=f44e167]:
+            - generic [ref=f44e168]: 中国计算机学会
+            - generic [ref=f44e169]: OPPO
+          - listitem [ref=f44e170]:
+            - generic [ref=f44e171]: 北京市经信局
+            - generic [ref=f44e172]: 华为
+          - listitem [ref=f44e173]:
+            - generic [ref=f44e174]: 国家电投
+            - generic [ref=f44e175]: 蚂蚁金服
+          - listitem [ref=f44e176]:
+            - generic [ref=f44e177]: 国家电网
+            - generic [ref=f44e178]: 腾讯
+          - listitem [ref=f44e179]:
+            - generic [ref=f44e180]: 中国气象局
+            - generic [ref=f44e181]: 京东
+          - listitem [ref=f44e182]:
+            - generic [ref=f44e183]: 航天科工集团
+            - generic [ref=f44e184]: 平安产险
+          - listitem [ref=f44e185]:
+            - generic [ref=f44e186]: 鹏城实验室
+            - generic [ref=f44e187]: 清华大学
+          - listitem [ref=f44e188]:
+            - generic [ref=f44e189]: 兴业银行
+            - generic [ref=f44e190]: 中国人民大学
+          - listitem [ref=f44e191]:
+            - generic [ref=f44e192]: 建设银行
+            - generic [ref=f44e193]: 北京科技大学
+          - listitem [ref=f44e194]:
+            - generic [ref=f44e195]: 中原银行
+            - generic [ref=f44e196]: 闽江学院
+      - generic [ref=f44e197]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f44e198] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f44e199] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f44e201]:
+    - listitem [ref=f44e202] [cursor=pointer]:
+      - generic [ref=f44e204]:
+        - generic [ref=f44e205]: 
+        - generic [ref=f44e206]: 关注我们
+    - listitem [ref=f44e207] [cursor=pointer]:
+      - generic [ref=f44e209]:
+        - generic [ref=f44e210]: 
+        - generic [ref=f44e211]: 联系我们
+    - listitem [ref=f44e212] [cursor=pointer]:
+      - link " 意见反馈" [ref=f44e213]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f44e214]: 
+        - generic [ref=f44e215]: 意见反馈
+    - listitem: 

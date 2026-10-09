@@ -1,0 +1,318 @@
+- generic [ref=f35e4]:
+  - banner [ref=f35e6]:
+    - navigation [ref=f35e7]:
+      - generic [ref=f35e8]:
+        - link [ref=f35e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f35e12]:
+            - listitem [ref=f35e13]:
+              - link "首页" [ref=f35e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f35e15]:
+              - link "竞赛" [ref=f35e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f35e17]:
+              - link "实训" [ref=f35e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f35e19]:
+              - link "社区" [ref=f35e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f35e21]:
+              - link "数据集" [ref=f35e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f35e23]:
+              - link "活动" [ref=f35e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f35e25]
+            - listitem [ref=f35e27]:
+              - link "我要办赛" [ref=f35e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f35e29]:
+            - listitem [ref=f35e31] [cursor=pointer]: 中文
+            - listitem [ref=f35e33] [cursor=pointer]: 工作台
+            - listitem [ref=f35e34]:
+              - button "登录" [ref=f35e35] [cursor=pointer]
+              - button "注册" [ref=f35e36] [cursor=pointer]
+  - generic [ref=f35e38]:
+    - generic [ref=f35e39]:
+      - generic [ref=f35e41]:
+        - generic [ref=f35e42]:
+          - generic [ref=f35e43]: 大奖赛
+          - generic [ref=f35e46]:
+            - heading "视频中人体姿态识别" [level=2] [ref=f35e48]
+            - generic [ref=f35e49]: 中国计算机学会 & 零点有数
+            - generic [ref=f35e56]:
+              - paragraph [ref=f35e58]:
+                - generic [ref=f35e59] [cursor=pointer]: 方案应用
+                - generic [ref=f35e60] [cursor=pointer]: 目标检测
+                - generic [ref=f35e61] [cursor=pointer]: 图像分割
+                - generic [ref=f35e62] [cursor=pointer]: 目标跟踪
+                - generic [ref=f35e63] [cursor=pointer]: 娱乐
+              - generic [ref=f35e64]:
+                - strong [ref=f35e65]: 队伍 / 人数
+                - generic [ref=f35e66]: 1297 / 1404
+              - generic [ref=f35e67]:
+                - strong [ref=f35e68]: 奖金
+                - generic [ref=f35e69]: ￥1,000,000
+        - generic [ref=f35e76]:
+          - generic:
+            - generic [ref=f35e78] [cursor=pointer]: 开赛
+            - generic [ref=f35e79] [cursor=pointer]: 初赛 2018.09.25 ~ 2018.11.11
+            - generic [ref=f35e81] [cursor=pointer]: 结束
+      - generic [ref=f35e84]:
+        - generic [ref=f35e86]:
+          - generic [ref=f35e87]: 不可报名
+          - menubar [ref=f35e88]:
+            - menuitem "赛制规则" [ref=f35e89] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f35e90] [cursor=pointer]
+            - menuitem "排行榜" [ref=f35e91] [cursor=pointer]
+            - menuitem "常见问题" [ref=f35e92] [cursor=pointer]
+        - generic [ref=f35e95]:
+          - list [ref=f35e98]:
+            - listitem "大赛介绍" [ref=f35e99]:
+              - link "大赛介绍" [ref=f35e100] [cursor=pointer]:
+                - /url: "#_0"
+            - listitem "赛题名称" [ref=f35e101]:
+              - link "赛题名称" [ref=f35e102] [cursor=pointer]:
+                - /url: "#_6"
+            - listitem "赛题背景" [ref=f35e103]:
+              - link "赛题背景" [ref=f35e104] [cursor=pointer]:
+                - /url: "#_10"
+            - listitem "赛题任务" [ref=f35e105]:
+              - link "赛题任务" [ref=f35e106] [cursor=pointer]:
+                - /url: "#_18"
+            - listitem "大赛赛程" [ref=f35e107]:
+              - link "大赛赛程" [ref=f35e108] [cursor=pointer]:
+                - /url: "#_29"
+            - listitem "奖池奖项" [ref=f35e109]:
+              - link "奖池奖项" [ref=f35e110] [cursor=pointer]:
+                - /url: "#_49"
+            - listitem "交流QQ群" [ref=f35e111]:
+              - link "交流QQ群" [ref=f35e112] [cursor=pointer]:
+                - /url: "#QQ_79"
+            - listitem "大赛规则" [ref=f35e113]:
+              - link "大赛规则" [ref=f35e114] [cursor=pointer]:
+                - /url: "#_83"
+            - listitem "组织单位" [ref=f35e115]:
+              - link "组织单位" [ref=f35e116] [cursor=pointer]:
+                - /url: "#_97"
+            - listitem "出题单位介绍" [ref=f35e117]:
+              - link "出题单位介绍" [ref=f35e118] [cursor=pointer]:
+                - /url: "#_115"
+          - generic [ref=f35e121]:
+            - heading "大赛介绍" [level=4] [ref=f35e122]
+            - paragraph [ref=f35e123]: 2018 CCF大数据与计算智能大赛（BDCI 2018 )由教育部高等学校计算机类专业教学指导委员会、沈阳市人民政府指导共同指导，中国计算机学会主办，以前沿技术与应用为导向, 汇聚政产学研用智慧。
+            - paragraph [ref=f35e124]: BDCI大赛通过连续五年举办，累计吸引来自25个国家、1000余所科高校、1200余家企事业单位、80余所科研机构的30000余人参与，已成为最具影响力的大数据赛事品牌之一。BDCI 2018立足国际化、产业化、规模化、普及化，面向金融、电信、汽车等方向，发布算法赛、系统赛、方案赛10道赛题，面向全球开放报名。数据驱动，智见未来！
+            - heading "赛题名称" [level=4] [ref=f35e125]
+            - paragraph [ref=f35e126]: 视频中人体姿态识别（方案题）
+            - heading "赛题背景" [level=4] [ref=f35e127]
+            - paragraph [ref=f35e128]: 姿态识别又称姿态估计旨在 RGB 图片和 Video 中的人体像素映射到肢体的三维曲面(3D surface)，其涉及了很多计算机视觉任务，如目标检测，姿态估计，分割，等等。
+            - paragraph [ref=f35e129]: 姿态估计的应用场景不仅包括关键点定位，如图形(Graphics)，增强显示(Augmented Reality, AR)，人机交互(Human-Computer Interaction，HCI)，还包括 3D 目标识别的很多方面.
+            - paragraph [ref=f35e130]: 姿态识别在行为识别、人机交互、游戏、动画等领域有着很广阔的应用前景，例如游戏领域的体感类游戏； 安全领域的可以应用于家庭监控,如对独居家中老年人摔倒情况的识别，通过监控识别出特殊的人体姿态,以便及时作出响应。
+            - heading "赛题任务" [level=4] [ref=f35e131]
+            - paragraph [ref=f35e132]: 本赛题提供6段不同场景的下的视频，（视频源来自于互联网某视频类网站) 要求参赛者针对提供的视频进行姿态识别。
+            - paragraph [ref=f35e133]: 面临的挑战和难点：
+            - list [ref=f35e134]:
+              - listitem [ref=f35e135]: 背景复杂多变
+              - listitem [ref=f35e136]: 人体的肢体运动比较灵活
+              - listitem [ref=f35e137]: 视角的变化
+              - listitem [ref=f35e138]: 衣着的变化
+            - heading "大赛赛程" [level=4] [ref=f35e139]
+            - paragraph [ref=f35e140]: BDCI 2018 分第一、第二共2个赛道进行，第一赛道为算法题、方案题共6道，由优秀企业组织出题，分初赛、复赛、决赛；第二赛道为系统题、算法题、方案题共4道，由CCF专家组织出题，分初赛、决赛。两个赛道各自独立，参赛者可以选择多个赛道多个题目研究，可进入多个赛题决赛，以下为本赛题赛程：
+            - paragraph [ref=f35e141]: 2018年9月26日，12:00:00【赛题&数据发布】
+            - blockquote [ref=f35e142]:
+              - paragraph [ref=f35e143]: 可查看赛题信息，开放报名组队；可下载赛题数据，开放作品评测
+            - paragraph [ref=f35e144]: 2018年9月26日，12:00:00-2018年11月11日，23:59:59【大赛初赛】
+            - blockquote [ref=f35e145]:
+              - paragraph [ref=f35e146]: 可持续报名并提交作品，初赛后专家集中评测
+            - paragraph [ref=f35e147]: 2018年11月12日，00:00:01-2018年11月15日，23:59:59【决赛入围审核】
+            - blockquote [ref=f35e148]:
+              - paragraph [ref=f35e149]: 反作弊工作展开，复核后每道题Top5入围决赛
+            - paragraph [ref=f35e150]: 2018年12月1日-2018年12月2日【大赛决赛】
+            - blockquote [ref=f35e151]:
+              - paragraph [ref=f35e152]: 数据科学家论坛，答辩评审，颁奖典礼
+            - heading "奖池奖项" [level=4] [ref=f35e153]
+            - paragraph [ref=f35e154]: （1）单赛题奖（本赛题）
+            - table [ref=f35e155]:
+              - rowgroup [ref=f35e156]:
+                - row [ref=f35e157]:
+                  - columnheader "奖项" [ref=f35e158]
+                  - columnheader "数量" [ref=f35e159]
+                  - columnheader "奖金（¥）" [ref=f35e160]
+              - rowgroup [ref=f35e161]:
+                - row [ref=f35e162]:
+                  - cell "一等奖" [ref=f35e163]
+                  - cell "本赛题1支团队" [ref=f35e164]
+                  - cell "每支队伍2万元" [ref=f35e165]
+                - row [ref=f35e166]:
+                  - cell "二等奖" [ref=f35e167]
+                  - cell "本赛题2支团队" [ref=f35e168]
+                  - cell "每支队伍1万元" [ref=f35e169]
+                - row [ref=f35e170]:
+                  - cell "三等奖" [ref=f35e171]
+                  - cell "本赛题2支团队" [ref=f35e172]
+                  - cell "每支队伍5千元" [ref=f35e173]
+            - paragraph [ref=f35e174]: （2）CCF特别奖
+            - table [ref=f35e175]:
+              - rowgroup [ref=f35e176]:
+                - row [ref=f35e177]:
+                  - columnheader "奖项" [ref=f35e178]
+                  - columnheader "数量" [ref=f35e179]
+                  - columnheader "奖金（¥）" [ref=f35e180]
+              - rowgroup [ref=f35e181]:
+                - row [ref=f35e182]:
+                  - cell "综合特等奖" [ref=f35e183]
+                  - cell "1支团队" [ref=f35e184]
+                  - cell "每支队伍3万元" [ref=f35e185]
+                - row [ref=f35e186]:
+                  - cell "最佳算法能力奖" [ref=f35e187]
+                  - cell "1支团队" [ref=f35e188]
+                  - cell "每支队伍1万元" [ref=f35e189]
+                - row [ref=f35e190]:
+                  - cell "最佳商业价值奖" [ref=f35e191]
+                  - cell "1支团队" [ref=f35e192]
+                  - cell "每支队伍1万元" [ref=f35e193]
+                - row [ref=f35e194]:
+                  - cell "最佳商业探索奖" [ref=f35e195]
+                  - cell "1支团队" [ref=f35e196]
+                  - cell "每支队伍1万元" [ref=f35e197]
+                - row [ref=f35e198]:
+                  - cell "优秀指导老师奖" [ref=f35e199]
+                  - cell / [ref=f35e200]
+                  - cell "每位老师5千元" [ref=f35e201]
+                - row [ref=f35e202]:
+                  - cell "特别贡献奖" [ref=f35e203]
+                  - cell / [ref=f35e204]
+                  - cell / [ref=f35e205]
+            - paragraph [ref=f35e206]: （3）权威证书 单赛题奖一二三等奖，及CCF特别奖获奖团队，都可以获得由中国计算机学会颁发的权威纸质证书，每道赛题复赛入围团队成员，都可获得电子版证书。
+            - paragraph [ref=f35e207]: （4）绿色通道 每道赛题复赛入围团队，经评审考核后，可优先获得出题单位入职及实习机会绿色通道。
+            - paragraph [ref=f35e208]: （5）创投孵化 每道赛题决赛入围团队，经评审考核后，可获得创投孵化机会。
+            - heading "交流QQ群" [level=4] [ref=f35e209]
+            - paragraph [ref=f35e210]: BDCI 2018-视频中人体姿态识别：894365902
+            - heading "大赛规则" [level=4] [ref=f35e211]
+            - paragraph [ref=f35e212]: （1）大赛以团队形式报名，参赛团队成员人数为1-5名，报名时所有成员需提供个人基本信息，并通过报名平台实名认证，参赛者应当保证所提供信息的真实性；
+            - paragraph [ref=f35e213]: （2）大赛面向全球开放，高校（本科生、硕士生、博士生）、科研院所、企业从业人员及技术研究者，均可以个人身份组队报名参加。大赛合作和技术支持单位能接触到相关数据的人员禁止参赛；
+            - paragraph [ref=f35e214]: （3）参赛团队必须有一个合适的“团队名称”，并建议有一位指导老师做赛题相关辅导。参赛团队报名之后，若有人员变动，团队可在报名平台自行调整，但报名截止之后，不允许再变更成员；
+            - paragraph [ref=f35e215]: （4）初赛阶段，每道赛题成绩排名前50支团队，经审核后，进入复赛；复赛阶段，每道赛题成绩排名前5支团队，经审核后，进入决赛；
+            - paragraph [ref=f35e216]: （5）参赛者禁止注册多账户报名比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品，经发现将取消比赛成绩并严肃处理；
+            - paragraph [ref=f35e217]: （6）组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。
+            - heading "组织单位" [level=4] [ref=f35e218]
+            - paragraph [ref=f35e219]:
+              - strong [ref=f35e220]: 指导单位
+              - text: ：教育部高等学校计算机类专业教学指导委员会、沈阳市人民政府
+            - paragraph [ref=f35e221]:
+              - strong [ref=f35e222]: 主办单位
+              - text: ：中国计算机学会
+            - paragraph [ref=f35e223]:
+              - strong [ref=f35e224]: 承办单位
+              - text: ：中共沈阳市浑南区委员会、沈阳市浑南区人民政府、教育部易班发展中心、CCF大数据专家委员会、教育部信息技术新工科联盟、中国工业与应用数学学会大数据与人工智能专委会、CCF中文信息技术专业委员会、CCF数据库专业委员会、CCF高性能计算专业委员会、数联众创
+            - paragraph [ref=f35e225]:
+              - strong [ref=f35e226]: 战略合作
+              - text: ：百分点
+            - paragraph [ref=f35e227]:
+              - strong [ref=f35e228]: 合作单位
+              - text: ：阿里巴巴集团、百度、中国联通研究院、中科天玑、宜信大数据、艾普深瞳、执御、深鉴科技、零点有数、费马科技
+            - paragraph [ref=f35e229]:
+              - strong [ref=f35e230]: 支持单位
+              - text: ：清华大学、北京大学、中国科学院大学、北京理工大学、中关村大数据产业联盟、中国大数据产业应用协同创新联盟、清数大数据产业联盟、沈阳国家大学科技城管委会
+            - paragraph [ref=f35e231]:
+              - strong [ref=f35e232]: 合作媒体
+              - text: ：中央广播电视总台、人民日报、新华社、中青报、光明网、凤凰网、中华网、香港卫视、中国国际教育电视台、腾讯媒体、搜狐媒体、网易媒体、优酷视频
+            - paragraph [ref=f35e233]:
+              - strong [ref=f35e234]: 官方竞赛平台
+              - text: ：DataFountain
+            - heading "出题单位介绍" [level=4] [ref=f35e235]
+            - paragraph [ref=f35e236]: 零点有数（原零点研究咨询集团）是大数据智能服务机构中聚焦于行业深度应用的典范。零点有数依托长期积累并不断拓展的多源数据资源，持续研发与优化数据分析模型与应用平台，透过打通从大数据、中数据到精数据的数据轴，直接为公共事务领域、商业领域的优质客户群提供覆盖行动策略、决策支持、价值管理的数据驱动落地型解决方案。公共事务领域服务对象覆盖中央部委到基层政府的各级政府部门及社团组织。商业领域服务对象覆盖金融、地产、汽车、快递与物流、消费品、IT通信、泛健康等多个行业的前沿企业。
+    - text:  
+  - contentinfo [ref=f35e237]:
+    - generic [ref=f35e238]:
+      - generic [ref=f35e239]:
+        - generic [ref=f35e240]:
+          - generic [ref=f35e241]: 产品与服务
+          - link "案例学习" [ref=f35e243] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f35e245] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f35e247] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f35e249] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f35e250]:
+          - generic [ref=f35e251]: 关于我们
+          - link "关于DF" [ref=f35e253] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f35e255] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f35e257] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f35e259] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f35e260]:
+          - generic [ref=f35e261]: 商务合作
+          - generic [ref=f35e262]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f35e264] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f35e265]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f35e266]: 办赛咨询微信
+        - generic [ref=f35e269]: 官方公众号
+        - generic [ref=f35e272]: 选手交流群
+        - generic [ref=f35e275]:
+          - link "我要办赛" [ref=f35e276] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f35e278] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f35e280]:
+        - generic [ref=f35e281]: 合作伙伴
+        - list [ref=f35e282]:
+          - listitem [ref=f35e283]:
+            - generic [ref=f35e284]: 中国计算机学会
+            - generic [ref=f35e285]: OPPO
+          - listitem [ref=f35e286]:
+            - generic [ref=f35e287]: 北京市经信局
+            - generic [ref=f35e288]: 华为
+          - listitem [ref=f35e289]:
+            - generic [ref=f35e290]: 国家电投
+            - generic [ref=f35e291]: 蚂蚁金服
+          - listitem [ref=f35e292]:
+            - generic [ref=f35e293]: 国家电网
+            - generic [ref=f35e294]: 腾讯
+          - listitem [ref=f35e295]:
+            - generic [ref=f35e296]: 中国气象局
+            - generic [ref=f35e297]: 京东
+          - listitem [ref=f35e298]:
+            - generic [ref=f35e299]: 航天科工集团
+            - generic [ref=f35e300]: 平安产险
+          - listitem [ref=f35e301]:
+            - generic [ref=f35e302]: 鹏城实验室
+            - generic [ref=f35e303]: 清华大学
+          - listitem [ref=f35e304]:
+            - generic [ref=f35e305]: 兴业银行
+            - generic [ref=f35e306]: 中国人民大学
+          - listitem [ref=f35e307]:
+            - generic [ref=f35e308]: 建设银行
+            - generic [ref=f35e309]: 北京科技大学
+          - listitem [ref=f35e310]:
+            - generic [ref=f35e311]: 中原银行
+            - generic [ref=f35e312]: 闽江学院
+      - generic [ref=f35e313]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f35e314] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f35e315] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f35e317]:
+    - listitem [ref=f35e318] [cursor=pointer]:
+      - generic [ref=f35e320]:
+        - generic [ref=f35e321]: 
+        - generic [ref=f35e322]: 关注我们
+    - listitem [ref=f35e323] [cursor=pointer]:
+      - generic [ref=f35e325]:
+        - generic [ref=f35e326]: 
+        - generic [ref=f35e327]: 联系我们
+    - listitem [ref=f35e328] [cursor=pointer]:
+      - link " 意见反馈" [ref=f35e329]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f35e330]: 
+        - generic [ref=f35e331]: 意见反馈
+    - listitem: 

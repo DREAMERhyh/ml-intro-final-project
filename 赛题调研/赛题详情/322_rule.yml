@@ -1,0 +1,318 @@
+- generic [ref=f45e4]:
+  - banner [ref=f45e6]:
+    - navigation [ref=f45e7]:
+      - generic [ref=f45e8]:
+        - link [ref=f45e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f45e12]:
+            - listitem [ref=f45e13]:
+              - link "首页" [ref=f45e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f45e15]:
+              - link "竞赛" [ref=f45e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f45e17]:
+              - link "实训" [ref=f45e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f45e19]:
+              - link "社区" [ref=f45e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f45e21]:
+              - link "数据集" [ref=f45e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f45e23]:
+              - link "活动" [ref=f45e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f45e25]
+            - listitem [ref=f45e27]:
+              - link "我要办赛" [ref=f45e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f45e29]:
+            - listitem [ref=f45e31] [cursor=pointer]: 中文
+            - listitem [ref=f45e33] [cursor=pointer]: 工作台
+            - listitem [ref=f45e34]:
+              - button "登录" [ref=f45e35] [cursor=pointer]
+              - button "注册" [ref=f45e36] [cursor=pointer]
+  - generic [ref=f45e38]:
+    - generic [ref=f45e39]:
+      - generic [ref=f45e41]:
+        - generic [ref=f45e42]:
+          - generic [ref=f45e43]: 大奖赛
+          - generic [ref=f45e46]:
+            - heading "大规模分布式多路Join查询优化" [level=2] [ref=f45e48]
+            - generic [ref=f45e49]: 中国计算机学会 & 深鉴科技
+            - generic [ref=f45e56]:
+              - paragraph [ref=f45e58]:
+                - generic [ref=f45e59] [cursor=pointer]: 智能算法
+                - generic [ref=f45e60] [cursor=pointer]: 其他
+              - generic [ref=f45e61]:
+                - strong [ref=f45e62]: 队伍 / 人数
+                - generic [ref=f45e63]: 767 / 784
+              - generic [ref=f45e64]:
+                - strong [ref=f45e65]: 奖金
+                - generic [ref=f45e66]: ￥1,000,000
+        - generic [ref=f45e73]:
+          - generic:
+            - generic [ref=f45e75] [cursor=pointer]: 开赛
+            - generic [ref=f45e76] [cursor=pointer]: 初赛 2018.09.25 ~ 2018.11.11
+            - generic [ref=f45e78] [cursor=pointer]: 结束
+      - generic [ref=f45e81]:
+        - generic [ref=f45e83]:
+          - generic [ref=f45e84]: 不可报名
+          - menubar [ref=f45e85]:
+            - menuitem "赛制规则" [ref=f45e86] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f45e87] [cursor=pointer]
+            - menuitem "排行榜" [ref=f45e88] [cursor=pointer]
+            - menuitem "常见问题" [ref=f45e89] [cursor=pointer]
+        - generic [ref=f45e92]:
+          - list [ref=f45e95]:
+            - listitem "大赛介绍" [ref=f45e96]:
+              - link "大赛介绍" [ref=f45e97] [cursor=pointer]:
+                - /url: "#_0"
+            - listitem "赛题名称" [ref=f45e98]:
+              - link "赛题名称" [ref=f45e99] [cursor=pointer]:
+                - /url: "#_6"
+            - listitem "赛题背景" [ref=f45e100]:
+              - link "赛题背景" [ref=f45e101] [cursor=pointer]:
+                - /url: "#_10"
+            - listitem "赛题任务" [ref=f45e102]:
+              - link "赛题任务" [ref=f45e103] [cursor=pointer]:
+                - /url: "#_16"
+            - listitem "大赛赛程" [ref=f45e104]:
+              - link "大赛赛程" [ref=f45e105] [cursor=pointer]:
+                - /url: "#_32"
+            - listitem "奖池奖项" [ref=f45e106]:
+              - link "奖池奖项" [ref=f45e107] [cursor=pointer]:
+                - /url: "#_53"
+            - listitem "交流QQ群" [ref=f45e108]:
+              - link "交流QQ群" [ref=f45e109] [cursor=pointer]:
+                - /url: "#QQ_84"
+            - listitem "大赛规则" [ref=f45e110]:
+              - link "大赛规则" [ref=f45e111] [cursor=pointer]:
+                - /url: "#_88"
+            - listitem "组织单位" [ref=f45e112]:
+              - link "组织单位" [ref=f45e113] [cursor=pointer]:
+                - /url: "#_102"
+            - listitem "出题单位介绍" [ref=f45e114]:
+              - link "出题单位介绍" [ref=f45e115] [cursor=pointer]:
+                - /url: "#_120"
+          - generic [ref=f45e118]:
+            - heading "大赛介绍" [level=4] [ref=f45e119]
+            - paragraph [ref=f45e120]: 2018 CCF大数据与计算智能大赛（BDCI 2018 )由教育部高等学校计算机类专业教学指导委员会、沈阳市人民政府指导共同指导，中国计算机学会主办，以前沿技术与应用为导向, 汇聚政产学研用智慧。
+            - paragraph [ref=f45e121]: BDCI大赛通过连续五年举办，累计吸引来自25个国家、1000余所科高校、1200余家企事业单位、80余所科研机构的30000余人参与，已成为最具影响力的大数据赛事品牌之一。BDCI 2018立足国际化、产业化、规模化、普及化，面向金融、电信、汽车等方向，发布算法赛、系统赛、方案赛10道赛题，面向全球开放报名。数据驱动，智见未来！
+            - heading "赛题名称" [level=4] [ref=f45e122]
+            - paragraph [ref=f45e123]: 大规模分布式多路Join查询优化（系统题）
+            - heading "赛题背景" [level=4] [ref=f45e124]
+            - paragraph [ref=f45e125]: 随着互联网以及信息技术的迅速发展，各行各业积累了巨大的数据资源，推动全球进入了大数据时代。与此同时，人们也逐渐意识到大数据背后隐藏着巨大的应用价值和经济价值。因此，近几年来，各行各业大数据分析处理需求不断增长，各种大数据分析处理技术也得到了快速发展。作为大数据分析应用中最为常用的技术之一，大数据查询分析吸引了学术界和工业界的广泛关注。
+            - paragraph [ref=f45e126]: 在大数据查询分析技术中，多路Join查询在许多大数据分析场景中扮演着重要的角色。除了传统的多表关联查询分析应用之外，多路Join查询还可以被用于检测复杂网络中的模式结构、挖掘语义网中的知识等场景。然而，在大数据分布式存储模式下，已有的单机多路Join查询算法并不适用，因此，需要研究高效的分布式多路Join查询算法。与单机多路Join查询相比，大规模分布式多路Join查询与优化具有更高的技术挑战性，不仅需要考虑Join过程中的计算开销，还需要考虑计算节点间的数据传输与通信开销。本赛题旨在基于大数据分布式计算引擎Apache Spark，对分布式多路Join算法进行优化，进而提升分布式多路Join查询的性能。
+            - heading "赛题任务" [level=4] [ref=f45e127]
+            - paragraph [ref=f45e128]: 本赛题中每个数据集分别包含两个具体的多路Join查询分析任务。通过不同的查询任务来综合评价选手们设计的分布式多路Join查询算法。
+            - paragraph [ref=f45e129]: （1）基于TPC-DS的多路Join查询任务 基于TPC-DS的多路Join查询任务包含Query72和Query25，这两个查询任务均为涉及到8张表的多路Join查询。Query 72和Query25对应的SQL语句可查看附录。
+            - paragraph [ref=f45e130]: （2）基于LiveJournal数据集的多路Join查询任务 LiveJournal数据集只包含一张好友关系表，因此相关的所有多路Join查询任务都是self-join。另外，由于LiveJournal的好友关系表是有向的，故所有的多路Join查询任务也都是有向的。基于LiveJournal数据集的两个多路Join查询任务如下所示：
+            - paragraph [ref=f45e131]: 查询任务一：列举出LiveJournal社交网络中所有的有向四边形（directed rectangle）。该查询是一个四路Join查询，其对应的查询结构如图1(a)所示。图中的顶点表示LiveJournal中用户ID，该结构的含义：构成循环好友关系的四用户对（a-b-c-d）。任务中每一条查询结果的输出包含四个字段，输出顺序为a-b-c-d，其中a<b<c<d。
+            - paragraph [ref=f45e132]:
+              - img "15378602911.png" [ref=f45e133]
+            - paragraph [ref=f45e134]: 查询任务二：列举出LiveJournal社交网络中如图1(b)所示的结构。该查询是一个七路Join查询，该结构的含义：给定两组构成循环好友关系的三用户对(a-b-c与f-d-e)，其中一组中的某用户和另外一组中的某用户是好友关系，如c和d。该任务中每一条查询结果的输出包含六个字段，输出顺序为a-b-c-d-e-f，其中a<b<c<d<e<f。
+            - heading "大赛赛程" [level=4] [ref=f45e135]
+            - paragraph [ref=f45e136]: BDCI 2018 分第一、第二共2个赛道进行，第一赛道为算法题、方案题共6道，由优秀企业组织出题，分初赛、复赛、决赛；第二赛道为系统题、算法题、方案题共4道，由CCF专家组织出题，分初赛、决赛。两个赛道各自独立，参赛者可以选择多个赛道多个题目研究，可进入多个赛题决赛，以下为本赛题赛程：
+            - paragraph [ref=f45e137]: 2018年9月26日，12:00:00【赛题&数据发布】
+            - blockquote [ref=f45e138]:
+              - paragraph [ref=f45e139]: 可查看赛题信息，开放报名组队；可下载赛题数据，开放作品评测
+            - paragraph [ref=f45e140]: 2018年9月26日，12:00:00-2018年11月11日，23:59:59【大赛初赛】
+            - blockquote [ref=f45e141]:
+              - paragraph [ref=f45e142]: 可持续报名并提交作品，每周一将会对前一周提交作品进行统一评测，并更新排行榜
+            - paragraph [ref=f45e143]: 2018年11月12日，00:00:01-2018年11月15日，23:59:59【决赛入围审核】
+            - blockquote [ref=f45e144]:
+              - paragraph [ref=f45e145]: 反作弊工作展开，复核后初赛最后一周排行榜Top5入围决赛
+            - paragraph [ref=f45e146]: 2018年12月1日-2018年12月2日【大赛决赛】
+            - blockquote [ref=f45e147]:
+              - paragraph [ref=f45e148]: 数据科学家论坛，答辩评审，颁奖典礼
+            - heading "奖池奖项" [level=4] [ref=f45e149]
+            - paragraph [ref=f45e150]: （1）单赛题奖（本赛题）
+            - table [ref=f45e151]:
+              - rowgroup [ref=f45e152]:
+                - row [ref=f45e153]:
+                  - columnheader "奖项" [ref=f45e154]
+                  - columnheader "数量" [ref=f45e155]
+                  - columnheader "奖金（¥）" [ref=f45e156]
+              - rowgroup [ref=f45e157]:
+                - row [ref=f45e158]:
+                  - cell "一等奖" [ref=f45e159]
+                  - cell "本赛题1支团队" [ref=f45e160]
+                  - cell "每支队伍2万元" [ref=f45e161]
+                - row [ref=f45e162]:
+                  - cell "二等奖" [ref=f45e163]
+                  - cell "本赛题2支团队" [ref=f45e164]
+                  - cell "每支队伍1万元" [ref=f45e165]
+                - row [ref=f45e166]:
+                  - cell "三等奖" [ref=f45e167]
+                  - cell "本赛题2支团队" [ref=f45e168]
+                  - cell "每支队伍5千元" [ref=f45e169]
+                - row [ref=f45e170]:
+                  - cell "周冠军" [ref=f45e171]
+                  - cell "本赛题每周榜冠军团队" [ref=f45e172]
+                  - cell "每支队伍1个硬盘 / kindle" [ref=f45e173]
+            - paragraph [ref=f45e174]: （2）CCF特别奖
+            - table [ref=f45e175]:
+              - rowgroup [ref=f45e176]:
+                - row [ref=f45e177]:
+                  - columnheader "奖项" [ref=f45e178]
+                  - columnheader "数量" [ref=f45e179]
+                  - columnheader "奖金（¥）" [ref=f45e180]
+              - rowgroup [ref=f45e181]:
+                - row [ref=f45e182]:
+                  - cell "综合特等奖" [ref=f45e183]
+                  - cell "1支团队" [ref=f45e184]
+                  - cell "每支队伍3万元" [ref=f45e185]
+                - row [ref=f45e186]:
+                  - cell "最佳算法能力奖" [ref=f45e187]
+                  - cell "1支团队" [ref=f45e188]
+                  - cell "每支队伍1万元" [ref=f45e189]
+                - row [ref=f45e190]:
+                  - cell "最佳商业价值奖" [ref=f45e191]
+                  - cell "1支团队" [ref=f45e192]
+                  - cell "每支队伍1万元" [ref=f45e193]
+                - row [ref=f45e194]:
+                  - cell "最佳商业探索奖" [ref=f45e195]
+                  - cell "1支团队" [ref=f45e196]
+                  - cell "每支队伍1万元" [ref=f45e197]
+                - row [ref=f45e198]:
+                  - cell "优秀指导老师奖" [ref=f45e199]
+                  - cell / [ref=f45e200]
+                  - cell "每位老师5千元" [ref=f45e201]
+                - row [ref=f45e202]:
+                  - cell "特别贡献奖" [ref=f45e203]
+                  - cell / [ref=f45e204]
+                  - cell / [ref=f45e205]
+            - paragraph [ref=f45e206]: （3）权威证书 单赛题奖一二三等奖，及CCF特别奖获奖团队，都可以获得由中国计算机学会颁发的权威纸质证书，每道赛题复赛入围团队成员，都可获得电子版证书。
+            - paragraph [ref=f45e207]: （4）绿色通道 每道赛题复赛入围团队，经评审考核后，可优先获得出题单位入职及实习机会绿色通道。
+            - paragraph [ref=f45e208]: （5）创投孵化 每道赛题决赛入围团队，经评审考核后，可获得创投孵化机会。
+            - heading "交流QQ群" [level=4] [ref=f45e209]
+            - paragraph [ref=f45e210]: BDCI 2018-大规模分布式多路Join查询优化：894079574
+            - heading "大赛规则" [level=4] [ref=f45e211]
+            - paragraph [ref=f45e212]: （1）大赛以团队形式报名，参赛团队成员人数为1-5名，报名时所有成员需提供个人基本信息，并通过报名平台实名认证，参赛者应当保证所提供信息的真实性；
+            - paragraph [ref=f45e213]: （2）大赛面向全球开放，高校（本科生、硕士生、博士生）、科研院所、企业从业人员及技术研究者，均可以个人身份组队报名参加。大赛合作和技术支持单位能接触到相关数据的人员禁止参赛；
+            - paragraph [ref=f45e214]: （3）参赛团队必须有一个合适的“团队名称”，并建议有一位指导老师做赛题相关辅导。参赛团队报名之后，若有人员变动，团队可在报名平台自行调整，但报名截止之后，不允许再变更成员；
+            - paragraph [ref=f45e215]: （4）初赛阶段，每道赛题成绩排名前50支团队，经审核后，进入复赛；复赛阶段，每道赛题成绩排名前5支团队，经审核后，进入决赛；
+            - paragraph [ref=f45e216]: （5）参赛者禁止注册多账户报名比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品，经发现将取消比赛成绩并严肃处理；
+            - paragraph [ref=f45e217]: （6）组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。
+            - heading "组织单位" [level=4] [ref=f45e218]
+            - paragraph [ref=f45e219]:
+              - strong [ref=f45e220]: 指导单位
+              - text: ：教育部高等学校计算机类专业教学指导委员会、沈阳市人民政府
+            - paragraph [ref=f45e221]:
+              - strong [ref=f45e222]: 主办单位
+              - text: ：中国计算机学会
+            - paragraph [ref=f45e223]:
+              - strong [ref=f45e224]: 承办单位
+              - text: ：中共沈阳市浑南区委员会、沈阳市浑南区人民政府、教育部易班发展中心、CCF大数据专家委员会、教育部信息技术新工科联盟、中国工业与应用数学学会大数据与人工智能专委会、CCF中文信息技术专业委员会、CCF数据库专业委员会、CCF高性能计算专业委员会、数联众创
+            - paragraph [ref=f45e225]:
+              - strong [ref=f45e226]: 战略合作
+              - text: ：百分点
+            - paragraph [ref=f45e227]:
+              - strong [ref=f45e228]: 合作单位
+              - text: ：阿里巴巴集团、百度、中国联通研究院、中科天玑、宜信大数据、艾普深瞳、执御、深鉴科技、零点有数、费马科技
+            - paragraph [ref=f45e229]:
+              - strong [ref=f45e230]: 支持单位
+              - text: ：清华大学、北京大学、中国科学院大学、北京理工大学、中关村大数据产业联盟、中国大数据产业应用协同创新联盟、清数大数据产业联盟、沈阳国家大学科技城管委会
+            - paragraph [ref=f45e231]:
+              - strong [ref=f45e232]: 合作媒体
+              - text: ：中央广播电视总台、人民日报、新华社、中青报、光明网、凤凰网、中华网、香港卫视、中国国际教育电视台、腾讯媒体、搜狐媒体、网易媒体、优酷视频
+            - paragraph [ref=f45e233]:
+              - strong [ref=f45e234]: 官方竞赛平台
+              - text: ：DataFountain
+            - heading "出题单位介绍" [level=4] [ref=f45e235]
+            - paragraph [ref=f45e236]: 深鉴科技（DeePhi）创立于 2016 年，创始团队由清华大学与斯坦福大学的深度学习硬件加速研究者组成， 致力于为全球人工智能提供更高效、更便捷、更经济的深度学习平台解决方案，并使之可灵活扩展于服务器 端与嵌入式端，让深度学习赋予万物智能。 作为全球领导性的加速方案和深度学习平台提供者，深鉴科技具备世界顶尖的神经网络压缩、编译、体系结 构与指令集结构设计、FPGA 开发和系统集成的完整开发能力，并始终坚持算法、软件、硬件的协同优化， 在加速前沿创新的同时深耕应用和市场。2018 年 7 月，自适应和智能计算的全球领导企业赛灵思公司 (Xil- inx, Inc., (NASDAQ:XL-NX)) 正式宣布已经完成对深鉴科技的收购。 深鉴具备世界前沿的神经网络压缩编译工具链、深度学习处理器 DPU 设计、FPGA 开发与系统优化技术能力。 团队在国际顶级会议 ICLR 2016/FPGA 2017 会议中获得最佳论文奖 , 并且于 Hot Chips 2016 首次向世 界推出了自己的两款处理器架构。
+    - text:  
+  - contentinfo [ref=f45e237]:
+    - generic [ref=f45e238]:
+      - generic [ref=f45e239]:
+        - generic [ref=f45e240]:
+          - generic [ref=f45e241]: 产品与服务
+          - link "案例学习" [ref=f45e243] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f45e245] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f45e247] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f45e249] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f45e250]:
+          - generic [ref=f45e251]: 关于我们
+          - link "关于DF" [ref=f45e253] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f45e255] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f45e257] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f45e259] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f45e260]:
+          - generic [ref=f45e261]: 商务合作
+          - generic [ref=f45e262]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f45e264] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f45e265]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f45e266]: 办赛咨询微信
+        - generic [ref=f45e269]: 官方公众号
+        - generic [ref=f45e272]: 选手交流群
+        - generic [ref=f45e275]:
+          - link "我要办赛" [ref=f45e276] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f45e278] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f45e280]:
+        - generic [ref=f45e281]: 合作伙伴
+        - list [ref=f45e282]:
+          - listitem [ref=f45e283]:
+            - generic [ref=f45e284]: 中国计算机学会
+            - generic [ref=f45e285]: OPPO
+          - listitem [ref=f45e286]:
+            - generic [ref=f45e287]: 北京市经信局
+            - generic [ref=f45e288]: 华为
+          - listitem [ref=f45e289]:
+            - generic [ref=f45e290]: 国家电投
+            - generic [ref=f45e291]: 蚂蚁金服
+          - listitem [ref=f45e292]:
+            - generic [ref=f45e293]: 国家电网
+            - generic [ref=f45e294]: 腾讯
+          - listitem [ref=f45e295]:
+            - generic [ref=f45e296]: 中国气象局
+            - generic [ref=f45e297]: 京东
+          - listitem [ref=f45e298]:
+            - generic [ref=f45e299]: 航天科工集团
+            - generic [ref=f45e300]: 平安产险
+          - listitem [ref=f45e301]:
+            - generic [ref=f45e302]: 鹏城实验室
+            - generic [ref=f45e303]: 清华大学
+          - listitem [ref=f45e304]:
+            - generic [ref=f45e305]: 兴业银行
+            - generic [ref=f45e306]: 中国人民大学
+          - listitem [ref=f45e307]:
+            - generic [ref=f45e308]: 建设银行
+            - generic [ref=f45e309]: 北京科技大学
+          - listitem [ref=f45e310]:
+            - generic [ref=f45e311]: 中原银行
+            - generic [ref=f45e312]: 闽江学院
+      - generic [ref=f45e313]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f45e314] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f45e315] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f45e317]:
+    - listitem [ref=f45e318] [cursor=pointer]:
+      - generic [ref=f45e320]:
+        - generic [ref=f45e321]: 
+        - generic [ref=f45e322]: 关注我们
+    - listitem [ref=f45e323] [cursor=pointer]:
+      - generic [ref=f45e325]:
+        - generic [ref=f45e326]: 
+        - generic [ref=f45e327]: 联系我们
+    - listitem [ref=f45e328] [cursor=pointer]:
+      - link " 意见反馈" [ref=f45e329]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f45e330]: 
+        - generic [ref=f45e331]: 意见反馈
+    - listitem: 

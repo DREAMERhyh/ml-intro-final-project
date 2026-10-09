@@ -1,0 +1,328 @@
+- generic [ref=f66e4]:
+  - banner [ref=f66e6]:
+    - navigation [ref=f66e7]:
+      - generic [ref=f66e8]:
+        - link [ref=f66e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f66e12]:
+            - listitem [ref=f66e13]:
+              - link "首页" [ref=f66e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f66e15]:
+              - link "竞赛" [ref=f66e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f66e17]:
+              - link "实训" [ref=f66e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f66e19]:
+              - link "社区" [ref=f66e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f66e21]:
+              - link "数据集" [ref=f66e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f66e23]:
+              - link "活动" [ref=f66e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f66e25]
+            - listitem [ref=f66e27]:
+              - link "我要办赛" [ref=f66e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f66e29]:
+            - listitem [ref=f66e31] [cursor=pointer]: 中文
+            - listitem [ref=f66e33] [cursor=pointer]: 工作台
+            - listitem [ref=f66e34]:
+              - button "登录" [ref=f66e35] [cursor=pointer]
+              - button "注册" [ref=f66e36] [cursor=pointer]
+  - generic [ref=f66e38]:
+    - generic [ref=f66e39]:
+      - generic [ref=f66e41]:
+        - generic [ref=f66e42]:
+          - generic [ref=f66e43]: 经典赛
+          - generic [ref=f66e46]:
+            - heading "基于人工智能的漏洞数据分类" [level=2] [ref=f66e48]
+            - generic [ref=f66e49]: 中国计算机学会 & 大数据协同安全技术国家工程研究中心 & 中国科学院信息工程研究所 & 360未来安全研究院工业互联网实验室
+            - generic [ref=f66e56]:
+              - paragraph [ref=f66e58]:
+                - generic [ref=f66e59] [cursor=pointer]: 智能算法
+                - generic [ref=f66e60] [cursor=pointer]: 关系抽取
+                - generic [ref=f66e61] [cursor=pointer]: 文本分类
+                - generic [ref=f66e62] [cursor=pointer]: 大数据
+                - generic [ref=f66e63] [cursor=pointer]: 互联网
+                - generic [ref=f66e64] [cursor=pointer]: 安全
+              - generic [ref=f66e65]:
+                - strong [ref=f66e66]: 队伍 / 人数
+                - generic [ref=f66e67]: 411 / 436
+              - generic [ref=f66e68]:
+                - strong [ref=f66e69]: 奖金
+                - generic [ref=f66e70]: ￥80,000
+        - generic [ref=f66e78]:
+          - generic:
+            - generic [ref=f66e80] [cursor=pointer]: 开赛
+            - generic [ref=f66e81] [cursor=pointer]: 初赛 2022.08.20 ~ 2022.11.30
+            - generic [ref=f66e83] [cursor=pointer]: A 榜
+            - generic [ref=f66e85] [cursor=pointer]: B 榜
+            - generic [ref=f66e87] [cursor=pointer]: 结束
+      - generic [ref=f66e90]:
+        - generic [ref=f66e92]:
+          - generic [ref=f66e93]: 报名经典赛
+          - menubar [ref=f66e95]:
+            - menuitem "赛制规则" [ref=f66e96] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f66e97] [cursor=pointer]
+            - menuitem "排行榜" [ref=f66e98] [cursor=pointer]
+            - menuitem "交流讨论" [ref=f66e99] [cursor=pointer]
+            - menuitem "常见问题" [ref=f66e100] [cursor=pointer]
+            - menuitem "邀请有礼" [ref=f66e101] [cursor=pointer]
+        - generic [ref=f66e104]:
+          - generic [ref=f66e105]:
+            - list [ref=f66e108]:
+              - listitem "数据说明" [ref=f66e109]:
+                - link "数据说明" [ref=f66e110] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "数据特征" [ref=f66e111]:
+                - link "数据特征" [ref=f66e112] [cursor=pointer]:
+                  - /url: "#_39"
+              - listitem "提交要求" [ref=f66e113]:
+                - link "提交要求" [ref=f66e114] [cursor=pointer]:
+                  - /url: "#_78"
+              - listitem "评测标准" [ref=f66e115]:
+                - link "评测标准" [ref=f66e116] [cursor=pointer]:
+                  - /url: "#_92"
+              - listitem "限制规则" [ref=f66e117]:
+                - link "限制规则" [ref=f66e118] [cursor=pointer]:
+                  - /url: "#_97"
+            - generic [ref=f66e119]:
+              - generic [ref=f66e120]:
+                - generic [ref=f66e121]:
+                  - paragraph [ref=f66e122]: 2022/08/26 22:51:27 赛题数据
+                  - paragraph [ref=f66e123]:
+                    - generic [ref=f66e125]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f66e126]: 
+                    - text: "training_dataset - MD5: 56E013FBFAA443998F74036720C52556"
+                - generic [ref=f66e127]:
+                  - paragraph [ref=f66e128]: 2022/08/26 22:51:58 赛题数据
+                  - paragraph [ref=f66e129]:
+                    - generic [ref=f66e131]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f66e132]: 
+                    - text: "test_dataset_A - MD5: 5E3CACC11F92CB4A4EC6AA390D7AA82F"
+                - generic [ref=f66e133]:
+                  - paragraph [ref=f66e134]: 2022/10/14 22:17:08 赛题数据
+                  - paragraph [ref=f66e135]:
+                    - generic [ref=f66e137]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f66e138]: 
+                    - text: "test_dataset_B - MD5: 0B289CBDE71E2F4C693A091A29FE6A18"
+                - generic [ref=f66e139]:
+                  - paragraph [ref=f66e140]: 2022/09/19 13:52:19 提交样例
+                  - paragraph [ref=f66e141]:
+                    - generic [ref=f66e143]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f66e144]: 
+                    - text: "submit_example - MD5: 7A1847BFB7CB8DE15D8EEDD5FF8A097D"
+                - generic [ref=f66e145]:
+                  - paragraph [ref=f66e146]: 2022/10/14 22:17:59 提交样例
+                  - paragraph [ref=f66e147]:
+                    - generic [ref=f66e149]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f66e150]: 
+                    - text: "submit_example_B - MD5: 89B414BE5BE40331324E2E2079FA47DD"
+              - generic [ref=f66e152]:
+                - heading "数据说明" [level=4] [ref=f66e153]
+                - paragraph [ref=f66e154]:
+                  - strong [ref=f66e155]: 网络节点漏洞信息建模规则
+                  - text: 对给定漏洞数据依照下述给定的详细规则进行分类。
+                - paragraph [ref=f66e156]:
+                  - strong [ref=f66e157]: 模式化语句
+                  - text: "VULN（CVE-number、Privilege-Required、Attack-Vector、Impact） 参数说明： 我们需要把漏洞的描述信息，标注出以下几个标签： ● CVE-Number ： 即漏洞库中的漏洞cve编号，用来对漏洞详细信息进行收录、管理与识别等。 ● Privilege-Required ：即漏洞利用所需的攻击者权限；攻击者只有先获取到利用该漏洞的前提权限，才能对该节点发动原子攻击，权限等级的枚举为：{admin/root、Nonprivileged、access、unknown}, admin/root表明攻击者获取到了最高权限，为单一标签；Nonprivileged表明攻击者可以以普通权限（非特权）的身份操作主机，access表明仅拥有节点的访问权限（网络可达）；unknown为从描述中获取不到该标签对应的内容，即根据描述得不到需要的权限信息。 ● Attack-Vector ：攻击向量（介质）；攻击者是通过某种介质来利用该漏洞的，向量的枚举为{remote、Non-remote },remote表示可通过远程方式完成攻击，Non-remote表示不能通过远程的方式来完成攻击（即需要通过本地物理接触（cvss中的physical））。 ● Impact ：漏洞利用的结果（完成漏洞利用获取到的权限），可分为三级，分别为（Impact-level1、Impact-level2、Impact-level3），Impact-level1的枚举为{ Privilege-Gained(RCE)、Information-disclosure、DoS、access、other}, Privilege-Gained(RCE)在Impact-level2下的枚举为{ admin/root、Nonprivileged、unknown}，（information-disclosure）在Impact-level2下的枚举为{local(credit)、other-target(credit)、other}, Impact-level3即local(credit)细化枚举为{user/root、Nonprivileged、unknown}、other-target(credit)枚举为{user/root、Nonprivileged、unknown}； Privilege-Gained(RCE)表示可获取到的权限：admin/root表示该漏洞利用可获取到该原子的最高权限，注意无论是root权限或者admin权限均为标签admin/root；Nonprivileged表示该漏洞利用可获取到该原子的普通非特权权限；unknown即为从描述中获取不到权限的信息，即为不清楚；Information-disclosure表示该漏洞为信息泄漏，而其中local(credit)表示该漏洞可获取到该原子的登录凭证；other-target(credit)表示该漏洞可获取到其他原子的登录凭证，other表示为该漏洞泄漏的是没有登录凭证类的其他信息；DoS表示该漏洞为拒绝服务漏洞；access表示可获取的网络的访问状态，（例如：通过攻击防火墙，只是修改策略，可造成部分本来不能访问的端口服务可正常访问），other即为其他不属于上述的影响。"
+                - paragraph [ref=f66e158]:
+                  - strong [ref=f66e159]: 标签分类标准的详细说明
+                  - text: ● Privilege-Required：即漏洞利用所需要的权限，漏洞描述中若存在利用需要登录授权后才能利用，需要普通权限即为Nonprivileged、需要admin或者root权限即为admin/root、若是直接通过网络访问即可利用，则为access；若从描述中不能得该部分的信息即为unknown。 ● Attack-Vector（攻击介质）：即为漏洞描述中的攻击方式，若是通过远程网络攻击即为remote，若是通过非远程方式的话（本地物理接触攻击）即为Non-remote。 ● Impact：Impact（Impact-level1）即为描述中成功利用该漏洞的所产生的影响，根据漏洞类型而异，RCE、代码执行等可获取到权限Privilege-Gained(RCE)，提权漏洞成功利用即可获得最高（root/admin）权限；DoS（denial of service）漏洞即为拒绝服务漏洞；access为可利用漏洞获取到访问权限；other即为不属于以上所列出的影响的其他影响； Impact（Impact-level2）为若Impact（Impact-level1）漏洞类型为Privilege-Gained(RCE)，即为获取到的权限分类，普通权限Nonprivileged、最高权限admin/root以及不清楚unknown；根据描述内容即可确定；若Impact（Impact-level1）漏洞类型为信息泄漏，且能获取到本机的登录凭证，即为local(credit)，若能获取到其他的非本机的凭证，即为other-target(credit)，若描述中未说明是否获取到权限或者没有获取到即为other; Impact（Impact-level3）即为获取到的凭证的权限（一般非特权权限Nonprivileged、最高权限admin/root、unknown）。
+                - paragraph [ref=f66e160]:
+                  - strong [ref=f66e161]: 单条漏洞的标签规则所包含的信息
+                  - text: "以给定的一定量的额外未标注数据中的单条漏洞的标签规则包含的信息条目CVE-2022-0162为例:"
+                  - img "图片5.jpg" [ref=f66e162]
+                  - text: 提取出漏洞编号与描述如下：
+                  - img "图片6.jpg" [ref=f66e163]
+                  - text: 由该条CVE描述中，我们可以进行标签分类：
+                - table [ref=f66e164]:
+                  - rowgroup [ref=f66e165]:
+                    - row [ref=f66e166]:
+                      - columnheader "编号" [ref=f66e167]
+                      - columnheader "标签条目" [ref=f66e168]
+                      - columnheader "含义" [ref=f66e169]
+                      - columnheader "示例" [ref=f66e170]
+                  - rowgroup [ref=f66e171]:
+                    - row [ref=f66e172]:
+                      - cell "1" [ref=f66e173]
+                      - cell "CVE-Number" [ref=f66e174]
+                      - cell "漏洞的CVE编号" [ref=f66e175]
+                      - cell "CVE-2022-0162" [ref=f66e176]
+                    - row [ref=f66e177]:
+                      - cell "2" [ref=f66e178]
+                      - cell "Privilege-Required" [ref=f66e179]
+                      - cell "漏洞利用所需要的权限" [ref=f66e180]
+                      - cell "access" [ref=f66e181]
+                    - row [ref=f66e182]:
+                      - cell "3" [ref=f66e183]
+                      - cell "Attack-Vector" [ref=f66e184]
+                      - cell "攻击介质" [ref=f66e185]
+                      - cell "remote" [ref=f66e186]
+                    - row [ref=f66e187]:
+                      - cell "4" [ref=f66e188]
+                      - cell "Impact（Impact-level1）" [ref=f66e189]
+                      - cell "漏洞利用的影响" [ref=f66e190]
+                      - cell "information-disclosure" [ref=f66e191]
+                    - row [ref=f66e192]:
+                      - cell "5" [ref=f66e193]
+                      - cell "Impact（Impact-level2）" [ref=f66e194]
+                      - cell "若Impact-level1为信息泄漏类型漏洞，该标签利用获取到的有效登录凭证" [ref=f66e195]
+                      - cell "local(credit)" [ref=f66e196]
+                    - row [ref=f66e197]:
+                      - cell "6" [ref=f66e198]
+                      - cell "Impact（Impact-level3）" [ref=f66e199]
+                      - cell "信息泄漏类型漏洞利用凭证登录所获取到的权限" [ref=f66e200]
+                      - cell "admin/root（为单一标签）" [ref=f66e201]
+                - paragraph [ref=f66e202]:
+                  - strong [ref=f66e203]: 参数示意图
+                  - text: 漏洞建模参数示意图：
+                  - img "3785da1fff6bb69eab11ad95dd4c3f8.jpg" [ref=f66e204]
+                  - text: 注：若漏洞描述中存在多个Impact，即Impact存在多值的情况，其顺序依照上述示意图中Impact标签中列举的顺序（Privileged-Gained(RCE)、infomation-disclosure、DoS、access、other），优先采用顺序最靠前的唯一一个。举例：若漏洞描述中的所述的影响为：DoS和Privileged-Gained(RCE)，则其标签为：Privileged-Gained(RCE)；
+                - heading "数据特征" [level=4] [ref=f66e205]
+                - paragraph [ref=f66e206]:
+                  - strong [ref=f66e207]: 数据简介
+                  - text: 1.训练集数据：给定的已标注的数据4499条； 2.A/B榜测试集； A榜1794条；B榜2686条； 3.额外无标注数据6w条 漏洞数据以json格式给出，其中每条cve数据含有description、cve-id，cpe字段等详细信息；
+                - paragraph [ref=f66e208]:
+                  - strong [ref=f66e209]: 数据示例
+                  - text: 1.训练集数据（已标注的数据）：
+                  - img "图片2.jpg" [ref=f66e210]
+                  - text: 2.A/B榜测试集：
+                  - img "图片3.jpg" [ref=f66e211]
+                  - text: 3.额外无标注数据：
+                  - img "图片4.jpg" [ref=f66e212]
+                - paragraph [ref=f66e213]:
+                  - strong [ref=f66e214]: 训练集
+                  - text: 已标注数据：给定量的已标注好的数据； 额外无标注数据：给定训练集数据样本模版，完整训练集需要参赛选手依照模版对额外无标注数据根据漏洞描述进行分类打标签来制作； 例如：CVE-2022-0162
+                  - img "图片5.jpg" [ref=f66e215]
+                  - text: 由该条CVE描述中，我们可以进行标签分类：
+                  - img "微信图片_20220830230443.jpg" [ref=f66e216]
+                - paragraph [ref=f66e217]:
+                  - strong [ref=f66e218]: 测试集
+                  - text: 给定量的测试数据集。
+                - paragraph [ref=f66e219]:
+                  - strong [ref=f66e220]: 数据字段解析
+                  - text: 在cve_data_meta标签中的ID字段即为cve-number，cpe_match标签中的cpe23uri字段即为漏洞对应的cpe字段，该字段会存在不唯一的情况，在该赛题场景下，无需对cpe字段进行分类，可忽略。description_data中的value字段是该漏洞的描述字段。
+                - heading "提交要求" [level=4] [ref=f66e221]
+                - paragraph [ref=f66e222]:
+                  - strong [ref=f66e223]: 提交文件的格式
+                  - text: 提交文件如下： 1)训练的模型文件，用于验证模型的真实性，防止参赛选手手工标注；此文件详见复现阶段提交要求。 2)利用模型分类好的excel漏洞数据文档，以便于评分用途。
+                  - strong [ref=f66e225]: 注意：选手一定要在提交文件时将标签映射到标准大小写（按照漏洞建模参数示意图中的大小写）
+                  - strong [ref=f66e226]: 提交示例
+                  - text: 提交文件的示例Excel文件： Impact按照标签分级为Impact-level1、Impact-level2、Impact-level3；
+                  - img "图片7.jpg" [ref=f66e227]
+                - heading "评测标准" [level=4] [ref=f66e228]
+                - paragraph [ref=f66e229]: 参赛队员依据预给出的示例excel文件提交自己的文件，参赛平台对提交的文件对比已分类好的标准数据（答案）进行对比，并给出参赛选手最终的准确率，依据提交的数据分类结果的准确率进行评分。
+                - heading "限制规则" [level=4] [ref=f66e230]
+                - paragraph [ref=f66e231]:
+                  - strong [ref=f66e232]: 模型方法限制
+                  - text: 提倡单模型创新，不建议使用多模型（ensemble）融合策略; 注：为了体现模型的先进性和可用性，我们在最终队伍排序时，将对模型大小和模型推理时间进行考虑，结合准确性和推理速度对选手进行综合打分。
+                  - strong [ref=f66e233]: 数据限制
+                  - text: 1)本次比赛给定的数据只能用于模型评测，禁止对外传播，违者必究。 2)本赛题会给定训练集数据、a/b榜测试集数据和一定数量的额外无标注数据，禁止使用除上述三部分数据之外的其他第三方数据，禁止参赛选手手工标注测试集数据，但不限于额外给定的无标注数据。
+                  - strong [ref=f66e234]: 深度学习框架限制
+                  - text: 1)限制使用pytorch、tensorflow、paddlepaddle 3种主流框架。
+                  - strong [ref=f66e235]: 预训练语言模型
+                  - text: 1)参赛选手所用的预训练语言模型均可公开追溯。
+          - text: 
+    - text:   
+  - contentinfo [ref=f66e236]:
+    - generic [ref=f66e237]:
+      - generic [ref=f66e238]:
+        - generic [ref=f66e239]:
+          - generic [ref=f66e240]: 产品与服务
+          - link "案例学习" [ref=f66e242] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f66e244] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f66e246] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f66e248] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f66e249]:
+          - generic [ref=f66e250]: 关于我们
+          - link "关于DF" [ref=f66e252] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f66e254] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f66e256] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f66e258] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f66e259]:
+          - generic [ref=f66e260]: 商务合作
+          - generic [ref=f66e261]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f66e263] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f66e264]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f66e265]: 办赛咨询微信
+        - generic [ref=f66e268]: 官方公众号
+        - generic [ref=f66e271]: 选手交流群
+        - generic [ref=f66e274]:
+          - link "我要办赛" [ref=f66e275] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f66e277] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f66e279]:
+        - generic [ref=f66e280]: 合作伙伴
+        - list [ref=f66e281]:
+          - listitem [ref=f66e282]:
+            - generic [ref=f66e283]: 中国计算机学会
+            - generic [ref=f66e284]: OPPO
+          - listitem [ref=f66e285]:
+            - generic [ref=f66e286]: 北京市经信局
+            - generic [ref=f66e287]: 华为
+          - listitem [ref=f66e288]:
+            - generic [ref=f66e289]: 国家电投
+            - generic [ref=f66e290]: 蚂蚁金服
+          - listitem [ref=f66e291]:
+            - generic [ref=f66e292]: 国家电网
+            - generic [ref=f66e293]: 腾讯
+          - listitem [ref=f66e294]:
+            - generic [ref=f66e295]: 中国气象局
+            - generic [ref=f66e296]: 京东
+          - listitem [ref=f66e297]:
+            - generic [ref=f66e298]: 航天科工集团
+            - generic [ref=f66e299]: 平安产险
+          - listitem [ref=f66e300]:
+            - generic [ref=f66e301]: 鹏城实验室
+            - generic [ref=f66e302]: 清华大学
+          - listitem [ref=f66e303]:
+            - generic [ref=f66e304]: 兴业银行
+            - generic [ref=f66e305]: 中国人民大学
+          - listitem [ref=f66e306]:
+            - generic [ref=f66e307]: 建设银行
+            - generic [ref=f66e308]: 北京科技大学
+          - listitem [ref=f66e309]:
+            - generic [ref=f66e310]: 中原银行
+            - generic [ref=f66e311]: 闽江学院
+      - generic [ref=f66e312]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f66e313] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f66e314] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f66e316]:
+    - listitem [ref=f66e317] [cursor=pointer]:
+      - generic [ref=f66e319]:
+        - generic [ref=f66e320]: 
+        - generic [ref=f66e321]: 关注我们
+    - listitem [ref=f66e322] [cursor=pointer]:
+      - generic [ref=f66e324]:
+        - generic [ref=f66e325]: 
+        - generic [ref=f66e326]: 联系我们
+    - listitem [ref=f66e327] [cursor=pointer]:
+      - link " 意见反馈" [ref=f66e328]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f66e329]: 
+        - generic [ref=f66e330]: 意见反馈
+    - listitem: 

@@ -1,0 +1,557 @@
+- generic [ref=f50e4]:
+  - banner [ref=f50e6]:
+    - navigation [ref=f50e7]:
+      - generic [ref=f50e8]:
+        - link [ref=f50e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f50e12]:
+            - listitem [ref=f50e13]:
+              - link "首页" [ref=f50e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f50e15]:
+              - link "竞赛" [ref=f50e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f50e17]:
+              - link "实训" [ref=f50e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f50e19]:
+              - link "社区" [ref=f50e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f50e21]:
+              - link "数据集" [ref=f50e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f50e23]:
+              - link "活动" [ref=f50e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f50e25]
+            - listitem [ref=f50e27]:
+              - link "我要办赛" [ref=f50e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f50e29]:
+            - listitem [ref=f50e31] [cursor=pointer]: 中文
+            - listitem [ref=f50e33] [cursor=pointer]: 工作台
+            - listitem [ref=f50e34]:
+              - button "登录" [ref=f50e35] [cursor=pointer]
+              - button "注册" [ref=f50e36] [cursor=pointer]
+  - generic [ref=f50e38]:
+    - generic [ref=f50e39]:
+      - generic [ref=f50e41]:
+        - generic [ref=f50e42]:
+          - generic [ref=f50e43]: 大奖赛
+          - generic [ref=f50e46]:
+            - heading "面向电信行业存量用户的智能套餐个性化匹配模型" [level=2] [ref=f50e48]
+            - generic [ref=f50e49]: 中国计算机学会 & 中国联通研究院
+            - generic [ref=f50e56]:
+              - paragraph [ref=f50e58]:
+                - generic [ref=f50e59] [cursor=pointer]: 智能算法
+                - generic [ref=f50e60] [cursor=pointer]: RS推荐系统
+                - generic [ref=f50e61] [cursor=pointer]: 通信
+              - generic [ref=f50e62]:
+                - strong [ref=f50e63]: 队伍 / 人数
+                - generic [ref=f50e64]: 3060 / 3673
+              - generic [ref=f50e65]:
+                - strong [ref=f50e66]: 奖金
+                - generic [ref=f50e67]: ￥1,000,000
+        - generic [ref=f50e80]:
+          - generic:
+            - generic [ref=f50e82] [cursor=pointer]: 开赛
+            - generic [ref=f50e83] [cursor=pointer]: 初赛 2018.08.28 ~ 2018.10.21
+            - generic [ref=f50e85] [cursor=pointer]: A 榜
+            - generic [ref=f50e87] [cursor=pointer]: B 榜
+            - generic [ref=f50e89] [cursor=pointer]: 复赛 2018.10.26 ~ 2018.11.11
+            - generic [ref=f50e91] [cursor=pointer]: A 榜
+            - generic [ref=f50e93] [cursor=pointer]: B 榜
+            - generic [ref=f50e95] [cursor=pointer]: 审核 2018.11.14 ~ 2018.11.17
+            - generic [ref=f50e97] [cursor=pointer]: 结束
+      - generic [ref=f50e100]:
+        - generic [ref=f50e102]:
+          - generic [ref=f50e103]: 不可报名
+          - menubar [ref=f50e104]:
+            - menuitem "赛制规则" [ref=f50e105] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f50e106] [cursor=pointer]
+            - menuitem "排行榜" [ref=f50e107] [cursor=pointer]
+            - menuitem "赛题讨论" [ref=f50e108] [cursor=pointer]
+            - menuitem "常见问题" [ref=f50e109] [cursor=pointer]
+        - generic [ref=f50e111]:
+          - generic [ref=f50e112]:
+            - list [ref=f50e115]:
+              - listitem "数据说明" [ref=f50e116]:
+                - link "数据说明" [ref=f50e117] [cursor=pointer]:
+                  - /url: "#_7"
+              - listitem "作品要求" [ref=f50e118]:
+                - link "作品要求" [ref=f50e119] [cursor=pointer]:
+                  - /url: "#_42"
+              - listitem "评分方式" [ref=f50e120]:
+                - link "评分方式" [ref=f50e121] [cursor=pointer]:
+                  - /url: "#_46"
+            - generic [ref=f50e122]:
+              - generic [ref=f50e123]:
+                - generic [ref=f50e124]:
+                  - paragraph [ref=f50e125]: 2018/09/25 17:38:38 赛题数据
+                  - paragraph [ref=f50e126]:
+                    - generic [ref=f50e128]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f50e129]: 
+                    - text: "BDCI 2018-面向电信行业存量用户的智能套餐个性化匹配模型-训练集-MD5: 359139695670BCF7AF0A9AFDE9CCA3F0"
+                - generic [ref=f50e130]:
+                  - paragraph [ref=f50e131]: 2018/09/25 11:02:35 赛题数据
+                  - paragraph [ref=f50e132]:
+                    - generic [ref=f50e134]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f50e135]: 
+                    - text: "BDCI 2018-面向电信行业存量用户的智能套餐个性化匹配模型-测试集-MD5: 2944CC891351FB706665FE7D99B5B17D"
+                - generic [ref=f50e136]:
+                  - paragraph [ref=f50e137]: 2018/09/25 11:28:10 提交样例
+                  - paragraph [ref=f50e138]:
+                    - generic [ref=f50e140]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f50e141]: 
+                    - text: "BDCI 2018-面向电信行业存量用户的智能套餐个性化匹配模型-提交样例-MD5: F91467CA495E1F0BAA9310DF5240AAC7"
+              - generic [ref=f50e143]:
+                - paragraph [ref=f50e144]: 注：成功报名本赛题后才可以下载数据。
+                - blockquote [ref=f50e145]:
+                  - paragraph [ref=f50e146]: 9月25数据更新说明： 因数据中排序存在强关联特征， 对数据做如下更新
+                  - list [ref=f50e147]:
+                    - listitem [ref=f50e148]: 重新发布新的测试数据集， 请参赛者下载新的测试数据集。
+                    - listitem [ref=f50e149]: 原测试数据集会合并到训练集中增大训练集的数量。 （训练集中移除了套餐类型为"99104722",“89016259”,“89016253”,"89016252"的训练数据。）
+                - heading "数据说明" [level=4] [ref=f50e150]
+                - paragraph [ref=f50e151]: （1）训练数据： trainData-V1.json
+                - table [ref=f50e152]:
+                  - rowgroup [ref=f50e153]:
+                    - row [ref=f50e154]:
+                      - columnheader "字段" [ref=f50e155]
+                      - columnheader "中文名" [ref=f50e156]
+                      - columnheader "数据类型" [ref=f50e157]
+                      - columnheader "说明" [ref=f50e158]
+                  - rowgroup [ref=f50e159]:
+                    - row [ref=f50e160]:
+                      - cell "USERID" [ref=f50e161]
+                      - cell "用户ID" [ref=f50e162]
+                      - cell "VARCHAR2(50)" [ref=f50e163]
+                      - cell "用户编码，标识用户的唯一字段" [ref=f50e164]
+                    - row [ref=f50e165]:
+                      - cell "current_type" [ref=f50e166]
+                      - cell "套餐" [ref=f50e167]
+                      - cell "VARCHAR2(500)" [ref=f50e168]
+                      - cell / [ref=f50e169]
+                    - row [ref=f50e170]:
+                      - cell "service_type" [ref=f50e171]
+                      - cell "套餐类型" [ref=f50e172]
+                      - cell "VARCHAR2(10)" [ref=f50e173]
+                      - cell "0：23G融合，1：2I2C，2：2G，3：3G，4：4G" [ref=f50e174]
+                    - row [ref=f50e175]:
+                      - cell "is_mix_service" [ref=f50e176]
+                      - cell "是否固移融合套餐" [ref=f50e177]
+                      - cell "VARCHAR2(10)" [ref=f50e178]
+                      - cell "1.是 0.否" [ref=f50e179]
+                    - row [ref=f50e180]:
+                      - cell "online_time" [ref=f50e181]
+                      - cell "在网时长" [ref=f50e182]
+                      - cell "VARCHAR2(50)" [ref=f50e183]
+                      - cell / [ref=f50e184]
+                    - row [ref=f50e185]:
+                      - cell "1_total_fee" [ref=f50e186]
+                      - cell "当月总出账金额_月" [ref=f50e187]
+                      - cell "NUMBER" [ref=f50e188]
+                      - cell "单位：元" [ref=f50e189]
+                    - row [ref=f50e190]:
+                      - cell "2_total_fee" [ref=f50e191]
+                      - cell "当月前1月总出账金额_月" [ref=f50e192]
+                      - cell "NUMBER" [ref=f50e193]
+                      - cell "单位：元" [ref=f50e194]
+                    - row [ref=f50e195]:
+                      - cell "3_total_fee" [ref=f50e196]
+                      - cell "当月前2月总出账金额_月" [ref=f50e197]
+                      - cell "NUMBER" [ref=f50e198]
+                      - cell "单位：元" [ref=f50e199]
+                    - row [ref=f50e200]:
+                      - cell "4_total_fee" [ref=f50e201]
+                      - cell "当月前3月总出账金额_月" [ref=f50e202]
+                      - cell "NUMBER" [ref=f50e203]
+                      - cell "单位：元" [ref=f50e204]
+                    - row [ref=f50e205]:
+                      - cell "month_traffic" [ref=f50e206]
+                      - cell "当月累计-流量" [ref=f50e207]
+                      - cell "NUMBER" [ref=f50e208]
+                      - cell "单位：MB" [ref=f50e209]
+                    - row [ref=f50e210]:
+                      - cell "many_over_bill" [ref=f50e211]
+                      - cell "连续超套" [ref=f50e212]
+                      - cell "VARCHAR2(500)" [ref=f50e213]
+                      - cell "1-是，0-否" [ref=f50e214]
+                    - row [ref=f50e215]:
+                      - cell "contract_type" [ref=f50e216]
+                      - cell "合约类型" [ref=f50e217]
+                      - cell "VARCHAR2(500)" [ref=f50e218]
+                      - cell "ZBG_DIM.DIM_CBSS_ACTIVITY_TYPE" [ref=f50e219]
+                    - row [ref=f50e220]:
+                      - cell "contract_time" [ref=f50e221]
+                      - cell "合约时长" [ref=f50e222]
+                      - cell "VARCHAR2(500)" [ref=f50e223]
+                      - cell / [ref=f50e224]
+                    - row [ref=f50e225]:
+                      - cell "is_promise_low_consume" [ref=f50e226]
+                      - cell "是否承诺低消用户" [ref=f50e227]
+                      - cell "VARCHAR2(500)" [ref=f50e228]
+                      - cell "1.是 0.否" [ref=f50e229]
+                    - row [ref=f50e230]:
+                      - cell "net_service" [ref=f50e231]
+                      - cell "网络口径用户" [ref=f50e232]
+                      - cell "VARCHAR2(500)" [ref=f50e233]
+                      - cell "20AAAAAA-2G" [ref=f50e234]
+                    - row [ref=f50e235]:
+                      - cell "pay_times" [ref=f50e236]
+                      - cell "交费次数" [ref=f50e237]
+                      - cell "NUMBER" [ref=f50e238]
+                      - cell "单位：次" [ref=f50e239]
+                    - row [ref=f50e240]:
+                      - cell "pay_num" [ref=f50e241]
+                      - cell "交费金额" [ref=f50e242]
+                      - cell "NUMBER" [ref=f50e243]
+                      - cell "单位：元" [ref=f50e244]
+                    - row [ref=f50e245]:
+                      - cell "last_month_traffic" [ref=f50e246]
+                      - cell "上月结转流量" [ref=f50e247]
+                      - cell "NUMBER" [ref=f50e248]
+                      - cell "单位：MB" [ref=f50e249]
+                    - row [ref=f50e250]:
+                      - cell "local_trafffic_month" [ref=f50e251]
+                      - cell "月累计-本地数据流量" [ref=f50e252]
+                      - cell "NUMBER" [ref=f50e253]
+                      - cell "单位：MB" [ref=f50e254]
+                    - row [ref=f50e255]:
+                      - cell "local_caller_time" [ref=f50e256]
+                      - cell "本地语音主叫通话时长" [ref=f50e257]
+                      - cell "NUMBER" [ref=f50e258]
+                      - cell "单位：分钟" [ref=f50e259]
+                    - row [ref=f50e260]:
+                      - cell "service1_caller_time" [ref=f50e261]
+                      - cell "套外主叫通话时长" [ref=f50e262]
+                      - cell "NUMBER" [ref=f50e263]
+                      - cell "单位：分钟" [ref=f50e264]
+                    - row [ref=f50e265]:
+                      - cell "service2_caller_time" [ref=f50e266]
+                      - cell "Service2_caller_time" [ref=f50e267]
+                      - cell "NUMBER" [ref=f50e268]
+                      - cell "单位：分钟" [ref=f50e269]
+                    - row [ref=f50e270]:
+                      - cell "gender" [ref=f50e271]
+                      - cell "性别" [ref=f50e272]
+                      - cell "varchar2(100)" [ref=f50e273]
+                      - cell "01.男 02女" [ref=f50e274]
+                    - row [ref=f50e275]:
+                      - cell "age" [ref=f50e276]
+                      - cell "年龄" [ref=f50e277]
+                      - cell "varchar2(100)" [ref=f50e278]
+                      - cell / [ref=f50e279]
+                    - row [ref=f50e280]:
+                      - cell "complaint_level" [ref=f50e281]
+                      - cell "投诉重要性" [ref=f50e282]
+                      - cell "VARCHAR2(1000)" [ref=f50e283]
+                      - cell "1：普通，2：重要，3：重大" [ref=f50e284]
+                    - row [ref=f50e285]:
+                      - cell "former_complaint_num" [ref=f50e286]
+                      - cell "交费金历史投诉总量" [ref=f50e287]
+                      - cell "NUMBER" [ref=f50e288]
+                      - cell "单位：次" [ref=f50e289]
+                    - row [ref=f50e290]:
+                      - cell "former_complaint_fee" [ref=f50e291]
+                      - cell "历史执行补救费用交费金额" [ref=f50e292]
+                      - cell "NUMBER" [ref=f50e293]
+                      - cell "单位：分" [ref=f50e294]
+                - heading "作品要求" [level=4] [ref=f50e295]
+                - paragraph [ref=f50e296]: 提交CSV文件，sample_submission.csv为提交的结果文件，有2列，分别为“用户编号”和“预测的用户套餐类型” 。
+                - heading "评分方式" [level=4] [ref=f50e297]
+                - paragraph [ref=f50e298]: 本模型依据提交的结果文件，采用宏平均F1-score进行评价。
+                - paragraph [ref=f50e299]: （1）针对每个用户套餐类别，分别统计TP（预测答案正确），FP（错将其他类预测为本类），FN（本类标签预测为其他类标）。 （2）通过第一步的统计值计算每个类别下的precision和recall，计算公式如下：
+                - paragraph [ref=f50e300]:
+                  - generic [ref=f50e302]:
+                    - math [ref=f50e304]:
+                      - generic [ref=f50e306]:
+                        - generic [ref=f50e307]: p
+                        - generic [ref=f50e308]: r
+                        - generic [ref=f50e309]: e
+                        - generic [ref=f50e310]: c
+                        - generic [ref=f50e311]: i
+                        - generic [ref=f50e312]: s
+                        - generic [ref=f50e313]: i
+                        - generic [ref=f50e314]: o
+                        - generic [ref=f50e315]:
+                          - generic [ref=f50e316]: "n"
+                          - generic [ref=f50e317]: k
+                        - generic [ref=f50e318]: =
+                        - generic [ref=f50e319]:
+                          - generic [ref=f50e320]:
+                            - generic [ref=f50e321]: T
+                            - generic [ref=f50e322]: P
+                          - generic [ref=f50e323]:
+                            - generic [ref=f50e324]: T
+                            - generic [ref=f50e325]: P
+                            - generic [ref=f50e326]: +
+                            - generic [ref=f50e327]: F
+                            - generic [ref=f50e328]: P
+                    - generic [ref=f50e329]:
+                      - generic [ref=f50e330]:
+                        - text: precisio
+                        - generic [ref=f50e331]:
+                          - text: "n"
+                          - generic [ref=f50e332]: k
+                        - text: =
+                      - generic [ref=f50e345]:
+                        - generic [ref=f50e346]: TP + FP
+                        - generic [ref=f50e348]: TP
+                - paragraph [ref=f50e352]:
+                  - generic [ref=f50e354]:
+                    - math [ref=f50e356]:
+                      - generic [ref=f50e358]:
+                        - generic [ref=f50e359]: r
+                        - generic [ref=f50e360]: e
+                        - generic [ref=f50e361]: c
+                        - generic [ref=f50e362]: a
+                        - generic [ref=f50e363]: l
+                        - generic [ref=f50e364]:
+                          - generic [ref=f50e365]: l
+                          - generic [ref=f50e366]: k
+                        - generic [ref=f50e367]: =
+                        - generic [ref=f50e368]:
+                          - generic [ref=f50e369]:
+                            - generic [ref=f50e370]: T
+                            - generic [ref=f50e371]: P
+                          - generic [ref=f50e372]:
+                            - generic [ref=f50e373]: T
+                            - generic [ref=f50e374]: P
+                            - generic [ref=f50e375]: +
+                            - generic [ref=f50e376]: F
+                            - generic [ref=f50e377]: "N"
+                    - generic [ref=f50e378]:
+                      - generic [ref=f50e379]:
+                        - text: recal
+                        - generic [ref=f50e380]:
+                          - text: l
+                          - generic [ref=f50e381]: k
+                        - text: =
+                      - generic [ref=f50e394]:
+                        - generic [ref=f50e395]: TP + FN
+                        - generic [ref=f50e397]: TP
+                - paragraph [ref=f50e401]: （3）通过第二步计算结果计算每个类别下的F1-score,计算方式如下：
+                - paragraph [ref=f50e402]:
+                  - generic [ref=f50e404]:
+                    - math [ref=f50e406]:
+                      - generic [ref=f50e408]:
+                        - generic [ref=f50e409]: f
+                        - generic [ref=f50e410]:
+                          - generic [ref=f50e411]: "1"
+                          - generic [ref=f50e412]: k
+                        - generic [ref=f50e413]: =
+                        - generic [ref=f50e414]:
+                          - generic [ref=f50e415]:
+                            - generic [ref=f50e416]: "2"
+                            - generic [ref=f50e417]: ∗
+                            - generic [ref=f50e418]: p
+                            - generic [ref=f50e419]: r
+                            - generic [ref=f50e420]: e
+                            - generic [ref=f50e421]: c
+                            - generic [ref=f50e422]: i
+                            - generic [ref=f50e423]: s
+                            - generic [ref=f50e424]: i
+                            - generic [ref=f50e425]: o
+                            - generic [ref=f50e426]:
+                              - generic [ref=f50e427]: "n"
+                              - generic [ref=f50e428]: k
+                            - generic [ref=f50e429]: ∗
+                            - generic [ref=f50e430]: r
+                            - generic [ref=f50e431]: e
+                            - generic [ref=f50e432]: c
+                            - generic [ref=f50e433]: a
+                            - generic [ref=f50e434]: l
+                            - generic [ref=f50e435]:
+                              - generic [ref=f50e436]: l
+                              - generic [ref=f50e437]: k
+                          - generic [ref=f50e438]:
+                            - generic [ref=f50e439]: p
+                            - generic [ref=f50e440]: r
+                            - generic [ref=f50e441]: e
+                            - generic [ref=f50e442]: c
+                            - generic [ref=f50e443]: i
+                            - generic [ref=f50e444]: s
+                            - generic [ref=f50e445]: i
+                            - generic [ref=f50e446]: o
+                            - generic [ref=f50e447]:
+                              - generic [ref=f50e448]: "n"
+                              - generic [ref=f50e449]: k
+                            - generic [ref=f50e450]: +
+                            - generic [ref=f50e451]: r
+                            - generic [ref=f50e452]: e
+                            - generic [ref=f50e453]: c
+                            - generic [ref=f50e454]: a
+                            - generic [ref=f50e455]: l
+                            - generic [ref=f50e456]:
+                              - generic [ref=f50e457]: l
+                              - generic [ref=f50e458]: k
+                    - generic [ref=f50e459]:
+                      - generic [ref=f50e460]:
+                        - text: f
+                        - generic [ref=f50e461]:
+                          - text: "1"
+                          - generic [ref=f50e462]: k
+                        - text: =
+                      - generic [ref=f50e475]:
+                        - generic [ref=f50e476]:
+                          - text: precisio
+                          - generic [ref=f50e477]:
+                            - text: "n"
+                            - generic [ref=f50e478]: k
+                          - text: + recal
+                          - generic [ref=f50e486]:
+                            - text: l
+                            - generic [ref=f50e487]: k
+                        - generic [ref=f50e496]:
+                          - text: 2 ∗ precisio
+                          - generic [ref=f50e497]:
+                            - text: "n"
+                            - generic [ref=f50e498]: k
+                          - text: ∗ recal
+                          - generic [ref=f50e506]:
+                            - text: l
+                            - generic [ref=f50e507]: k
+                - paragraph [ref=f50e518]: （4）通过第三步求得的各个类别下的F1-score 求均值，得到最后的评测结果，计算方式如下：
+                - paragraph [ref=f50e519]:
+                  - generic [ref=f50e521]:
+                    - math [ref=f50e523]:
+                      - generic [ref=f50e525]:
+                        - generic [ref=f50e526]: s
+                        - generic [ref=f50e527]: c
+                        - generic [ref=f50e528]: o
+                        - generic [ref=f50e529]: r
+                        - generic [ref=f50e530]: e
+                        - generic [ref=f50e531]: =
+                        - generic [ref=f50e532]: (
+                        - generic [ref=f50e533]:
+                          - generic [ref=f50e534]: "1"
+                          - generic [ref=f50e535]: "n"
+                        - generic [ref=f50e536]:
+                          - generic [ref=f50e537]: ∑
+                          - generic [ref=f50e538]:
+                            - generic [ref=f50e539]: k
+                            - generic [ref=f50e540]: =
+                            - generic [ref=f50e541]: "0"
+                          - generic [ref=f50e542]: "n"
+                        - generic [ref=f50e543]: f
+                        - generic [ref=f50e544]:
+                          - generic [ref=f50e545]: "1"
+                          - generic [ref=f50e546]: k
+                        - generic [ref=f50e547]:
+                          - generic [ref=f50e548]: )
+                          - generic [ref=f50e549]: "2"
+                    - generic [ref=f50e550]:
+                      - generic [ref=f50e551]: score =
+                      - generic [ref=f50e552]:
+                        - text: (
+                        - generic [ref=f50e557]:
+                          - generic [ref=f50e558]: "n"
+                          - generic [ref=f50e560]: "1"
+                        - generic [ref=f50e567]:
+                          - generic [ref=f50e568]: k=0
+                          - generic [ref=f50e570]: ∑
+                          - generic [ref=f50e571]: "n"
+                        - text: f
+                        - generic [ref=f50e575]:
+                          - text: "1"
+                          - generic [ref=f50e576]: k
+                        - generic [ref=f50e584]:
+                          - text: )
+                          - generic [ref=f50e585]: "2"
+          - text: 
+    - text:   
+  - contentinfo [ref=f50e590]:
+    - generic [ref=f50e591]:
+      - generic [ref=f50e592]:
+        - generic [ref=f50e593]:
+          - generic [ref=f50e594]: 产品与服务
+          - link "案例学习" [ref=f50e596] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f50e598] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f50e600] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f50e602] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f50e603]:
+          - generic [ref=f50e604]: 关于我们
+          - link "关于DF" [ref=f50e606] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f50e608] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f50e610] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f50e612] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f50e613]:
+          - generic [ref=f50e614]: 商务合作
+          - generic [ref=f50e615]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f50e617] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f50e618]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f50e619]: 办赛咨询微信
+        - generic [ref=f50e622]: 官方公众号
+        - generic [ref=f50e625]: 选手交流群
+        - generic [ref=f50e628]:
+          - link "我要办赛" [ref=f50e629] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f50e631] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f50e633]:
+        - generic [ref=f50e634]: 合作伙伴
+        - list [ref=f50e635]:
+          - listitem [ref=f50e636]:
+            - generic [ref=f50e637]: 中国计算机学会
+            - generic [ref=f50e638]: OPPO
+          - listitem [ref=f50e639]:
+            - generic [ref=f50e640]: 北京市经信局
+            - generic [ref=f50e641]: 华为
+          - listitem [ref=f50e642]:
+            - generic [ref=f50e643]: 国家电投
+            - generic [ref=f50e644]: 蚂蚁金服
+          - listitem [ref=f50e645]:
+            - generic [ref=f50e646]: 国家电网
+            - generic [ref=f50e647]: 腾讯
+          - listitem [ref=f50e648]:
+            - generic [ref=f50e649]: 中国气象局
+            - generic [ref=f50e650]: 京东
+          - listitem [ref=f50e651]:
+            - generic [ref=f50e652]: 航天科工集团
+            - generic [ref=f50e653]: 平安产险
+          - listitem [ref=f50e654]:
+            - generic [ref=f50e655]: 鹏城实验室
+            - generic [ref=f50e656]: 清华大学
+          - listitem [ref=f50e657]:
+            - generic [ref=f50e658]: 兴业银行
+            - generic [ref=f50e659]: 中国人民大学
+          - listitem [ref=f50e660]:
+            - generic [ref=f50e661]: 建设银行
+            - generic [ref=f50e662]: 北京科技大学
+          - listitem [ref=f50e663]:
+            - generic [ref=f50e664]: 中原银行
+            - generic [ref=f50e665]: 闽江学院
+      - generic [ref=f50e666]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f50e667] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f50e668] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f50e670]:
+    - listitem [ref=f50e671] [cursor=pointer]:
+      - generic [ref=f50e673]:
+        - generic [ref=f50e674]: 
+        - generic [ref=f50e675]: 关注我们
+    - listitem [ref=f50e676] [cursor=pointer]:
+      - generic [ref=f50e678]:
+        - generic [ref=f50e679]: 
+        - generic [ref=f50e680]: 联系我们
+    - listitem [ref=f50e681] [cursor=pointer]:
+      - link " 意见反馈" [ref=f50e682]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f50e683]: 
+        - generic [ref=f50e684]: 意见反馈
+    - listitem: 

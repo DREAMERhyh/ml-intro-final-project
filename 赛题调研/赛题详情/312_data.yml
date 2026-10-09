@@ -1,0 +1,373 @@
+- generic [ref=f42e4]:
+  - banner [ref=f42e6]:
+    - navigation [ref=f42e7]:
+      - generic [ref=f42e8]:
+        - link [ref=f42e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f42e12]:
+            - listitem [ref=f42e13]:
+              - link "首页" [ref=f42e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f42e15]:
+              - link "竞赛" [ref=f42e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f42e17]:
+              - link "实训" [ref=f42e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f42e19]:
+              - link "社区" [ref=f42e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f42e21]:
+              - link "数据集" [ref=f42e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f42e23]:
+              - link "活动" [ref=f42e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f42e25]
+            - listitem [ref=f42e27]:
+              - link "我要办赛" [ref=f42e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f42e29]:
+            - listitem [ref=f42e31] [cursor=pointer]: 中文
+            - listitem [ref=f42e33] [cursor=pointer]: 工作台
+            - listitem [ref=f42e34]:
+              - button "登录" [ref=f42e35] [cursor=pointer]
+              - button "注册" [ref=f42e36] [cursor=pointer]
+  - generic [ref=f42e38]:
+    - generic [ref=f42e39]:
+      - generic [ref=f42e41]:
+        - generic [ref=f42e42]:
+          - generic [ref=f42e43]: 大奖赛
+          - generic [ref=f42e46]:
+            - heading "基金间的相关性预测" [level=2] [ref=f42e48]
+            - generic [ref=f42e49]: 中国计算机学会 & 宜信大数据
+            - generic [ref=f42e56]:
+              - paragraph [ref=f42e58]:
+                - generic [ref=f42e59] [cursor=pointer]: 智能算法
+                - generic [ref=f42e60] [cursor=pointer]: 回归预测
+                - generic [ref=f42e61] [cursor=pointer]: 连接分析
+                - generic [ref=f42e62] [cursor=pointer]: 金融
+              - generic [ref=f42e63]:
+                - strong [ref=f42e64]: 队伍 / 人数
+                - generic [ref=f42e65]: 1255 / 1491
+              - generic [ref=f42e66]:
+                - strong [ref=f42e67]: 奖金
+                - generic [ref=f42e68]: ￥1,000,000
+        - generic [ref=f42e81]:
+          - generic:
+            - generic [ref=f42e83] [cursor=pointer]: 开赛
+            - generic [ref=f42e84] [cursor=pointer]: 初赛 2018.08.28 ~ 2018.10.21
+            - generic [ref=f42e86] [cursor=pointer]: A 榜
+            - generic [ref=f42e88] [cursor=pointer]: B 榜
+            - generic [ref=f42e90] [cursor=pointer]: 复赛 2018.10.26 ~ 2018.11.11
+            - generic [ref=f42e92] [cursor=pointer]: A 榜
+            - generic [ref=f42e94] [cursor=pointer]: B 榜
+            - generic [ref=f42e96] [cursor=pointer]: 审核 2018.11.14 ~ 2018.11.17
+            - generic [ref=f42e98] [cursor=pointer]: 结束
+      - generic [ref=f42e101]:
+        - generic [ref=f42e103]:
+          - generic [ref=f42e104]: 不可报名
+          - menubar [ref=f42e105]:
+            - menuitem "赛制规则" [ref=f42e106] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f42e107] [cursor=pointer]
+            - menuitem "排行榜" [ref=f42e108] [cursor=pointer]
+            - menuitem "常见问题" [ref=f42e109] [cursor=pointer]
+        - generic [ref=f42e111]:
+          - generic [ref=f42e112]:
+            - list [ref=f42e115]:
+              - listitem "数据背景" [ref=f42e116]:
+                - link "数据背景" [ref=f42e117] [cursor=pointer]:
+                  - /url: "#_2"
+              - listitem "数据说明" [ref=f42e118]:
+                - link "数据说明" [ref=f42e119] [cursor=pointer]:
+                  - /url: "#_10"
+              - listitem "作品要求" [ref=f42e120]:
+                - link "作品要求" [ref=f42e121] [cursor=pointer]:
+                  - /url: "#_34"
+              - listitem "评分方式" [ref=f42e122]:
+                - link "评分方式" [ref=f42e123] [cursor=pointer]:
+                  - /url: "#_39"
+            - generic [ref=f42e124]:
+              - generic [ref=f42e125]:
+                - generic [ref=f42e126]:
+                  - paragraph [ref=f42e127]: 2018/09/05 12:22:05 赛题数据
+                  - paragraph [ref=f42e128]:
+                    - generic [ref=f42e130]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f42e131]: 
+                    - text: "BDCI 2018-基金间的相关性预测-数据集-MD5: 290F29CFEC7C8B89D43B536B0E28A1C2"
+                - generic [ref=f42e132]:
+                  - paragraph [ref=f42e133]: 2018/09/05 12:22:01 提交样例
+                  - paragraph [ref=f42e134]:
+                    - generic [ref=f42e136]:
+                      - text: （报名后可下载数据）
+                      - generic [ref=f42e137]: 
+                    - text: "BDCI 2018-基金间的相关性预测-提交样例-MD5: DDE59AA47A56D376A421147FD46E8A8E"
+              - generic [ref=f42e139]:
+                - paragraph [ref=f42e140]: 注：成功报名本赛题后才可以下载数据。
+                - heading "数据背景" [level=4] [ref=f42e141]
+                - paragraph [ref=f42e142]: 赛题数据包括一批公募基金的复权净值收益率，各只基金对应的业绩比较基准的收益率，基金间的相关性数据，同时期的重要市场指数收益率等。
+                - paragraph [ref=f42e143]: 收益率数据均为日度市场数据，直接获取于市场上公布的相关数据。基金间的相关性数据基于从对应日期开始向后61个交易日的市场数据和运营权重综合统计得出，按日度展示。例如，2015-09-30对应的相关性数据，实际上是基于从2015-09-30到2015-12-30的多项数据统计得到的。
+                - paragraph [ref=f42e144]: 参赛选手需要基于这些数据，预测出测试数据期的下一个时间点、即2018-03-19对应的基金间的相关性。
+                - heading "数据说明" [level=4] [ref=f42e145]
+                - paragraph [ref=f42e146]:
+                  - strong [ref=f42e147]: 训练数据
+                - paragraph [ref=f42e148]: 训练数据包括四个csv文件。相关性数据的对应日期和收益率数据的对应日期错开一个交易日，便于形成一个预测性的数据划分。
+                - paragraph [ref=f42e149]: （1）train_fund_return.csv：基金复权净值收益率。第一行是交易日期序列，从2015-09-29到2017-05-23共400个交易日；第一列是基金序号，共200只基金（训练和测试的所有数据中，相同序号的基金都是指同一只基金）。 （2）train_fund_benchmark_return.csv：基金业绩比较基准收益率。第一行是交易日期序列，从2015-09-29到2017-05-23共400个交易日；第一列是基金序号，共200只基金。 （3）train_index_return.csv：重要市场指数收益率。第一行是交易日期序列，从2015-09-29到2017-05-23共400个交易日；第一列是各个指数的名称和代码，包括股票指数、债券指数和商品指数三类，共35个指数。 （4）train_correlation.csv：基金间的相关性。第一行是相关性对应的交易日期序列，较三个收益率数据的日期序列向后推进一个交易日，即从2015-09-30到2017-05-24共400个交易日；第一列是两只不同基金组成的基金对名称，共19900个基金对。
+                - paragraph [ref=f42e150]:
+                  - strong [ref=f42e151]: 测试数据
+                - paragraph [ref=f42e152]: 测试数据同样包括四个csv文件，形式与训练数据基本一致，截取的是训练数据后一个交易日起的对应数据。一个较大的区别是相关性数据，日期长度比另外三个收益率数据的日期长度短61个交易日，原因在于，某个日期下的相关性需要向后61个交易日的数据进行统计，在拟真情境下存在不能获得全部统计数据的限制。
+                - paragraph [ref=f42e153]: （1）test_fund_return.csv：基金复权净值收益率。第一行是交易日期序列，从2017-05-24到2018-03-16共200个交易日；第一列是基金序号，共200只基金。 （2）test_fund_benchmark_return.csv：基金业绩比较基准收益率。第一行是交易日期序列，从2017-05-24到2018-03-16共200个交易日；第一列是基金序号，共200只基金。 （3）test_index_return.csv：重要市场指数收益率。第一行是交易日期序列，从2017-05-24到2018-03-16共200个交易日；第一列是各个指数的名称和代码，与训练数据中给出的指数相同，共35个指数。 （4）test_correlation.csv：基金间的相关性。第一行是相关性对应的交易日期序列，从2017-05-25到2017-12-14共139个交易日；第一列是两只不同基金组成的基金对名称，共19900个基金对。
+                - paragraph [ref=f42e154]:
+                  - strong [ref=f42e155]: 其他数据
+                - paragraph [ref=f42e156]: trading_date.csv 覆盖训练、测试的交易日期序列，用于对齐等工作
+                - heading "作品要求" [level=4] [ref=f42e157]
+                - paragraph [ref=f42e158]: 为参赛者提供一个csv文件submit_example.csv，记录并提交预测结果，要求使用UTF-8无BOM编码的文件格式进行存储。 submit_example.csv：第一行是需要预测的相关性所对应的交易日期，即2018-03-19；第一列是两只不同基金组成的基金对名称，共19900个基金对，名称顺序与训练数据、测试数据中的基金对顺序一致。请参赛者基于预测结果补全对应空白列，提交该csv文件用以评判预测准确性。
+                - heading "评分方式" [level=4] [ref=f42e159]
+                - paragraph [ref=f42e160]: 预测结果以准确程度作为主要评估标准，准确程度由MAE（Mean Absolute Error）和TMAPE（Targeted Mean Absolute Percentage Error）度量。 MAE的计算公式如下：
+                - paragraph [ref=f42e161]:
+                  - generic [ref=f42e163]:
+                    - math [ref=f42e165]:
+                      - generic [ref=f42e167]:
+                        - generic [ref=f42e168]: M
+                        - generic [ref=f42e169]: A
+                        - generic [ref=f42e170]: E
+                        - generic [ref=f42e171]: =
+                        - generic [ref=f42e172]:
+                          - generic [ref=f42e173]: "1"
+                          - generic [ref=f42e174]: "n"
+                        - generic [ref=f42e175]:
+                          - generic [ref=f42e176]: ∑
+                          - generic [ref=f42e177]:
+                            - generic [ref=f42e178]: i
+                            - generic [ref=f42e179]: =
+                            - generic [ref=f42e180]: "1"
+                          - generic [ref=f42e181]: "n"
+                        - generic [ref=f42e182]: ∣
+                        - generic [ref=f42e183]:
+                          - generic [ref=f42e184]: P
+                          - generic [ref=f42e185]: i
+                        - generic [ref=f42e186]: −
+                        - generic [ref=f42e187]:
+                          - generic [ref=f42e188]: C
+                          - generic [ref=f42e189]: i
+                        - generic [ref=f42e190]: ∣
+                    - generic [ref=f42e191]:
+                      - generic [ref=f42e192]: MAE =
+                      - generic [ref=f42e193]:
+                        - generic [ref=f42e198]:
+                          - generic [ref=f42e199]: "n"
+                          - generic [ref=f42e201]: "1"
+                        - generic [ref=f42e208]:
+                          - generic [ref=f42e209]: i=1
+                          - generic [ref=f42e211]: ∑
+                          - generic [ref=f42e212]: "n"
+                        - text: ∣
+                        - generic [ref=f42e216]:
+                          - text: P
+                          - generic [ref=f42e217]: i
+                        - text: −
+                      - generic [ref=f42e225]:
+                        - generic [ref=f42e226]:
+                          - text: C
+                          - generic [ref=f42e227]: i
+                        - text: ∣
+                - paragraph [ref=f42e235]: 其中Pi是相关性预测值，Ci是统计出的相关性真实值。
+                - paragraph [ref=f42e236]: TMAPE是一个针对本问题有所变化的MAPE形式，由于样本基金间的相关性在理论上介于-1和1之间，且大部分偏向于1，因此对原始分母稍作调整，如下：
+                - paragraph [ref=f42e237]:
+                  - generic [ref=f42e239]:
+                    - math [ref=f42e241]:
+                      - generic [ref=f42e243]:
+                        - generic [ref=f42e244]: T
+                        - generic [ref=f42e245]: M
+                        - generic [ref=f42e246]: A
+                        - generic [ref=f42e247]: P
+                        - generic [ref=f42e248]: E
+                        - generic [ref=f42e249]: =
+                        - generic [ref=f42e250]:
+                          - generic [ref=f42e251]: "1"
+                          - generic [ref=f42e252]: "n"
+                        - generic [ref=f42e253]:
+                          - generic [ref=f42e254]: ∑
+                          - generic [ref=f42e255]:
+                            - generic [ref=f42e256]: i
+                            - generic [ref=f42e257]: =
+                            - generic [ref=f42e258]: "1"
+                          - generic [ref=f42e259]: "n"
+                        - generic [ref=f42e260]: ∣
+                        - generic [ref=f42e261]:
+                          - generic [ref=f42e262]:
+                            - generic [ref=f42e263]:
+                              - generic [ref=f42e264]: P
+                              - generic [ref=f42e265]: i
+                            - generic [ref=f42e266]: −
+                            - generic [ref=f42e267]:
+                              - generic [ref=f42e268]: C
+                              - generic [ref=f42e269]: i
+                          - generic [ref=f42e270]:
+                            - generic [ref=f42e271]: "1.5"
+                            - generic [ref=f42e272]: −
+                            - generic [ref=f42e273]:
+                              - generic [ref=f42e274]: C
+                              - generic [ref=f42e275]: i
+                        - generic [ref=f42e276]: ∣
+                    - generic [ref=f42e277]:
+                      - generic [ref=f42e278]: TMAPE =
+                      - generic [ref=f42e279]:
+                        - generic [ref=f42e284]:
+                          - generic [ref=f42e285]: "n"
+                          - generic [ref=f42e287]: "1"
+                        - generic [ref=f42e294]:
+                          - generic [ref=f42e295]: i=1
+                          - generic [ref=f42e297]: ∑
+                          - generic [ref=f42e298]: "n"
+                        - text: ∣
+                        - generic [ref=f42e306]:
+                          - generic [ref=f42e307]:
+                            - text: 1.5 −
+                            - generic [ref=f42e308]:
+                              - text: C
+                              - generic [ref=f42e309]: i
+                          - generic [ref=f42e318]:
+                            - generic [ref=f42e319]:
+                              - text: P
+                              - generic [ref=f42e320]: i
+                            - text: −
+                            - generic [ref=f42e328]:
+                              - text: C
+                              - generic [ref=f42e329]: i
+                        - text: ∣
+                - paragraph [ref=f42e340]: 其中Pi是相关性预测值，Ci是统计出的相关性真实值。
+                - paragraph [ref=f42e341]: 最终得分：
+                - paragraph [ref=f42e342]:
+                  - generic [ref=f42e344]:
+                    - math [ref=f42e346]:
+                      - generic [ref=f42e348]:
+                        - generic [ref=f42e349]: s
+                        - generic [ref=f42e350]: c
+                        - generic [ref=f42e351]: o
+                        - generic [ref=f42e352]: r
+                        - generic [ref=f42e353]: e
+                        - generic [ref=f42e354]: =
+                        - generic [ref=f42e355]: (
+                        - generic [ref=f42e356]:
+                          - generic [ref=f42e357]: "2"
+                          - generic [ref=f42e358]:
+                            - generic [ref=f42e359]: "2"
+                            - generic [ref=f42e360]: +
+                            - generic [ref=f42e361]: M
+                            - generic [ref=f42e362]: A
+                            - generic [ref=f42e363]: E
+                            - generic [ref=f42e364]: +
+                            - generic [ref=f42e365]: T
+                            - generic [ref=f42e366]: M
+                            - generic [ref=f42e367]: A
+                            - generic [ref=f42e368]: P
+                            - generic [ref=f42e369]: E
+                        - generic [ref=f42e370]:
+                          - generic [ref=f42e371]: )
+                          - generic [ref=f42e372]: "2"
+                    - generic [ref=f42e373]:
+                      - generic [ref=f42e374]: score =
+                      - generic [ref=f42e375]:
+                        - text: (
+                        - generic [ref=f42e380]:
+                          - generic [ref=f42e381]: 2 + MAE + TMAPE
+                          - generic [ref=f42e383]: "2"
+                        - generic [ref=f42e387]:
+                          - text: )
+                          - generic [ref=f42e388]: "2"
+          - text: 
+    - text:   
+  - contentinfo [ref=f42e393]:
+    - generic [ref=f42e394]:
+      - generic [ref=f42e395]:
+        - generic [ref=f42e396]:
+          - generic [ref=f42e397]: 产品与服务
+          - link "案例学习" [ref=f42e399] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f42e401] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f42e403] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f42e405] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f42e406]:
+          - generic [ref=f42e407]: 关于我们
+          - link "关于DF" [ref=f42e409] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f42e411] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f42e413] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f42e415] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f42e416]:
+          - generic [ref=f42e417]: 商务合作
+          - generic [ref=f42e418]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f42e420] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f42e421]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f42e422]: 办赛咨询微信
+        - generic [ref=f42e425]: 官方公众号
+        - generic [ref=f42e428]: 选手交流群
+        - generic [ref=f42e431]:
+          - link "我要办赛" [ref=f42e432] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f42e434] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f42e436]:
+        - generic [ref=f42e437]: 合作伙伴
+        - list [ref=f42e438]:
+          - listitem [ref=f42e439]:
+            - generic [ref=f42e440]: 中国计算机学会
+            - generic [ref=f42e441]: OPPO
+          - listitem [ref=f42e442]:
+            - generic [ref=f42e443]: 北京市经信局
+            - generic [ref=f42e444]: 华为
+          - listitem [ref=f42e445]:
+            - generic [ref=f42e446]: 国家电投
+            - generic [ref=f42e447]: 蚂蚁金服
+          - listitem [ref=f42e448]:
+            - generic [ref=f42e449]: 国家电网
+            - generic [ref=f42e450]: 腾讯
+          - listitem [ref=f42e451]:
+            - generic [ref=f42e452]: 中国气象局
+            - generic [ref=f42e453]: 京东
+          - listitem [ref=f42e454]:
+            - generic [ref=f42e455]: 航天科工集团
+            - generic [ref=f42e456]: 平安产险
+          - listitem [ref=f42e457]:
+            - generic [ref=f42e458]: 鹏城实验室
+            - generic [ref=f42e459]: 清华大学
+          - listitem [ref=f42e460]:
+            - generic [ref=f42e461]: 兴业银行
+            - generic [ref=f42e462]: 中国人民大学
+          - listitem [ref=f42e463]:
+            - generic [ref=f42e464]: 建设银行
+            - generic [ref=f42e465]: 北京科技大学
+          - listitem [ref=f42e466]:
+            - generic [ref=f42e467]: 中原银行
+            - generic [ref=f42e468]: 闽江学院
+      - generic [ref=f42e469]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f42e470] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f42e471] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f42e473]:
+    - listitem [ref=f42e474] [cursor=pointer]:
+      - generic [ref=f42e476]:
+        - generic [ref=f42e477]: 
+        - generic [ref=f42e478]: 关注我们
+    - listitem [ref=f42e479] [cursor=pointer]:
+      - generic [ref=f42e481]:
+        - generic [ref=f42e482]: 
+        - generic [ref=f42e483]: 联系我们
+    - listitem [ref=f42e484] [cursor=pointer]:
+      - link " 意见反馈" [ref=f42e485]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f42e486]: 
+        - generic [ref=f42e487]: 意见反馈
+    - listitem: 

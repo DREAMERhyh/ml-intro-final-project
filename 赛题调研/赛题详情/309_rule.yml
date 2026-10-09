@@ -1,0 +1,315 @@
+- generic [ref=f43e4]:
+  - banner [ref=f43e6]:
+    - navigation [ref=f43e7]:
+      - generic [ref=f43e8]:
+        - link [ref=f43e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f43e12]:
+            - listitem [ref=f43e13]:
+              - link "首页" [ref=f43e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f43e15]:
+              - link "竞赛" [ref=f43e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f43e17]:
+              - link "实训" [ref=f43e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f43e19]:
+              - link "社区" [ref=f43e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f43e21]:
+              - link "数据集" [ref=f43e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f43e23]:
+              - link "活动" [ref=f43e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f43e25]
+            - listitem [ref=f43e27]:
+              - link "我要办赛" [ref=f43e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f43e29]:
+            - listitem [ref=f43e31] [cursor=pointer]: 中文
+            - listitem [ref=f43e33] [cursor=pointer]: 工作台
+            - listitem [ref=f43e34]:
+              - button "登录" [ref=f43e35] [cursor=pointer]
+              - button "注册" [ref=f43e36] [cursor=pointer]
+  - generic [ref=f43e38]:
+    - generic [ref=f43e39]:
+      - generic [ref=f43e41]:
+        - generic [ref=f43e42]:
+          - generic [ref=f43e43]: 大奖赛
+          - generic [ref=f43e46]:
+            - heading "互联网金融平台用户评价观点提取" [level=2] [ref=f43e48]
+            - generic [ref=f43e49]: 中国计算机学会 & 中科天玑 & 中科院计算技术研究所
+            - generic [ref=f43e56]:
+              - paragraph [ref=f43e58]:
+                - generic [ref=f43e59] [cursor=pointer]: 方案应用
+                - generic [ref=f43e60] [cursor=pointer]: 文本预处理
+                - generic [ref=f43e61] [cursor=pointer]: 情感分析
+                - generic [ref=f43e62] [cursor=pointer]: 互联网
+              - generic [ref=f43e63]:
+                - strong [ref=f43e64]: 队伍 / 人数
+                - generic [ref=f43e65]: 1139 / 1330
+              - generic [ref=f43e66]:
+                - strong [ref=f43e67]: 奖金
+                - generic [ref=f43e68]: ￥1,000,000
+        - generic [ref=f43e75]:
+          - generic:
+            - generic [ref=f43e77] [cursor=pointer]: 开赛
+            - generic [ref=f43e78] [cursor=pointer]: 初赛 2018.08.28 ~ 2018.11.11
+            - generic [ref=f43e80] [cursor=pointer]: 结束
+      - generic [ref=f43e83]:
+        - generic [ref=f43e85]:
+          - generic [ref=f43e86]: 不可报名
+          - menubar [ref=f43e87]:
+            - menuitem "赛制规则" [ref=f43e88] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f43e89] [cursor=pointer]
+            - menuitem "排行榜" [ref=f43e90] [cursor=pointer]
+            - menuitem "常见问题" [ref=f43e91] [cursor=pointer]
+        - generic [ref=f43e94]:
+          - list [ref=f43e97]:
+            - listitem "大赛介绍" [ref=f43e98]:
+              - link "大赛介绍" [ref=f43e99] [cursor=pointer]:
+                - /url: "#_1"
+            - listitem "赛题名称" [ref=f43e100]:
+              - link "赛题名称" [ref=f43e101] [cursor=pointer]:
+                - /url: "#_7"
+            - listitem "赛题背景" [ref=f43e102]:
+              - link "赛题背景" [ref=f43e103] [cursor=pointer]:
+                - /url: "#_11"
+            - listitem "赛题任务" [ref=f43e104]:
+              - link "赛题任务" [ref=f43e105] [cursor=pointer]:
+                - /url: "#_15"
+            - listitem "大赛赛程" [ref=f43e106]:
+              - link "大赛赛程" [ref=f43e107] [cursor=pointer]:
+                - /url: "#_19"
+            - listitem "奖池奖项" [ref=f43e108]:
+              - link "奖池奖项" [ref=f43e109] [cursor=pointer]:
+                - /url: "#_42"
+            - listitem "交流QQ群" [ref=f43e110]:
+              - link "交流QQ群" [ref=f43e111] [cursor=pointer]:
+                - /url: "#QQ_73"
+            - listitem "大赛规则" [ref=f43e112]:
+              - link "大赛规则" [ref=f43e113] [cursor=pointer]:
+                - /url: "#_77"
+            - listitem "组织单位" [ref=f43e114]:
+              - link "组织单位" [ref=f43e115] [cursor=pointer]:
+                - /url: "#_91"
+            - listitem "出题单位" [ref=f43e116]:
+              - link "出题单位" [ref=f43e117] [cursor=pointer]:
+                - /url: "#_109"
+          - generic [ref=f43e120]:
+            - heading "大赛介绍" [level=4] [ref=f43e121]
+            - paragraph [ref=f43e122]: 2018 CCF大数据与计算智能大赛（BDCI 2018 )由教育部高等学校计算机类专业教学指导委员会、沈阳市人民政府指导共同指导，中国计算机学会主办，以前沿技术与应用为导向, 汇聚政产学研用智慧。
+            - paragraph [ref=f43e123]: BDCI大赛通过连续五年举办，累计吸引来自25个国家、1000余所科高校、1200余家企事业单位、80余所科研机构的30000余人参与，已成为最具影响力的大数据赛事品牌之一。BDCI 2018立足国际化、产业化、规模化、普及化，面向金融、电信、汽车等方向，发布算法赛、系统赛、方案赛10道赛题，面向全球开放报名。数据驱动，智见未来！
+            - heading "赛题名称" [level=4] [ref=f43e124]
+            - paragraph [ref=f43e125]: 互联网金融平台用户评价观点提取
+            - heading "赛题背景" [level=4] [ref=f43e126]
+            - paragraph [ref=f43e127]: 近年来互联网金融野蛮发展，大大小小的网贷、理财平台如雨后春笋般涌现，面对新鲜事物普通投资者经不住平台的广告诱惑，纷纷投入到互联网金融的热潮中。但平台有良莠，特别是国家监管日趋规范和严厉，导致一大批问题平台纷纷关闭、跑路。但对于普通投资者来说很难来判断一个平台的好坏，很多人借助于网络上对于该平台的一些用户评论的信息来甄别平台的优劣，面对海量的评论信息人为逐条来看，既费时又费力。如果能够借助机器学习的手段从海量的用户评论数据中提取出用户对于这个平台的评价（或者说印象），对投资者来说就很有帮助了。
+            - heading "赛题任务" [level=4] [ref=f43e128]
+            - paragraph [ref=f43e129]: 举办方提供互联网金融平台用户评论数据及相关新闻数据，参赛者也可自行爬取更多的数据进行辅助分析。参赛者根据用户评论数据进行分析，提取用户对于平台的评价或印象（如：利率高、提现速度慢、客服态度好、活动多、安全有保证、不讲信用等），要求相同或相似评价进行聚合处理（如：利率高、收益率高等认为属于相同或相似评价）。同时，分析新闻事件对用户评论观点随时间变化的影响。
+            - heading "大赛赛程" [level=4] [ref=f43e130]
+            - paragraph [ref=f43e131]: 2018年8月29日，12:00:00-2018年9月5日，12:00:00【赛题发布】
+            - blockquote [ref=f43e132]:
+              - paragraph [ref=f43e133]: 可查看赛题信息，开放报名组队
+            - paragraph [ref=f43e134]: 2018年9月5日，12:00:00【数据发布】
+            - blockquote [ref=f43e135]:
+              - paragraph [ref=f43e136]: 可下载赛题数据，开放作品评测
+            - paragraph [ref=f43e137]: 2018年9月5日，12:00:00-2018年11月11日，23:59:59【作品提交】
+            - blockquote [ref=f43e138]:
+              - paragraph [ref=f43e139]: 可持续报名，提交作品
+            - paragraph [ref=f43e140]: 2018年11月12日，00:00:01-2018年11月15日，23:59:59【决赛入围审核】
+            - blockquote [ref=f43e141]:
+              - paragraph [ref=f43e142]: 反作弊工作展开，复核后每道题Top5入围决赛
+            - paragraph [ref=f43e143]: 2018年12月1日，12:00:00-2018年12月2日，00:00:00【大赛决赛】
+            - blockquote [ref=f43e144]:
+              - paragraph [ref=f43e145]: 数据科学家论坛，答辩评审，颁奖典礼
+            - heading "奖池奖项" [level=4] [ref=f43e146]
+            - paragraph [ref=f43e147]: （1）单赛题奖
+            - table [ref=f43e148]:
+              - rowgroup [ref=f43e149]:
+                - row [ref=f43e150]:
+                  - columnheader "奖项" [ref=f43e151]
+                  - columnheader "数量" [ref=f43e152]
+                  - columnheader "奖金（¥）" [ref=f43e153]
+              - rowgroup [ref=f43e154]:
+                - row [ref=f43e155]:
+                  - cell "一等奖" [ref=f43e156]
+                  - cell "本赛题1支团队" [ref=f43e157]
+                  - cell "每支队伍2万元" [ref=f43e158]
+                - row [ref=f43e159]:
+                  - cell "二等奖" [ref=f43e160]
+                  - cell "本赛题2支团队" [ref=f43e161]
+                  - cell "每支队伍1万元" [ref=f43e162]
+                - row [ref=f43e163]:
+                  - cell "三等奖" [ref=f43e164]
+                  - cell "本赛题2支团队" [ref=f43e165]
+                  - cell "每支队伍5千元" [ref=f43e166]
+                - row [ref=f43e167]:
+                  - cell "复赛入围奖" [ref=f43e168]
+                  - cell "本赛题TOP50团队" [ref=f43e169]
+                  - cell "每支队伍1份精美礼品" [ref=f43e170]
+            - paragraph [ref=f43e171]: （2）CCF特别奖
+            - table [ref=f43e172]:
+              - rowgroup [ref=f43e173]:
+                - row [ref=f43e174]:
+                  - columnheader "奖项" [ref=f43e175]
+                  - columnheader "数量" [ref=f43e176]
+                  - columnheader "奖金（¥）" [ref=f43e177]
+              - rowgroup [ref=f43e178]:
+                - row [ref=f43e179]:
+                  - cell "综合特等奖" [ref=f43e180]
+                  - cell "1支团队" [ref=f43e181]
+                  - cell "每支队伍3万元" [ref=f43e182]
+                - row [ref=f43e183]:
+                  - cell "最佳算法能力奖" [ref=f43e184]
+                  - cell "1支团队" [ref=f43e185]
+                  - cell "每支队伍1万元" [ref=f43e186]
+                - row [ref=f43e187]:
+                  - cell "最佳商业价值奖" [ref=f43e188]
+                  - cell "1支团队" [ref=f43e189]
+                  - cell "每支队伍1万元" [ref=f43e190]
+                - row [ref=f43e191]:
+                  - cell "最佳商业探索奖" [ref=f43e192]
+                  - cell "1支团队" [ref=f43e193]
+                  - cell "每支队伍1万元" [ref=f43e194]
+                - row [ref=f43e195]:
+                  - cell "优秀指导老师奖" [ref=f43e196]
+                  - cell / [ref=f43e197]
+                  - cell "每位老师5千元" [ref=f43e198]
+                - row [ref=f43e199]:
+                  - cell "最佳商业探索奖" [ref=f43e200]
+                  - cell / [ref=f43e201]
+                  - cell / [ref=f43e202]
+            - paragraph [ref=f43e203]: （3）权威证书 单赛题奖一二三等奖，及CCF特别奖获奖团队，都可以获得由中国计算机学会颁发的权威纸质证书，每道赛题复赛入围团队成员，都可获得电子版证书。
+            - paragraph [ref=f43e204]: （4）绿色通道 每道赛题复赛入围团队，经评审考核后，可优先获得出题单位入职及实习机会绿色通道。
+            - paragraph [ref=f43e205]: （5）创投孵化 每道赛题决赛入围团队，经评审考核后，可获得创投孵化机会。
+            - heading "交流QQ群" [level=4] [ref=f43e206]
+            - paragraph [ref=f43e207]: BDCI 2018-互联网金融平台用户评价观点提取:870459366
+            - heading "大赛规则" [level=4] [ref=f43e208]
+            - paragraph [ref=f43e209]: （1）大赛以团队形式报名，参赛团队成员人数为1-5名，报名时所有成员需提供个人基本信息，并通过报名平台实名认证，参赛者应当保证所提供信息的真实性；
+            - paragraph [ref=f43e210]: （2）大赛面向全球开放，高校（本科生、硕士生、博士生）、科研院所、企业从业人员及技术研究者，均可以个人身份组队报名参加。大赛合作和技术支持单位能接触到相关数据的人员禁止参赛；
+            - paragraph [ref=f43e211]: （3）参赛团队必须有一个合适的“团队名称”，并建议有一位指导老师做赛题相关辅导。参赛团队报名之后，若有人员变动，团队可在报名平台自行调整，但报名截止之后，不允许再变更成员；
+            - paragraph [ref=f43e212]: （4）初赛阶段，每道赛题成绩排名前50支团队，经审核后，进入复赛；复赛阶段，每道赛题成绩排名前5支团队，经审核后，进入决赛；
+            - paragraph [ref=f43e213]: （5）参赛者禁止注册多账户报名比赛，禁止在指定考核技术能力的范围外利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品，经发现将取消比赛成绩并严肃处理；
+            - paragraph [ref=f43e214]: （6）组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。
+            - heading "组织单位" [level=4] [ref=f43e215]
+            - paragraph [ref=f43e216]:
+              - strong [ref=f43e217]: 指导单位
+              - text: ：教育部高等学校计算机类专业教学指导委员会、沈阳市人民政府
+            - paragraph [ref=f43e218]:
+              - strong [ref=f43e219]: 主办单位
+              - text: ：中国计算机学会
+            - paragraph [ref=f43e220]:
+              - strong [ref=f43e221]: 承办单位
+              - text: ：中共沈阳市浑南区委员会、沈阳市浑南区人民政府、教育部易班发展中心、CCF大数据专家委员会、教育部信息技术新工科联盟、中国工业与应用数学学会大数据与人工智能专委会、CCF中文信息技术专业委员会、CCF数据库专业委员会、CCF高性能计算专业委员会、数联众创
+            - paragraph [ref=f43e222]:
+              - strong [ref=f43e223]: 战略合作
+              - text: ：百分点
+            - paragraph [ref=f43e224]:
+              - strong [ref=f43e225]: 合作单位
+              - text: ：阿里巴巴集团、百度、中国联通研究院、中科天玑、宜信大数据、艾普深瞳、执御、深鉴科技、零点有数、费马科技
+            - paragraph [ref=f43e226]:
+              - strong [ref=f43e227]: 支持单位
+              - text: ：清华大学、北京大学、中国科学院大学、北京理工大学、中关村大数据产业联盟、中国大数据产业应用协同创新联盟、清数大数据产业联盟、沈阳国家大学科技城管委会
+            - paragraph [ref=f43e228]:
+              - strong [ref=f43e229]: 合作媒体
+              - text: ：中央广播电视总台、人民日报、新华社、中青报、光明网、凤凰网、中华网、香港卫视、中国国际教育电视台、腾讯媒体、搜狐媒体、网易媒体、优酷视频
+            - paragraph [ref=f43e230]:
+              - strong [ref=f43e231]: 官方竞赛平台
+              - text: ：DataFountain
+            - heading "出题单位" [level=4] [ref=f43e232]
+            - paragraph [ref=f43e233]: 中科天玑数据科技股份有限公司，成立于2010年，注册资本10000万，是中科院计算所孵化的大数据高新技术企业。公司围绕大数据智能计算引擎、人工智能算法，致力于打造自主可控、安全可信、智慧敏捷的信息系统，为行业用户提供大数据智慧解决方案。公司依托于大数据分析系统国家工程实验室与中国科学院网络数据科学与技术重点实验室，研发了大数据平台、大数据智能分析、知识图谱、网信大数据、大数据与网络安全人才培养五大产品体系。目前客户覆盖政府、教育、公安、金融、交通、企业信息化等行业。公司现有团队130余人，其中硕士、博士32人。核心团队参与了863计划、自然科学基金等重大课题的研究。中科天玑将践行“深挖价值、服务国家、惠及大众”的价值观，坚持“引擎驱动创新，数据创造价值”的经营理念，以自主可控为基石，以大数据引擎为驱动，以服务产业应用为己任，为推动我国从“数据大国”向“数据强国”的转变贡献自己的力量。(http://www.golaxy.cn/)
+    - text:  
+  - contentinfo [ref=f43e234]:
+    - generic [ref=f43e235]:
+      - generic [ref=f43e236]:
+        - generic [ref=f43e237]:
+          - generic [ref=f43e238]: 产品与服务
+          - link "案例学习" [ref=f43e240] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f43e242] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f43e244] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f43e246] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f43e247]:
+          - generic [ref=f43e248]: 关于我们
+          - link "关于DF" [ref=f43e250] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f43e252] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f43e254] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f43e256] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f43e257]:
+          - generic [ref=f43e258]: 商务合作
+          - generic [ref=f43e259]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f43e261] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f43e262]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f43e263]: 办赛咨询微信
+        - generic [ref=f43e266]: 官方公众号
+        - generic [ref=f43e269]: 选手交流群
+        - generic [ref=f43e272]:
+          - link "我要办赛" [ref=f43e273] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f43e275] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f43e277]:
+        - generic [ref=f43e278]: 合作伙伴
+        - list [ref=f43e279]:
+          - listitem [ref=f43e280]:
+            - generic [ref=f43e281]: 中国计算机学会
+            - generic [ref=f43e282]: OPPO
+          - listitem [ref=f43e283]:
+            - generic [ref=f43e284]: 北京市经信局
+            - generic [ref=f43e285]: 华为
+          - listitem [ref=f43e286]:
+            - generic [ref=f43e287]: 国家电投
+            - generic [ref=f43e288]: 蚂蚁金服
+          - listitem [ref=f43e289]:
+            - generic [ref=f43e290]: 国家电网
+            - generic [ref=f43e291]: 腾讯
+          - listitem [ref=f43e292]:
+            - generic [ref=f43e293]: 中国气象局
+            - generic [ref=f43e294]: 京东
+          - listitem [ref=f43e295]:
+            - generic [ref=f43e296]: 航天科工集团
+            - generic [ref=f43e297]: 平安产险
+          - listitem [ref=f43e298]:
+            - generic [ref=f43e299]: 鹏城实验室
+            - generic [ref=f43e300]: 清华大学
+          - listitem [ref=f43e301]:
+            - generic [ref=f43e302]: 兴业银行
+            - generic [ref=f43e303]: 中国人民大学
+          - listitem [ref=f43e304]:
+            - generic [ref=f43e305]: 建设银行
+            - generic [ref=f43e306]: 北京科技大学
+          - listitem [ref=f43e307]:
+            - generic [ref=f43e308]: 中原银行
+            - generic [ref=f43e309]: 闽江学院
+      - generic [ref=f43e310]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f43e311] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f43e312] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f43e314]:
+    - listitem [ref=f43e315] [cursor=pointer]:
+      - generic [ref=f43e317]:
+        - generic [ref=f43e318]: 
+        - generic [ref=f43e319]: 关注我们
+    - listitem [ref=f43e320] [cursor=pointer]:
+      - generic [ref=f43e322]:
+        - generic [ref=f43e323]: 
+        - generic [ref=f43e324]: 联系我们
+    - listitem [ref=f43e325] [cursor=pointer]:
+      - link " 意见反馈" [ref=f43e326]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f43e327]: 
+        - generic [ref=f43e328]: 意见反馈
+    - listitem: 

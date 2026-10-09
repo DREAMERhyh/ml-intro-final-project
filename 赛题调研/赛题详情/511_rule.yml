@@ -1,0 +1,330 @@
+- generic [ref=f73e4]:
+  - banner [ref=f73e6]:
+    - navigation [ref=f73e7]:
+      - generic [ref=f73e8]:
+        - link [ref=f73e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f73e12]:
+            - listitem [ref=f73e13]:
+              - link "首页" [ref=f73e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f73e15]:
+              - link "竞赛" [ref=f73e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f73e17]:
+              - link "实训" [ref=f73e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f73e19]:
+              - link "社区" [ref=f73e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f73e21]:
+              - link "数据集" [ref=f73e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f73e23]:
+              - link "活动" [ref=f73e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f73e25]
+            - listitem [ref=f73e27]:
+              - link "我要办赛" [ref=f73e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f73e29]:
+            - listitem [ref=f73e31] [cursor=pointer]: 中文
+            - listitem [ref=f73e33] [cursor=pointer]: 工作台
+            - listitem [ref=f73e34]:
+              - button "登录" [ref=f73e35] [cursor=pointer]
+              - button "注册" [ref=f73e36] [cursor=pointer]
+  - generic [ref=f73e38]:
+    - generic [ref=f73e39]:
+      - generic [ref=f73e41]:
+        - generic [ref=f73e42]:
+          - generic [ref=f73e43]: 经典赛
+          - generic [ref=f73e46]:
+            - heading "智能人机交互自然语言理解" [level=2] [ref=f73e48]
+            - generic [ref=f73e49]: 中国计算机学会 & 中国中文信息学会 & 中国移动研究院
+            - generic [ref=f73e56]:
+              - paragraph [ref=f73e58]:
+                - generic [ref=f73e59] [cursor=pointer]: 智能算法
+                - generic [ref=f73e60] [cursor=pointer]: 对话系统
+                - generic [ref=f73e61] [cursor=pointer]: 大数据
+              - generic [ref=f73e62]:
+                - strong [ref=f73e63]: 队伍 / 人数
+                - generic [ref=f73e64]: 447 / 495
+              - generic [ref=f73e65]:
+                - strong [ref=f73e66]: 奖金
+                - generic [ref=f73e67]: ￥25,000
+        - generic [ref=f73e75]:
+          - generic:
+            - generic [ref=f73e77] [cursor=pointer]: 开赛
+            - generic [ref=f73e78] [cursor=pointer]: 初赛 2021.07.19 ~ 2021.09.24
+            - generic [ref=f73e80] [cursor=pointer]: A 榜
+            - generic [ref=f73e82] [cursor=pointer]: B 榜
+            - generic [ref=f73e84] [cursor=pointer]: 结束
+      - generic [ref=f73e87]:
+        - generic [ref=f73e89]:
+          - generic [ref=f73e90]: 报名经典赛
+          - menubar [ref=f73e92]:
+            - menuitem "赛制规则" [ref=f73e93] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f73e94] [cursor=pointer]
+            - menuitem "排行榜" [ref=f73e95] [cursor=pointer]
+            - menuitem "交流讨论" [ref=f73e96] [cursor=pointer]
+            - menuitem "常见问题" [ref=f73e97] [cursor=pointer]
+        - generic [ref=f73e100]:
+          - list [ref=f73e103]:
+            - listitem "关于经典赛" [ref=f73e104]:
+              - link "关于经典赛" [ref=f73e105] [cursor=pointer]:
+                - /url: "#_0"
+            - listitem "经典赛奖励" [ref=f73e106]:
+              - link "经典赛奖励" [ref=f73e107] [cursor=pointer]:
+                - /url: "#_9"
+            - listitem "大赛背景" [ref=f73e108]:
+              - link "大赛背景" [ref=f73e109] [cursor=pointer]:
+                - /url: "#_16"
+            - listitem "赛题介绍" [ref=f73e110]:
+              - link "赛题介绍" [ref=f73e111] [cursor=pointer]:
+                - /url: "#_24"
+            - listitem "大赛赛程" [ref=f73e112]:
+              - link "大赛赛程" [ref=f73e113] [cursor=pointer]:
+                - /url: "#_41"
+            - listitem "奖池奖项" [ref=f73e114]:
+              - link "奖池奖项" [ref=f73e115] [cursor=pointer]:
+                - /url: "#_61"
+            - listitem "参赛交流" [ref=f73e116]:
+              - link "参赛交流" [ref=f73e117] [cursor=pointer]:
+                - /url: "#_72"
+            - listitem "参赛规则" [ref=f73e118]:
+              - link "参赛规则" [ref=f73e119] [cursor=pointer]:
+                - /url: "#_79"
+            - listitem "组织结构" [ref=f73e120]:
+              - link "组织结构" [ref=f73e121] [cursor=pointer]:
+                - /url: "#_91"
+            - listitem "全国信息检索杯（CCIR Cup）组委会" [ref=f73e122]:
+              - link "全国信息检索杯（CCIR Cup）组委会" [ref=f73e123] [cursor=pointer]:
+                - /url: "#CCIR_Cup_99"
+          - generic [ref=f73e126]:
+            - heading "关于经典赛" [level=4] [ref=f73e127]
+            - paragraph [ref=f73e128]:
+              - strong [ref=f73e129]:
+                - text: 每位报名本经典赛题的选手，均可获得本赛题TOP1方案作为参考，大家可以通过添加DF运营领取（
+                - emphasis [ref=f73e130]:
+                  - strong [ref=f73e131]: 微信：dfxzl02或dfxzl01
+                - text: ，添加后请告知你的平台ID号码，并注明来意）。同时选手们可根据实际需要自行下载赛题数据，并提交作品进行自动评测，评测成功后会在经典赛排行榜中展示比赛分数。
+            - paragraph [ref=f73e132]: "-参赛人群：未曾参与正式赛的用户，可开放报名本经典赛题，下载数据、提交作品并自动评测； -关于组队：赛题仅限个人参与，无法组队与更改队名。 -作品评测：赛题评测适用于原赛题初赛A榜评测规则，每日可提交3次，实时评测； -赛题信息：本专题所涉及的赛题正式比赛已结束，赛题中对奖金、赛程等信息的描述不适用于本阶段赛题状态，当前赛题赛程不限制，无奖金； -数据使用：赛题数据仅可用于本比赛。"
+            - heading "经典赛奖励" [level=4] [ref=f73e133]
+            - paragraph [ref=f73e134]: 为了帮助选手们更好的参与经典赛题，体验经典场景，凡是在任意赛题对应的经典赛排行榜获取名次的选手，均可获得历年CCF BDCI赛题优秀方案汇编合集电子版一份。
+            - paragraph [ref=f73e135]:
+              - img "2019 CCF BDCI 成果汇编.jpg" [ref=f73e136]
+            - paragraph [ref=f73e137]:
+              - strong [ref=f73e138]: 电子版汇编领取方式：请添加DF平台工作人员微信：dfxzl02或dfxzl01，提供用户ID号与本经典赛排行榜截图，即可获取电子版汇编网盘链接。
+            - heading "大赛背景" [level=4] [ref=f73e139]
+            - paragraph [ref=f73e140]: CCF大数据与计算智能大赛（CCF Big Data & Computing Intelligence Contest，简称CCF BDCI）由中国计算机学会于2013年创办。大赛由教育部教学指导委员会、国家自然科学基金委员会指导，是大数据与人工智能领域的算法、应用和系统大型挑战赛事。大赛面向重点行业和应用领域征集需求，以前沿技术与行业应用问题为导向，以促进行业发展及产业升级为目标，以众智、众包的方式，汇聚海内外产学研用多方智慧，为社会发现和培养了大量高质量数据人才。大赛迄今已成功举办八届，累计吸引全球1500余所高校、1800家企事业单位及80余所科研机构的12万余人参与，已成为中国大数据与人工智能领域最具影响力的活动之一，是中国大数据综合赛事第一品牌。
+            - paragraph [ref=f73e141]: 2021年，中国计算机学会大数据与计算智能大赛（CCF-BDCI）组委会联合中国中文信息学会（CIPS）共同举办全国信息检索挑战杯（CCIR Cup），旨在促进中文信息处理发展。
+            - paragraph [ref=f73e142]: 全国信息检索挑战杯（CCIR Cup）是由全国信息检索学术会议（CCIR）发起的技术评测比赛。全国信息检索学术会议（CCIR)由中国中文信息学会和中国计算机学会联合举办，一路伴随着中国互联网产业的成长，迄今已成功举办二十七届，是信息检索领域的旗舰会议。 CCIR旨在推动信息检索领域的发展，满足人类在互联网上快速准确地获取信息与知识的需求，支撑国家战略决策，推动互联网和人工智能领域的发展。CCIR从2009年起，开始组织系列的中文评测比赛，致力于围绕实际问题探索解决方案，并为信息检索领域科研人员提供必需的研究数据支持。
+            - heading "赛题介绍" [level=4] [ref=f73e143]
+            - paragraph [ref=f73e144]:
+              - strong [ref=f73e145]: 赛题名称
+              - text: ：智能人机交互自然语言理解
+            - paragraph [ref=f73e146]:
+              - strong [ref=f73e147]: 赛题背景
+              - text: ：人机交互是人工智能的重要应用领域，随着人工智能技术的发展，越来越多的智能交互产品出现在人们的日常生活中。在交互方式上，“手势交互”，“语音交互”，“AR交互”等新兴交互方式开始出现在公众的视野中，但由于交互效率和人体工学等方面的限制，手势交互等方法短期内较难成为主流的人机交互方式，而搭载了语音交互能力的产品自落地应用起就一直受到极为广泛的关注。在交互手段方面，用户仅需要通过与相关产品对话即可下达命令、完成播放音乐、控制家居等任务，能够真正意义上解放双手，提升生活幸福指数。但在实际应用中，相关产品往往很难满足用户的各类别复杂要求，其根源在于自然语言本身较高的复杂性使得用户意图无法被较好的理解。自然语言理解（NLU ,Natural Language Understanding）任务旨在让计算机具备理解用户语言的能力，从而进行下一步决策或完成交互动作，是具备语音交互能力的产品需要处理的重要任务。
+            - paragraph [ref=f73e148]: 在产品的研发迭代过程中，为满足用户的各类使用需求，往往需要大量标注数据用于训练才能达成较好的交互效果，而大量的标注数据意味着高昂的成本投入。小样本学习（Few-shot Learning）是机器学习领域近年来新兴的研究方向之一，旨在凭借基础类别中学到的先验知识及少量新类别标记样本，较好的完成对新类别数据的泛化任务，从而减少数据成本投入的需求。另一方面，产品在实际应用中可能经常遇到未经训练的新类别问题，如何识别并处理此种域外问题同样是生产中的常见问题之一。域外检测（Out-of-Distribution Detection）任务旨在帮助产品较好的处理真实使用场景中的未知意图，挖掘出用户的潜在意图，从而帮助提升服务质量。
+            - paragraph [ref=f73e149]: 为了更好的解决智能人机交互产品的自然语言理解任务，本赛题对NLU领域的意图识别及槽位填充任务进行考察。除基本的学习任务外，还期望通过小样本学习任务减少产品对大量新类别标注数据的依赖，通过域外检测任务识别未知意图，摆脱对已知意图的干扰，同时达到尽可能好的学习效果。
+            - paragraph [ref=f73e150]:
+              - strong [ref=f73e151]: 赛题任务
+              - text: ：根据用户与系统的单轮对话，识别对话用户意图并进行槽位填充。除基础的意图识别及槽位填充任务外，本赛题额外包括2个子任务： 人机交互-NLU-1（小样本学习任务）：根据基础意图类别数据及少量含标注的新意图类别样本，完成新意图类别的识别及槽位填充任务。 人机交互-NLU-2（域外意图检测任务）：除识别出训练数据中已知的意图类别外，对于未知意图类别数据进行检测。 注：入围团队需提供代码、说明文件等材料供审查。
+            - paragraph [ref=f73e152]:
+              - strong [ref=f73e153]: 出题单位
+              - text: ：中国移动研究院
+            - heading "大赛赛程" [level=4] [ref=f73e154]
+            - paragraph [ref=f73e155]: 初赛阶段： 2021/07/19（00:00:00 ）-2021/09/22（24:00:00 ）大赛持续报名；
+            - paragraph [ref=f73e156]: 2021/07/19 (00:00:00)，发布赛题，官网报名；
+            - paragraph [ref=f73e157]: 2021/07/19 (00:00:00)-2021/09/22（24:00:00），大赛初赛A榜评测阶段，可在线提交评测结果参与排名。每日可提交3次，实时评测出分。此阶段内可登录大赛官网报名或组队；
+            - paragraph [ref=f73e158]: 2021/09/23(00:00:00)-2021/09/23（24:00:00)，停止组队，停止在线提交测评结果；
+            - paragraph [ref=f73e159]: 2021/09/24(00:00:00)-2021/09/24（24:00:00)，大赛初赛B榜评测阶段，可在线提交评测结果参与排名。参赛选手可提交3次作品，但仅以最后一次作为有效成绩，当晚24:00:00定时评测出分；
+            - paragraph [ref=f73e160]: 2021/09/25-2021/10/15，晋级资格审核，本赛道经审核后最多前5支团队晋级决赛。
+            - paragraph [ref=f73e161]: 决赛阶段：
+            - paragraph [ref=f73e162]: 2021/10/29-2021/10/31，决赛答辩
+            - heading "奖池奖项" [level=4] [ref=f73e163]
+            - paragraph [ref=f73e164]: 奖金特指本赛题
+            - table [ref=f73e165]:
+              - rowgroup [ref=f73e166]:
+                - row [ref=f73e167]:
+                  - columnheader "奖项" [ref=f73e168]
+                  - columnheader "数量" [ref=f73e169]
+                  - columnheader "奖金（¥）" [ref=f73e170]
+              - rowgroup [ref=f73e171]:
+                - row [ref=f73e172]:
+                  - cell "一等奖" [ref=f73e173]
+                  - cell "本赛题1支团队" [ref=f73e174]
+                  - cell "每支队伍￥10,000.00元" [ref=f73e175]
+                - row [ref=f73e176]:
+                  - cell "二等奖" [ref=f73e177]
+                  - cell "本赛题2支团队" [ref=f73e178]
+                  - cell "每支队伍￥5,000.00元" [ref=f73e179]
+                - row [ref=f73e180]:
+                  - cell "三等奖" [ref=f73e181]
+                  - cell "本赛题2支团队" [ref=f73e182]
+                  - cell "每支队伍￥2,500.00元" [ref=f73e183]
+            - heading "参赛交流" [level=4] [ref=f73e184]
+            - paragraph [ref=f73e185]:
+              - text: 赛题交流群：申请加入，进行赛事交流！
+              - img "2021CCIRCup智能人机交互自然语言理解.png" [ref=f73e186]
+              - text: 官方公众号：持续发布赛事相关信息
+              - img "一碗数据汤.jpg" [ref=f73e187]
+            - heading "参赛规则" [level=4] [ref=f73e188]
+            - paragraph [ref=f73e189]:
+              - generic [ref=f73e190]:
+                - math [ref=f73e192]:
+                  - generic [ref=f73e193]: ▶
+                - generic [ref=f73e196]: ▶
+              - text: 参赛人群：大赛面向社会各界开放，不限年龄国籍，高校、科研院所、企业从业人员均可登录www.datafountain.cn报名参赛。参与大赛组织工作的有关团队和人员可参赛但不可获奖；
+              - generic [ref=f73e198]:
+                - math [ref=f73e200]:
+                  - generic [ref=f73e201]: ▶
+                - generic [ref=f73e204]: ▶
+              - text: 报名要求：每道赛题每人仅能参加一支团队（1-5人），可同时选择多道赛题进行参赛，不同赛题可以拥有不同的团队，报名时所有成员需提供个人基本信息，并通过实名认证；需在组队截止日期前完成组队，一旦组队不可退出队伍。组队条件：各成员提交总次数≤开赛天数*3；
+              - generic [ref=f73e206]:
+                - math [ref=f73e208]:
+                  - generic [ref=f73e209]: ▶
+                - generic [ref=f73e212]: ▶
+              - text: 作品提交：参赛者每日每道赛题最多在竞赛平台提交3次作品（部分赛题较特殊另通知），其中涉及客观评审A榜实时自动评测，B榜定时自动评测，涉及主观评审由专家组定时统一评审。参赛作品必须保证原创性，不违反任何中华人民共和国的有关法律，不侵犯任何第三方知识产权或者其他权利；一经发现或经权利人提出并查证，组委会将取消其比赛成绩并进行严肃处理；
+              - generic [ref=f73e214]:
+                - math [ref=f73e216]:
+                  - generic [ref=f73e217]: ▶
+                - generic [ref=f73e220]: ▶
+              - text: 赛段晋级：初赛阶段每道赛题经审核后前5支团队晋级决赛；若有团队主动弃赛，晋级名次顺延。参赛选手需要配合组委会对比赛作品的有效性与真实性进行验证；
+              - generic [ref=f73e222]:
+                - math [ref=f73e224]:
+                  - generic [ref=f73e225]: ▶
+                - generic [ref=f73e228]: ▶
+              - text: 公平竞技：参赛者禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，经发现将取消比赛成绩并严肃处理。
+              - generic [ref=f73e230]:
+                - math [ref=f73e232]:
+                  - generic [ref=f73e233]: ▶
+                - generic [ref=f73e236]: ▶
+              - text: 组织声明：组委会保留对比赛规则进行调整修改的权利、比赛作弊行为的判定权利和处置权利、收回或拒绝授予影响组织及公平性的参赛团队奖项的权利。
+              - generic [ref=f73e238]:
+                - math [ref=f73e240]:
+                  - generic [ref=f73e241]: ▶
+                - generic [ref=f73e244]: ▶
+              - text: 竞赛数据：组委会授权参赛人员使用提供的数据进行指定比赛的模型训练工作，参赛人员不得将数据用于任何商业用途。若做科研使用，请注明数据来源于相关数据提供单位；
+              - generic [ref=f73e246]:
+                - math [ref=f73e248]:
+                  - generic [ref=f73e249]: ▶
+                - generic [ref=f73e252]: ▶
+              - text: 知识产权：参赛作品（包含但不限于算法、模型、方案等）知识产权归出题单位、参赛者、官方竞赛平台三方共享。如无特殊情况，赛后决赛非方案类入围作品将对公众开源；
+            - heading "组织结构" [level=4] [ref=f73e254]
+            - paragraph [ref=f73e255]:
+              - strong [ref=f73e256]: 主办单位
+              - text: ：中国计算机学会、中国中文信息学会
+              - strong [ref=f73e257]: 承办单位
+              - text: ：中国中文信息学会信息检索专业委员会、CCF BDCI组委会
+              - strong [ref=f73e258]: 联合承办
+              - text: ：中国人民大学高瓴人工智能学院、华为技术有限公司、中国移动研究院、复旦大学、TextFlint
+              - strong [ref=f73e259]: 协办单位
+              - text: ：数联众创
+              - strong [ref=f73e260]: 官方竞赛平台
+              - text: ：DataFountain
+            - heading "全国信息检索杯（CCIR Cup）组委会" [level=4] [ref=f73e261]
+            - paragraph [ref=f73e262]: 全国信息检索挑战杯（CCIR Cup）由中国中文信息学会（CIPS）联合中国计算机学会大数据与计算智能大赛（CCF-BDCI）组委会共同主办，以下为CCIR 大会指导委员会（排名不分先后，以姓氏拼音字母次序为序） 白 硕 万向区块链实验室 程学旗 中国科学院计算技术研究所 董守斌 华南理工大学 李晓明 北京大学 林鸿飞 大连理工大学 刘 挺 哈尔滨工业大学 马 军 山东大学 马少平 清华大学 施水才 北京拓尔思信息技术有限公司 王明文 江西师范大学
+            - paragraph [ref=f73e263]:
+              - strong [ref=f73e264]: CCIR大会主席
+              - text: 刘 宏 大连外国语大学 郭嘉丰 中科院计算技术研究所
+            - paragraph [ref=f73e265]:
+              - strong [ref=f73e266]: CCIR大会程序委员会主席
+              - text: 林鸿飞 大连理工大学 张 敏 清华大学
+            - paragraph [ref=f73e267]:
+              - strong [ref=f73e268]: CCIR大会评测主席
+              - text: 吕建明 华南理工大学 徐蔚然 北京邮电大学
+    - text:   
+  - contentinfo [ref=f73e269]:
+    - generic [ref=f73e270]:
+      - generic [ref=f73e271]:
+        - generic [ref=f73e272]:
+          - generic [ref=f73e273]: 产品与服务
+          - link "案例学习" [ref=f73e275] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f73e277] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f73e279] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f73e281] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f73e282]:
+          - generic [ref=f73e283]: 关于我们
+          - link "关于DF" [ref=f73e285] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f73e287] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f73e289] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f73e291] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f73e292]:
+          - generic [ref=f73e293]: 商务合作
+          - generic [ref=f73e294]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f73e296] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f73e297]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f73e298]: 办赛咨询微信
+        - generic [ref=f73e301]: 官方公众号
+        - generic [ref=f73e304]: 选手交流群
+        - generic [ref=f73e307]:
+          - link "我要办赛" [ref=f73e308] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f73e310] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f73e312]:
+        - generic [ref=f73e313]: 合作伙伴
+        - list [ref=f73e314]:
+          - listitem [ref=f73e315]:
+            - generic [ref=f73e316]: 中国计算机学会
+            - generic [ref=f73e317]: OPPO
+          - listitem [ref=f73e318]:
+            - generic [ref=f73e319]: 北京市经信局
+            - generic [ref=f73e320]: 华为
+          - listitem [ref=f73e321]:
+            - generic [ref=f73e322]: 国家电投
+            - generic [ref=f73e323]: 蚂蚁金服
+          - listitem [ref=f73e324]:
+            - generic [ref=f73e325]: 国家电网
+            - generic [ref=f73e326]: 腾讯
+          - listitem [ref=f73e327]:
+            - generic [ref=f73e328]: 中国气象局
+            - generic [ref=f73e329]: 京东
+          - listitem [ref=f73e330]:
+            - generic [ref=f73e331]: 航天科工集团
+            - generic [ref=f73e332]: 平安产险
+          - listitem [ref=f73e333]:
+            - generic [ref=f73e334]: 鹏城实验室
+            - generic [ref=f73e335]: 清华大学
+          - listitem [ref=f73e336]:
+            - generic [ref=f73e337]: 兴业银行
+            - generic [ref=f73e338]: 中国人民大学
+          - listitem [ref=f73e339]:
+            - generic [ref=f73e340]: 建设银行
+            - generic [ref=f73e341]: 北京科技大学
+          - listitem [ref=f73e342]:
+            - generic [ref=f73e343]: 中原银行
+            - generic [ref=f73e344]: 闽江学院
+      - generic [ref=f73e345]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f73e346] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f73e347] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f73e349]:
+    - listitem [ref=f73e350] [cursor=pointer]:
+      - generic [ref=f73e352]:
+        - generic [ref=f73e353]: 
+        - generic [ref=f73e354]: 关注我们
+    - listitem [ref=f73e355] [cursor=pointer]:
+      - generic [ref=f73e357]:
+        - generic [ref=f73e358]: 
+        - generic [ref=f73e359]: 联系我们
+    - listitem [ref=f73e360] [cursor=pointer]:
+      - link " 意见反馈" [ref=f73e361]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f73e362]: 
+        - generic [ref=f73e363]: 意见反馈
+    - listitem: 

@@ -1,0 +1,222 @@
+- generic [ref=f56e4]:
+  - banner [ref=f56e6]:
+    - navigation [ref=f56e7]:
+      - generic [ref=f56e8]:
+        - link [ref=f56e10] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - list [ref=f56e12]:
+            - listitem [ref=f56e13]:
+              - link "首页" [ref=f56e14] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f56e15]:
+              - link "竞赛" [ref=f56e16] [cursor=pointer]:
+                - /url: /competitions
+            - listitem [ref=f56e17]:
+              - link "实训" [ref=f56e18] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f56e19]:
+              - link "社区" [ref=f56e20] [cursor=pointer]:
+                - /url: javascript:;
+            - listitem [ref=f56e21]:
+              - link "数据集" [ref=f56e22] [cursor=pointer]:
+                - /url: /datasets
+            - listitem [ref=f56e23]:
+              - link "活动" [ref=f56e24] [cursor=pointer]:
+                - /url: /information
+            - listitem [ref=f56e25]
+            - listitem [ref=f56e27]:
+              - link "我要办赛" [ref=f56e28] [cursor=pointer]:
+                - /url: /cooperation
+          - list [ref=f56e29]:
+            - listitem [ref=f56e31] [cursor=pointer]: 中文
+            - listitem [ref=f56e33] [cursor=pointer]: 工作台
+            - listitem [ref=f56e34]:
+              - button "登录" [ref=f56e35] [cursor=pointer]
+              - button "注册" [ref=f56e36] [cursor=pointer]
+  - generic [ref=f56e38]:
+    - generic [ref=f56e39]:
+      - generic [ref=f56e41]:
+        - generic [ref=f56e42]:
+          - generic [ref=f56e43]: 大奖赛
+          - generic [ref=f56e46]:
+            - heading "基于神经网络模型的通信自编码器设计" [level=2] [ref=f56e48]
+            - generic [ref=f56e49]: 中国计算机学会
+            - generic [ref=f56e56]:
+              - paragraph [ref=f56e58]:
+                - generic [ref=f56e59] [cursor=pointer]: 方案应用
+                - generic [ref=f56e60] [cursor=pointer]: 其他
+              - generic [ref=f56e61]:
+                - strong [ref=f56e62]: 队伍 / 人数
+                - generic [ref=f56e63]: 1924 / 1925
+              - generic [ref=f56e64]:
+                - strong [ref=f56e65]: 奖金
+                - generic [ref=f56e66]: ￥50,000
+        - generic [ref=f56e75]:
+          - generic:
+            - generic [ref=f56e77] [cursor=pointer]: 开赛
+            - generic [ref=f56e78] [cursor=pointer]: 初赛 2023.09.25 ~ 2023.11.27
+            - generic [ref=f56e80] [cursor=pointer]: 决赛 2023.12.15 ~ 2023.12.17
+            - generic [ref=f56e82] [cursor=pointer]: 结束
+      - generic [ref=f56e85]:
+        - generic [ref=f56e87]:
+          - generic [ref=f56e88]: 不可报名
+          - menubar [ref=f56e89]:
+            - menuitem "赛制规则" [ref=f56e90] [cursor=pointer]
+            - menuitem "数据与评测" [ref=f56e91] [cursor=pointer]
+            - menuitem "排行榜" [ref=f56e92] [cursor=pointer]
+            - menuitem "常见问题" [ref=f56e93] [cursor=pointer]
+            - menuitem "邀请有礼" [ref=f56e94] [cursor=pointer]
+        - generic [ref=f56e97]:
+          - generic [ref=f56e98]:
+            - list [ref=f56e101]:
+              - listitem "赛题任务" [ref=f56e102]:
+                - link "赛题任务" [ref=f56e103] [cursor=pointer]:
+                  - /url: "#_0"
+              - listitem "数据简介" [ref=f56e104]:
+                - link "数据简介" [ref=f56e105] [cursor=pointer]:
+                  - /url: "#_4"
+              - listitem "提交要求" [ref=f56e106]:
+                - link "提交要求" [ref=f56e107] [cursor=pointer]:
+                  - /url: "#_7"
+              - listitem "提交示例" [ref=f56e108]:
+                - link "提交示例" [ref=f56e109] [cursor=pointer]:
+                  - /url: "#_10"
+              - listitem "评测标准" [ref=f56e110]:
+                - link "评测标准" [ref=f56e111] [cursor=pointer]:
+                  - /url: "#_13"
+              - listitem "公平竞技" [ref=f56e112]:
+                - link "公平竞技" [ref=f56e113] [cursor=pointer]:
+                  - /url: "#_16"
+            - generic [ref=f56e114]:
+              - generic [ref=f56e115]:
+                - generic [ref=f56e116]:
+                  - paragraph [ref=f56e117]: 2024/07/24 14:42:13 赛题数据
+                  - paragraph [ref=f56e118]:
+                    - link "" [ref=f56e120] [cursor=pointer]:
+                      - /url: javascript:;
+                    - text: "第一期培训 - MD5: 11"
+                - generic [ref=f56e122]:
+                  - paragraph [ref=f56e123]: 2024/07/25 10:42:43 赛题数据
+                  - paragraph [ref=f56e124]:
+                    - link "" [ref=f56e126] [cursor=pointer]:
+                      - /url: javascript:;
+                    - text: "第二期培训 - MD5:"
+                - generic [ref=f56e128]:
+                  - paragraph [ref=f56e129]: 2024/07/26 12:53:58 赛题数据
+                  - paragraph [ref=f56e130]:
+                    - link "" [ref=f56e132] [cursor=pointer]:
+                      - /url: javascript:;
+                    - text: "第三期培训 - MD5:"
+                - generic [ref=f56e134]:
+                  - paragraph [ref=f56e135]: 2024/07/27 14:28:53 赛题数据
+                  - paragraph [ref=f56e136]:
+                    - link "" [ref=f56e138] [cursor=pointer]:
+                      - /url: javascript:;
+                    - text: "第四期培训 - MD5:"
+              - generic [ref=f56e141]:
+                - heading "赛题任务" [level=3] [ref=f56e142]
+                - paragraph [ref=f56e143]: 选手需使用Tensorflow或Pytorch深度学习框架，基于高斯、瑞利、EVA多径和参数时变的四大信道场景，设计自编码器架构与训练算法，实现无线通信物理层中的编解码功能。
+                - heading "数据简介" [level=3] [ref=f56e144]
+                - paragraph [ref=f56e145]: 问题中所需的训练数据均为仿真数据，其中信道传输中的高斯、瑞利、EVA多径和参数时变的四大信道场景也同样为程序仿真实现。
+                - heading "提交要求" [level=3] [ref=f56e146]
+                - paragraph [ref=f56e147]: 参赛者需要提交解决方案的实验报告文档，以及源代码压缩包，再由主办方分发给各位专家进行评审。
+                - heading "提交示例" [level=3] [ref=f56e148]
+                - paragraph [ref=f56e149]: 提交文件规范为zip压缩包，内容包括实验报告文档与Python项目文件夹。其中Python项目文件夹中的主程序必须以main.py命名。
+                - heading "评测标准" [level=3] [ref=f56e150]
+                - paragraph [ref=f56e151]: 参赛者需要在相应实验报告文档中给出基于不同信道场景下的神经网络自编码器的块误码率（Block Error Rate），并对成果创新点进行阐述，评委会依据相应成果的创新性和有效性进行评审。
+                - heading "公平竞技" [level=3] [ref=f56e152]
+                - paragraph [ref=f56e153]: 1.参赛团队需共同维护竞赛环境的公平公正，禁止在指定考核技术能力的范围外，利用规则漏洞或技术漏洞等不良途径提高成绩与排名，禁止在比赛中抄袭他人作品、交换答案、使用多个小号，一经发现将取消比赛成绩并严肃处理。 2.DataFountain基于自动化反作弊系统、结合人工审核，赛中动态反违规、反作弊，若收到团队封禁通知，可在指定页面申诉。
+          - text: 
+    - text:   
+  - contentinfo [ref=f56e154]:
+    - generic [ref=f56e155]:
+      - generic [ref=f56e156]:
+        - generic [ref=f56e157]:
+          - generic [ref=f56e158]: 产品与服务
+          - link "案例学习" [ref=f56e160] [cursor=pointer]:
+            - /url: https://lab.datafountain.cn/
+          - link "参与竞赛" [ref=f56e162] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/competitions
+          - link "海量数据集" [ref=f56e164] [cursor=pointer]:
+            - /url: https://www.datafountain.cn/datasets
+          - link "社区交流" [ref=f56e166] [cursor=pointer]:
+            - /url: https://discussion.datafountain.cn/
+        - generic [ref=f56e167]:
+          - generic [ref=f56e168]: 关于我们
+          - link "关于DF" [ref=f56e170] [cursor=pointer]:
+            - /url: /help
+          - link "隐私协议" [ref=f56e172] [cursor=pointer]:
+            - /url: /help/privacy
+          - link "服务协议" [ref=f56e174] [cursor=pointer]:
+            - /url: /help/service
+          - link "常见问题" [ref=f56e176] [cursor=pointer]:
+            - /url: /help/faq
+        - generic [ref=f56e177]:
+          - generic [ref=f56e178]: 商务合作
+          - generic [ref=f56e179]: 商务经理 ：张老师
+          - link "邮箱 ：contact@datafountain.cn" [ref=f56e181] [cursor=pointer]:
+            - /url: mailto:contact@datafountain.cn
+          - generic [ref=f56e182]: 咨询电话：(010) 62381637 / 82249592
+        - generic [ref=f56e183]: 办赛咨询微信
+        - generic [ref=f56e186]: 官方公众号
+        - generic [ref=f56e189]: 选手交流群
+        - generic [ref=f56e192]:
+          - link "我要办赛" [ref=f56e193] [cursor=pointer]:
+            - /url: /cooperation
+          - link "揭榜挂帅" [ref=f56e195] [cursor=pointer]:
+            - /url: /unveil
+      - generic [ref=f56e197]:
+        - generic [ref=f56e198]: 合作伙伴
+        - list [ref=f56e199]:
+          - listitem [ref=f56e200]:
+            - generic [ref=f56e201]: 中国计算机学会
+            - generic [ref=f56e202]: OPPO
+          - listitem [ref=f56e203]:
+            - generic [ref=f56e204]: 北京市经信局
+            - generic [ref=f56e205]: 华为
+          - listitem [ref=f56e206]:
+            - generic [ref=f56e207]: 国家电投
+            - generic [ref=f56e208]: 蚂蚁金服
+          - listitem [ref=f56e209]:
+            - generic [ref=f56e210]: 国家电网
+            - generic [ref=f56e211]: 腾讯
+          - listitem [ref=f56e212]:
+            - generic [ref=f56e213]: 中国气象局
+            - generic [ref=f56e214]: 京东
+          - listitem [ref=f56e215]:
+            - generic [ref=f56e216]: 航天科工集团
+            - generic [ref=f56e217]: 平安产险
+          - listitem [ref=f56e218]:
+            - generic [ref=f56e219]: 鹏城实验室
+            - generic [ref=f56e220]: 清华大学
+          - listitem [ref=f56e221]:
+            - generic [ref=f56e222]: 兴业银行
+            - generic [ref=f56e223]: 中国人民大学
+          - listitem [ref=f56e224]:
+            - generic [ref=f56e225]: 建设银行
+            - generic [ref=f56e226]: 北京科技大学
+          - listitem [ref=f56e227]:
+            - generic [ref=f56e228]: 中原银行
+            - generic [ref=f56e229]: 闽江学院
+      - generic [ref=f56e230]:
+        - text: Copyright © 2020 DataFountain. All Right Reserved 清研兰亭 版权所有 |
+        - link "京ICP备2024092277号-3" [ref=f56e231] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - link "京公网安备11010802025622" [ref=f56e232] [cursor=pointer]:
+          - /url: http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11010802025622
+  - list [ref=f56e234]:
+    - listitem [ref=f56e235] [cursor=pointer]:
+      - generic [ref=f56e237]:
+        - generic [ref=f56e238]: 
+        - generic [ref=f56e239]: 关注我们
+    - listitem [ref=f56e240] [cursor=pointer]:
+      - generic [ref=f56e242]:
+        - generic [ref=f56e243]: 
+        - generic [ref=f56e244]: 联系我们
+    - listitem [ref=f56e245] [cursor=pointer]:
+      - link " 意见反馈" [ref=f56e246]:
+        - /url: https://jinshuju.net/f/vDIJ3o
+        - generic [ref=f56e247]: 
+        - generic [ref=f56e248]: 意见反馈
+    - listitem: 
