@@ -51,6 +51,8 @@ pip install -r requirements.txt
 
 所有 pkl 都是 `dict{dialog名: 列表}`，例如 `text_features['dialog_1']` 是 `dialog_1` 里每句话的 1024 维向量列表（与 `IDs.pkl`、`train_label.pkl` 同索引一一对应）。
 
+> 🚨 **数据红线**：`train_label.pkl` 包含全部 151 个对话的标签（**含 31 个测试集的对话**）。**测试集标签禁止用于训练 / 调参 / 模型选择**（平台以提交分为准）；代码层已加护栏，请勿绕过。
+
 ### ⚠️ 统一约定（三件套，所有人都遵守，方便最后集成）
 1. **划分**：一律用 `split.npz`（**按对话划分**：96 训练对话 / 24 验证对话，防止同对话句子泄漏）。
    用法：`d = np.load('split.npz', allow_pickle=True); d['train']; d['val']`

@@ -48,15 +48,28 @@ def load_split():
 def flatten_dialogs(raw, dialogs, with_label=True):
     """把若干对话展开成句子级数组
 
+    ⚠️ 数据红线（2026-10-09 由独立评审发现并核实）：
+    train_label.pkl **包含全部 151 个对话（含 31 个测试对话）的标签**。
+    test 对话的标签【禁止】用于训练 / 调参 / 模型选择（平台以提交分为准）。
+    护栏：with_label=True 时若传入 test 对话会直接 raise。
+
     返回 dict：
       - text/audio/visual: (N, dim) float32
       - ids: N 个句子 ID（str）
-      - y:  (N,) int64（仅 with_label 且对话有标签时）
+      - dialog: N 个句子所属的对话名（str）
+      - y:  (N,) int64（仅 with_label 时，且仅限非 test 对话）
     """
+    if with_label:
+        forbidden = set(dialogs) & set(raw["test_ids"])
+        if forbidden:
+            raise ValueError(
+                f"红线保护：试图对测试集对话提取标签 {sorted(forbidden)[:5]}…。"
+                "请改用 with_label=False；测试标签禁止用于训练/调参/模型选择。")
     parts = {"text": [], "audio": [], "visual": []}
-    y_list, sid = [], []
+    y_list, sid, dlg_of = [], [], []
     for d in dialogs:
         n = len(raw["ids"][d])
+        dlg_of.extend([d] * n)
         parts["text"].append(np.asarray(raw["text"][d], dtype=np.float32).reshape(n, -1))
         parts["audio"].append(np.asarray(raw["audio"][d], dtype=np.float32).reshape(n, -1))
         parts["visual"].append(np.asarray(raw["visual"][d], dtype=np.float32).reshape(n, -1))
@@ -66,6 +79,7 @@ def flatten_dialogs(raw, dialogs, with_label=True):
 
     out = {k: np.vstack(v) for k, v in parts.items()}
     out["ids"] = sid
+    out["dialog"] = dlg_of
     if with_label and y_list:
         out["y"] = np.concatenate(y_list)
     return out

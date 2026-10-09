@@ -40,6 +40,11 @@ class DialogData:
     """按对话组织的数据，一次性搬到 GPU"""
 
     def __init__(self, dialogs, raw, scalers, device, with_label=True):
+        # 数据红线护栏：test 对话禁止提取标签（train_label.pkl 含全部 151 对话的标签）
+        if with_label:
+            forbidden = set(dialogs) & set(raw["test_ids"])
+            if forbidden:
+                raise ValueError(f"红线保护：不能对测试集对话取标签 {sorted(forbidden)[:3]}…")
         self.device = device
         self.items = []
         for dlg in dialogs:

@@ -52,6 +52,7 @@ def prepare_data():
         out[f"te_{m}"] = sc.transform(test[m]).astype(np.float32)
     out["y_tr"], out["y_va"] = train["y"], val["y"]
     out["ids_va"], out["ids_te"] = val["ids"], test["ids"]
+    out["dialog_tr"] = np.array(train["dialog"])  # 每句所属对话名（late fusion 分组用）
     return out
 
 
@@ -173,8 +174,12 @@ def train_late_fusion(data, n_folds=5):
     y_tr, y_va = data["y_tr"], data["y_va"]
     n = len(y_tr)
 
+    # 按对话分组分折（GroupKFold 思路）——防「同对话句子跨折」造成 OOF 虚高（评审 P2 修复）
+    dlg_tr = data["dialog_tr"]
+    uniq = np.unique(dlg_tr)
     rng = np.random.RandomState(SEED)
-    fold_id = rng.permutation(n) % n_folds
+    fold_of = {d: f % n_folds for f, d in enumerate(uniq[rng.permutation(len(uniq))])}
+    fold_id = np.array([fold_of[d] for d in dlg_tr])
 
     oof = np.zeros((n, 6 * len(MODALITIES)), dtype=np.float32)
     va_probs = np.zeros((len(y_va), 6 * len(MODALITIES)), dtype=np.float32)
@@ -229,7 +234,7 @@ def train_late_fusion(data, n_folds=5):
             xv = torch.from_numpy(sc_full.transform(Xs_va[mi]).astype(np.float32)).to(DEVICE)
             va_probs[:, mi * 6:(mi + 1) * 6] = torch.softmax(model(xv), 1).cpu().numpy()
 
-    meta = LogisticRegression(max_iter=2000, C=1.0).fit(oof, y_tr)
+    meta = LogisticRegression(max_iter=2000, C=1.0, class_weight="balanced").fit(oof, y_tr)
     va_pred = meta.predict_proba(va_probs)
     f1 = f1_score(y_va, va_pred.argmax(1), average="weighted")
     print(f"[late fusion] meta LR 验证 Weight-F1 = {f1:.4f}")
