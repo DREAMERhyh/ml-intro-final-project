@@ -69,7 +69,7 @@ pip install -r requirements.txt
 |------|--------|------|--------|
 | M1 多模态融合网络（PyTorch） | 组长 | [`code/fusion/`](code/fusion/) | ⑤ |
 | M2 文本单模态（SVM/LR/XGBoost） | 贺誉程 | [`code/text/`](code/text/) | ① |
-| M3 音频单模态 | Dandelom | [`code/audio/`](code/audio/) | ② |
+| M3 音频单模态 | 吴竞宸 | [`code/audio/`](code/audio/) | ② |
 | M4 视觉单模态 | **待认领** | [`code/visual/`](code/visual/) | ③ |
 | M5 三模态拼接融合（LightGBM） | **待认领** | [`code/concat/`](code/concat/) | ④ |
 | 集成 + 消融（收尾阶段） | 全员 | [`code/ensemble/`](code/ensemble/) | ⑥ |
