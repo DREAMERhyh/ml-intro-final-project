@@ -1,4 +1,4 @@
-# M3 · 音频单模态（认领人：待认领）
+# M3 · 音频单模态（认领人：Dandelom）
 
 用 `audio_features.pkl`（1582 维/句）做情绪六分类，对比 SVM / 逻辑回归 / XGBoost。
 
