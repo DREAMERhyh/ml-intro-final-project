@@ -1,0 +1,305 @@
+{
+  "seed": 42,
+  "threads": 8,
+  "device": "cpu",
+  "versions": {
+    "Python": "3.12.10",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "matplotlib": "3.11.2"
+  },
+  "selection": "same validation set; maximum weighted F1 of probability argmax; no refit on validation",
+  "train_shape": [
+    4582,
+    342
+  ],
+  "val_shape": [
+    1228,
+    342
+  ],
+  "best": {
+    "model": "逻辑回归",
+    "params": {
+      "C": 0.001,
+      "class_weight": "balanced",
+      "max_iter": 3000
+    },
+    "weight_f1": 0.3503551319411774,
+    "macro_f1": 0.3461975137136575,
+    "accuracy": 0.3469055374592834,
+    "fit_seconds": 0.0772
+  },
+  "per_model_best": [
+    {
+      "model": "SVM",
+      "params": {
+        "C": 1.0,
+        "gamma": "scale",
+        "class_weight": null
+      },
+      "weight_f1": 0.2546287287628765,
+      "macro_f1": 0.2657569246504575,
+      "accuracy": 0.2956026058631922,
+      "fit_seconds": 4.6976
+    },
+    {
+      "model": "逻辑回归",
+      "params": {
+        "C": 0.001,
+        "class_weight": "balanced",
+        "max_iter": 3000
+      },
+      "weight_f1": 0.3503551319411774,
+      "macro_f1": 0.3461975137136575,
+      "accuracy": 0.3469055374592834,
+      "fit_seconds": 0.0772
+    },
+    {
+      "model": "XGBoost",
+      "params": {
+        "max_depth": 3,
+        "n_estimators": 400,
+        "learning_rate": 0.06,
+        "subsample": 0.8,
+        "colsample_bytree": 0.6,
+        "sample_weight": "balanced"
+      },
+      "weight_f1": 0.34243347694964577,
+      "macro_f1": 0.3349522931213658,
+      "accuracy": 0.33957654723127034,
+      "fit_seconds": 6.0336
+    }
+  ],
+  "all_candidates": [
+    {
+      "model": "SVM",
+      "params": {
+        "C": 0.1,
+        "gamma": "scale",
+        "class_weight": null
+      },
+      "weight_f1": 0.2073144065016841,
+      "macro_f1": 0.22283502764214305,
+      "accuracy": 0.24674267100977199,
+      "fit_seconds": 5.1576
+    },
+    {
+      "model": "SVM",
+      "params": {
+        "C": 0.1,
+        "gamma": "scale",
+        "class_weight": "balanced"
+      },
+      "weight_f1": 0.17958141034364966,
+      "macro_f1": 0.18684306839159207,
+      "accuracy": 0.23208469055374592,
+      "fit_seconds": 5.8269
+    },
+    {
+      "model": "SVM",
+      "params": {
+        "C": 1.0,
+        "gamma": "scale",
+        "class_weight": null
+      },
+      "weight_f1": 0.2546287287628765,
+      "macro_f1": 0.2657569246504575,
+      "accuracy": 0.2956026058631922,
+      "fit_seconds": 4.6976
+    },
+    {
+      "model": "SVM",
+      "params": {
+        "C": 1.0,
+        "gamma": "scale",
+        "class_weight": "balanced"
+      },
+      "weight_f1": 0.21360213629037159,
+      "macro_f1": 0.21693218791697652,
+      "accuracy": 0.25977198697068404,
+      "fit_seconds": 4.9433
+    },
+    {
+      "model": "SVM",
+      "params": {
+        "C": 10.0,
+        "gamma": "scale",
+        "class_weight": null
+      },
+      "weight_f1": 0.25125169894387034,
+      "macro_f1": 0.2593295550450711,
+      "accuracy": 0.28175895765472314,
+      "fit_seconds": 6.1492
+    },
+    {
+      "model": "SVM",
+      "params": {
+        "C": 10.0,
+        "gamma": "scale",
+        "class_weight": "balanced"
+      },
+      "weight_f1": 0.2538437127753544,
+      "macro_f1": 0.2611530049460755,
+      "accuracy": 0.28175895765472314,
+      "fit_seconds": 6.042
+    },
+    {
+      "model": "逻辑回归",
+      "params": {
+        "C": 0.001,
+        "class_weight": null,
+        "max_iter": 3000
+      },
+      "weight_f1": 0.2788109442531558,
+      "macro_f1": 0.2795840295270107,
+      "accuracy": 0.2988599348534202,
+      "fit_seconds": 0.1044
+    },
+    {
+      "model": "逻辑回归",
+      "params": {
+        "C": 0.001,
+        "class_weight": "balanced",
+        "max_iter": 3000
+      },
+      "weight_f1": 0.3503551319411774,
+      "macro_f1": 0.3461975137136575,
+      "accuracy": 0.3469055374592834,
+      "fit_seconds": 0.0772
+    },
+    {
+      "model": "逻辑回归",
+      "params": {
+        "C": 0.01,
+        "class_weight": null,
+        "max_iter": 3000
+      },
+      "weight_f1": 0.3027904399058497,
+      "macro_f1": 0.29990093464986894,
+      "accuracy": 0.3004885993485342,
+      "fit_seconds": 0.1303
+    },
+    {
+      "model": "逻辑回归",
+      "params": {
+        "C": 0.01,
+        "class_weight": "balanced",
+        "max_iter": 3000
+      },
+      "weight_f1": 0.3304574548902518,
+      "macro_f1": 0.3216431008517377,
+      "accuracy": 0.32328990228013027,
+      "fit_seconds": 0.127
+    },
+    {
+      "model": "逻辑回归",
+      "params": {
+        "C": 0.1,
+        "class_weight": null,
+        "max_iter": 3000
+      },
+      "weight_f1": 0.2906746040919304,
+      "macro_f1": 0.2844658275835959,
+      "accuracy": 0.28501628664495116,
+      "fit_seconds": 0.2795
+    },
+    {
+      "model": "逻辑回归",
+      "params": {
+        "C": 0.1,
+        "class_weight": "balanced",
+        "max_iter": 3000
+      },
+      "weight_f1": 0.30985527233864946,
+      "macro_f1": 0.3010960069191555,
+      "accuracy": 0.30293159609120524,
+      "fit_seconds": 0.2687
+    },
+    {
+      "model": "逻辑回归",
+      "params": {
+        "C": 1.0,
+        "class_weight": null,
+        "max_iter": 3000
+      },
+      "weight_f1": 0.2963721876350251,
+      "macro_f1": 0.29185790390612015,
+      "accuracy": 0.28827361563517917,
+      "fit_seconds": 0.4859
+    },
+    {
+      "model": "逻辑回归",
+      "params": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "max_iter": 3000
+      },
+      "weight_f1": 0.2999345202622017,
+      "macro_f1": 0.2922814419849369,
+      "accuracy": 0.2931596091205212,
+      "fit_seconds": 0.396
+    },
+    {
+      "model": "XGBoost",
+      "params": {
+        "max_depth": 3,
+        "n_estimators": 400,
+        "learning_rate": 0.06,
+        "subsample": 0.8,
+        "colsample_bytree": 0.6,
+        "sample_weight": "uniform"
+      },
+      "weight_f1": 0.30985635324977107,
+      "macro_f1": 0.3076173735687377,
+      "accuracy": 0.31677524429967424,
+      "fit_seconds": 6.1947
+    },
+    {
+      "model": "XGBoost",
+      "params": {
+        "max_depth": 3,
+        "n_estimators": 400,
+        "learning_rate": 0.06,
+        "subsample": 0.8,
+        "colsample_bytree": 0.6,
+        "sample_weight": "balanced"
+      },
+      "weight_f1": 0.34243347694964577,
+      "macro_f1": 0.3349522931213658,
+      "accuracy": 0.33957654723127034,
+      "fit_seconds": 6.0336
+    },
+    {
+      "model": "XGBoost",
+      "params": {
+        "max_depth": 6,
+        "n_estimators": 400,
+        "learning_rate": 0.06,
+        "subsample": 0.8,
+        "colsample_bytree": 0.6,
+        "sample_weight": "uniform"
+      },
+      "weight_f1": 0.30423704658992334,
+      "macro_f1": 0.30185765194318454,
+      "accuracy": 0.31840390879478825,
+      "fit_seconds": 21.4822
+    },
+    {
+      "model": "XGBoost",
+      "params": {
+        "max_depth": 6,
+        "n_estimators": 400,
+        "learning_rate": 0.06,
+        "subsample": 0.8,
+        "colsample_bytree": 0.6,
+        "sample_weight": "balanced"
+      },
+      "weight_f1": 0.3179761547343998,
+      "macro_f1": 0.3132795860547019,
+      "accuracy": 0.3249185667752443,
+      "fit_seconds": 21.4457
+    }
+  ]
+}
