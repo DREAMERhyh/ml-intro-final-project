@@ -7,6 +7,8 @@
 import os
 import sys
 import json
+from argparse import ArgumentParser
+from importlib.metadata import version
 
 import numpy as np
 from xgboost import XGBClassifier
@@ -31,7 +33,24 @@ def flatten(dialogs, raw, scalers):
     return X, y
 
 
+def add_adjacent_means(x, dialogs, raw):
+    """拼接前后话轮的均值，首尾用当前句补齐，不跨对话。"""
+    features = []
+    start = 0
+    for dialog in dialogs:
+        end = start + len(raw["ids"][dialog])
+        batch = x[start:end]
+        previous = np.vstack([batch[:1], batch[:-1]])
+        following = np.vstack([batch[1:], batch[-1:]])
+        features.append(np.hstack([batch, (previous + following) / 2]))
+        start = end
+    return np.vstack(features)
+
+
 def main():
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--context-control", action="store_true", help="只比较固定 XGBoost 的单句与邻句均值特征")
+    args = parser.parse_args()
     raw = load_raw()
     tr_d, va_d = load_split()
     scalers = build_scalers(raw, tr_d)
@@ -45,12 +64,24 @@ def main():
         objective="multi:softprob", num_class=6,
         n_estimators=600, learning_rate=0.06, max_depth=6,
         subsample=0.8, colsample_bytree=0.6,
-        tree_method="hist", device="cuda", random_state=42, n_jobs=-1,
+        tree_method="hist", device="cuda", random_state=42, n_jobs=4 if args.context_control else -1,
     )
     clf.fit(X_tr, y_tr, sample_weight=w_tr)
     prob = clf.predict_proba(X_va)
     f1 = f1_score(y_va, prob.argmax(1), average="weighted")
     print(f"[concat + XGBoost] val Weight-F1 = {f1:.4f}")
+
+    if args.context_control:
+        clf.fit(add_adjacent_means(X_tr, tr_d, raw), y_tr, sample_weight=w_tr)
+        context_pred = clf.predict(add_adjacent_means(X_va, va_d, raw))
+        context_f1 = float(f1_score(y_va, context_pred, average="weighted"))
+        target = os.path.join(ROOT, "experiments", "context_tree_comparison.json")
+        with open(target, "w", encoding="utf-8") as file:
+            json.dump({"concat": float(f1), "concat_with_adjacent_mean": context_f1, "seed": 42,
+                       "n_estimators": 600, "xgboost": version("xgboost")}, file, indent=2)
+            file.write("\n")
+        print(f"[concat + neighbor means + XGBoost] val Weight-F1 = {context_f1:.4f}")
+        return
 
     # 单模态同协议对照（补充数字）
     single = {}

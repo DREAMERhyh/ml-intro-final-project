@@ -1,0 +1,7 @@
+{
+  "concat": 0.6620634188731463,
+  "concat_with_adjacent_mean": 0.6929660611898537,
+  "seed": 42,
+  "n_estimators": 600,
+  "xgboost": "3.4.1"
+}

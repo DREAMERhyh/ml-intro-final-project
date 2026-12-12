@@ -5,6 +5,14 @@
 > **任务**：对对话中每一句话做情绪**六分类** `0=happy, 1=sad, 2=neutral, 3=angry, 4=excited, 5=frustrated`
 > **评测指标**：Weight-F1（本地用 `eval_weight_f1.py`，与平台一致）
 
+## 最终结果与汇报材料
+
+最终方案为 **GCAF-Net 五种子概率平均 80% + 文本上下文逻辑回归 20%**。在固定的 24 个验证对话上 Weight-F1 为 **0.7316**。在 96 个训练对话内部按对话分三折复核，合并折外得分由 **0.6583** 提高到 **0.6693**，三折均提高。赛题格式的 1,623 行预测在 [`predictions/submission.csv`](predictions/submission.csv)。
+
+- [课程报告 PDF](report/大作业报告.pdf)、[报告源稿](report/大作业报告_终稿.md)、[展示 PPT](report/课堂展示.pptx)和[六分钟逐页讲稿](report/逐页汇报讲稿.md)
+- [离线验证样例演示](demo/最终结果演示.html)、[定稿分数与核验记录](experiments/final_results.json)和[分组复核明细](experiments/ensemble_grouped.json)
+- [最终方案复现说明](code/ensemble/README.md)及[课程提交说明](docs/进度交接.md)
+
 ---
 
 ## 🚀 新成员快速开始（约 10 分钟）
@@ -17,7 +25,7 @@ cd ml-intro-final-project
 > 没装 git？装 [Git](https://git-scm.com/) 或 [GitHub Desktop](https://desktop.github.com/)；实在不行找组长要 zip 包。
 
 ### 第 2 步：放数据
-从**群文件**下载 `data_981.zip`，解压到项目根目录，确保最终结构是：
+打开 [DataFountain 赛题 981](https://www.datafountain.cn/competitions/981)，登录后在「数据」页获取赛题数据。组员也可使用已有群文件 `data_981.zip`。将八个原始文件解压到项目根目录的 `data/`，目录结构如下。
 ```
 ml-intro-final-project/
 └── data/
@@ -31,8 +39,9 @@ ml-intro-final-project/
 pip install -r requirements.txt
 ```
 
-### 第 4 步：领任务开工
-看 **[docs/大作业分工任务卡.md](docs/大作业分工任务卡.md)**，认领一个模块，把你的那张任务卡里的「AI 提示词」复制给 AI 助手（Claude / DeepSeek / 豆包都行），按提示词产出代码，放进对应的 `code/` 子文件夹。
+### 第 4 步：校验现有结果
+
+在项目根目录运行 `python code/ensemble/finalize.py --verify`，检查验证 ID、六类概率、预测行数、投票配方和提交文件校验值。若需重跑模型或重新导出，见[复现说明](code/ensemble/README.md)。
 
 ---
 
@@ -71,10 +80,8 @@ pip install -r requirements.txt
 | M2 文本单模态（SVM/LR/XGBoost） | 贺誉程 | [`code/text/`](code/text/) | ① |
 | M3 音频单模态 | 吴竞宸 | [`code/audio/`](code/audio/) | ② |
 | M4 视觉单模态 | 沈祺涵 | [`code/visual/`](code/visual/) | ③ |
-| M5 三模态拼接融合（LightGBM） | **待认领** | [`code/concat/`](code/concat/) | ④ |
-| 集成 + 消融（收尾阶段） | 全员 | [`code/ensemble/`](code/ensemble/) | ⑥ |
-
-> 认领方式：在群里说一声 + 把上表「负责人」改成自己名字提交（或让组长改）。
+| M5 三模态拼接融合（LightGBM） | FkerGranger | [`code/concat/`](code/concat/) | ④ |
+| 概率投票与统一验收 | 组长收尾，复用各模块交付 | [`code/ensemble/`](code/ensemble/) | ⑥ |
 
 ---
 
@@ -95,7 +102,7 @@ pip install -r requirements.txt
 └── report/             # 报告 + PPT（后期）
 ```
 
-## 📅 节奏约定
+## 📅 协作与提交
 
 - **每周**：群里报一次进度（模块 + 验证集 Weight-F1 + 本周做了什么）
 - **报错**：把完整报错贴群，或直接发给 AI 让它修复（别自己硬改代码）
@@ -107,4 +114,4 @@ pip install -r requirements.txt
   git push
   ```
   如果 push 被拒（说 non-fast-forward），再 `git pull` 一次然后重新 push 即可；若报冲突看不懂，把完整报错贴群里。
-- **截止倒计时**：课程结束后一周内提交；17-18 周 PPT 展示（详见 docs/大作业执行计划.md）
+- **课程提交**：按老师群通知，12 月 22 日或 29 日展示，每组 6 分钟汇报和 3 分钟提问。代码及 PDF 报告于 **12 月 31 日**前提交，材料注明 AI 工具及使用范围。

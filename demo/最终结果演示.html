@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>验证样例对照 · 多模态会话情感分析</title>
+<style>
+:root { color-scheme: light; --ink: #102840; --muted: #4e687a; --line: #cbdbdf; --base: #527791; --vote: #006c64; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Microsoft YaHei', 'Noto Sans SC', sans-serif; background: #f4f8f7; color: var(--ink); }
+header { background: #102840; color: #fff; padding: 36px max(24px, calc((100vw - 1100px)/2)); }
+header p { margin: 0 0 12px; color: #c2dddf; line-height: 1.7; }
+h1 { margin: 0; font-size: clamp(28px, 4vw, 44px); }
+h2 { margin: 0 0 6px; font-size: 25px; }
+main { max-width: 1148px; padding: 26px 24px 32px; margin: auto; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
+button { font: inherit; font-weight: 650; cursor: pointer; border: 1px solid var(--line); padding: 9px 15px; background: white; color: var(--ink); border-radius: 4px; }
+button[aria-pressed=true] { background: var(--ink); color: white; border-color: var(--ink); }
+button:focus-visible { outline: 3px solid #dc861c; outline-offset: 2px; }
+.case-meta { margin: 0 0 24px; color: var(--muted); }
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+section { border-top: 3px solid var(--line); padding-top: 18px; }
+.model-detail { color: var(--muted); margin: 0 0 14px; }
+.row { display: grid; grid-template-columns: 56px 1fr 62px; align-items: center; gap: 10px; margin: 10px 0; }
+.track { height: 16px; background: #e0e9e9; }
+.track span { display: block; height: 100%; background: var(--base); }
+#vote .track span { background: var(--vote); }
+.top { font-weight: 750; }
+.score { text-align: right; font-variant-numeric: tabular-nums; }
+footer { font-size: 14px; color: var(--muted); padding-top: 24px; }
+@media (max-width: 680px) { .columns { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header><p>CCF BDCI 981　会话情感六分类</p><h1>同一句话，两种预测</h1></header>
+<main>
+<nav aria-label="选择验证样例" id="examples"></nav>
+<p class="case-meta" id="case" aria-live="polite"></p>
+<div class="columns">
+  <section id="fusion" aria-label="GCAF-Net 的概率"></section>
+  <section id="vote" aria-label="融合投票的概率"></section>
+</div>
+<footer>样例来自 24 个验证对话。内容为标签与模型输出，条长按 0% 至 100% 绘制。</footer>
+</main>
+<script>
+const labels = ['高兴', '悲伤', '中性', '愤怒', '兴奋', '沮丧'];
+const data = [{"title": "投票纠正", "dialogue": "dialog_65", "turn": 2, "label": 0, "fusion": [0.34241125, 0.040783703, 0.016747156, 0.018217841, 0.56806105, 0.013778952], "vote": [0.460939968, 0.0389903118, 0.0160686012, 0.0146883869519999, 0.4581735919999999, 0.011139110714], "textClass": 0}, {"title": "两路一致", "dialogue": "dialog_76", "turn": 24, "label": 1, "fusion": [0.00236551, 0.9923875, 0.0013477325, 0.00052194577, 0.0006706609, 0.0027066662], "vote": [0.00192594812, 0.99098258, 0.003514532, 0.000452324956, 0.00073181307, 0.00239281436], "textClass": 1}, {"title": "仍然混淆", "dialogue": "dialog_55", "turn": 23, "label": 3, "fusion": [0.002825082, 0.0026542097, 0.028678397, 0.018327828, 0.0035772645, 0.9439372], "vote": [0.002324308348, 0.002149568404, 0.0303460136, 0.0276587163999999, 0.0029275456559999, 0.93459382], "textClass": 5}];
+const best = (probs) => probs.indexOf(Math.max(...probs));
+const percent = (p) => `${(p * 100).toFixed(1)}%`;
+const nav = document.getElementById('examples');
+function draw(id, title, probs) {
+  const winner = best(probs);
+  const rows = probs.map((p, i) => `<div class="row${i === winner ? ' top' : ''}">
+    <span>${labels[i]}</span><span class="track" aria-hidden="true"><span style="width:${p * 100}%"></span></span>
+    <span class="score">${percent(p)}</span></div>`).join('');
+  document.getElementById(id).innerHTML = `<h2>${title}</h2><p class="model-detail">预测为 ${labels[winner]}</p>${rows}`;
+}
+function select(i) {
+  const example = data[i];
+  document.getElementById('case').textContent = `${example.dialogue} 第 ${example.turn} 句　真实标签 ${labels[example.label]}　文本模型预测 ${labels[example.textClass]}`;
+  draw('fusion', 'GCAF-Net', example.fusion);
+  draw('vote', 'GCAF-Net 80% + 文本 20%', example.vote);
+  Array.from(nav.children).forEach((button, index) => button.setAttribute('aria-pressed', String(index === i)));
+}
+data.forEach((example, i) => {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = example.title;
+  button.addEventListener('click', () => select(i));
+  nav.appendChild(button);
+});
+select(0);
+</script>
+</body>
+</html>
