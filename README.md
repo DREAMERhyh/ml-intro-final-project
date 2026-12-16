@@ -5,6 +5,12 @@
 > **任务**：对对话中每一句话做情绪**六分类** `0=happy, 1=sad, 2=neutral, 3=angry, 4=excited, 5=frustrated`
 > **评测指标**：Weight-F1（本地用 `eval_weight_f1.py`，与平台一致）
 
+## 学习与答辩
+
+**[从选题到答辩，完整学习手册](docs/STUDY.md)**　含选题和五人分工、各模型原理、张量维度与手算、实验复盘、逐页讲稿、答问演练及源码索引。
+
+在 ChatGPT 中可直接说「请读取 DREAMERhyh/ml-intro-final-project 仓库 main 分支的 docs/STUDY.md，按开头的助教指引，从第一节开始带我学习，每次只讲一节。」
+
 ## 最终结果与汇报材料
 
 最终方案为 **GCAF-Net 五种子概率平均 80% + 文本上下文逻辑回归 20%**。在固定的 24 个验证对话上 Weight-F1 为 **0.7316**。在 96 个训练对话内部按对话分三折复核，合并折外得分由 **0.6583** 提高到 **0.6693**，三折均提高。赛题格式的 1,623 行预测在 [`predictions/submission.csv`](predictions/submission.csv)。
@@ -80,7 +86,7 @@ pip install -r requirements.txt
 | M2 文本单模态（SVM/LR/XGBoost） | 贺誉程 | [`code/text/`](code/text/) | ① |
 | M3 音频单模态 | 吴竞宸 | [`code/audio/`](code/audio/) | ② |
 | M4 视觉单模态 | 沈祺涵 | [`code/visual/`](code/visual/) | ③ |
-| M5 三模态拼接融合（LightGBM） | FkerGranger | [`code/concat/`](code/concat/) | ④ |
+| M5 三模态拼接融合（LightGBM） | 王衍智 | [`code/concat/`](code/concat/) | ④ |
 | 概率投票与统一验收 | 组长收尾，复用各模块交付 | [`code/ensemble/`](code/ensemble/) | ⑥ |
 
 ---
@@ -114,4 +120,4 @@ pip install -r requirements.txt
   git push
   ```
   如果 push 被拒（说 non-fast-forward），再 `git pull` 一次然后重新 push 即可；若报冲突看不懂，把完整报错贴群里。
-- **课程提交**：按老师群通知，12 月 22 日或 29 日展示，每组 6 分钟汇报和 3 分钟提问。代码及 PDF 报告于 **12 月 31 日**前提交，材料注明 AI 工具及使用范围。
+- **课程提交**：按老师群通知，12 月 22 日当日第 6 个展示，每组 6 分钟汇报和 3 分钟提问。代码及 PDF 报告于 **12 月 31 日**前提交，材料注明 AI 工具及使用范围。

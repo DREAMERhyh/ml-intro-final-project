@@ -45,4 +45,4 @@ python code/fusion/exp_vs_concat.py --context-control
 - `predictions/{模块}_test_probs.csv` 为各模块的六类测试概率，带句子 ID。
 - `predictions/ensemble_val_probs.csv` 和 `predictions/ensemble_test_probs.csv` 为两路投票概率。`predictions/final_test_probs.csv` 对应最终方案。
 - `experiments/final_results.json` 记录统一指标、混淆矩阵、复现差异和提交散列。`experiments/ensemble_grouped.json` 记录各折对话、早停轮次和差值区间。
-- `demo/最终结果演示.html` 从验证预测生成，支持离线查看三个真实样例。
+- `demo/最终结果演示.html` 从验证预测生成，支持离线查看三个真实样例。按空格演示文本权重从 0% 增至 20%，拖动滑块可重算所选句子的六类概率。数字键 1–3 切换样例，R 复位。

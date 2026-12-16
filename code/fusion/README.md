@@ -3,8 +3,8 @@
 PyTorch 实现：三模态编码器（MLP）→ 注意力/门控融合 → 分类头（六分类）。
 探索「深度融合 vs 简单拼接（M5）谁更强」，并做模态贡献分析。
 
-- **任务卡（含 AI 提示词）**：见 [docs/大作业分工任务卡.md](../../docs/大作业分工任务卡.md) → 「任务卡 M1」
-- **代码放这里**：`fusion_model.py`
+统一数据划分、评分和最终集成步骤见[复现说明](../ensemble/README.md)。
+- **最终实现**：`gcaf_model.py` 定义网络，`finalize_gcaf.py` 训练五个种子。早期对照见 `fusion_model.py`。
 - **交付**：
   - `predictions/fusion_val_probs.csv`（验证集六类概率）
   - `predictions/fusion_test_pred.csv`（1623 行 test_pred）

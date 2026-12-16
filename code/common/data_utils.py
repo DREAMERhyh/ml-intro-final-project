@@ -5,7 +5,7 @@
 - text_features.pkl   : {dialog名: [ndarray(1024,), ...]}
 - audio_features.pkl  : {dialog名: ndarray(句数, 1582)}
 - visual_features.pkl : {dialog名: [ndarray(342,), ...]}
-- train_label.pkl     : {dialog名: [int 0-5, ...]}（仅 120 个训练对话有）
+- train_label.pkl     : {dialog名: [int 0-5, ...]}（仅可使用官方 120 个训练对话的标签）
 - IDs.pkl             : {dialog名: [句子ID, ...]}
 """
 import os

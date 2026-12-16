@@ -215,6 +215,11 @@ def main():
     result_scores["equal_five"] = scores(val["y"], np.mean(list(validation.values()), axis=0))
 
     if args.verify:
+        # 对比逐句判决，区分纠正、改错和错误类别之间的变化。
+        before, after = validation["fusion"].argmax(1), vote_val.argmax(1)
+        print("投票改变", (before != after).sum(), "纠正", ((before != val["y"]) & (after == val["y"])).sum(),
+              "改错", ((before == val["y"]) & (after != val["y"])).sum(),
+              "仍错且改类", ((before != after) & (before != val["y"]) & (after != val["y"])).sum())
         assert summary["selected"] == selected
         for key, expected in result_scores.items():
             assert summary["validation"][key] == expected

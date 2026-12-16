@@ -17,7 +17,7 @@ README = """# 多模态会话情感分析
 
 登录 [CCF BDCI 训练赛 981](https://www.datafountain.cn/competitions/981)，在赛题「数据」页获取数据。将 `train_ids.csv`、`test_ids.csv`、`text_features.pkl`、`audio_features.pkl`、`visual_features.pkl`、`IDs.pkl`、`train_label.pkl`、`Speakers.pkl` 放在本目录下的 `data/`。
 
-从本目录运行。建议使用 Python 3.12。完整配置与复现环境见 [最终方案说明](code/ensemble/README.md)，各模型复现命令在各自代码子目录的 README 中。
+从本目录运行。仅核验已有预测时，安装 numpy、pandas、scikit-learn 即可，无需 GPU。训练各模块前请另存一份副本，避免覆盖已交付的预测。建议使用 Python 3.12。完整配置与复现环境见 [最终方案说明](code/ensemble/README.md)，各模型复现命令在各自代码子目录的 README 中。
 
 ```bash
 python -m pip install -r requirements.txt
@@ -28,7 +28,7 @@ python code/ensemble/finalize.py --verify
 
 ## AI 工具及使用范围
 
-收尾使用 OpenAI Codex 辅助代码核查、概率导出、分组复核、结果分析与汇报材料制作。实验数值来自组员交付、预测复算和分组实跑，详见报告。
+小组成员自主选题、调研并确定总体研究方向。后续使用 OpenAI Codex 等 AI 工具生成具体实现代码，协助修正部分研究思路、调试程序、复核实验结果并制作报告、幻灯片和讲稿。文中数值来自实际运行记录和预测文件复算。
 """
 
 
@@ -48,6 +48,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--group", type=int, help="报名组号，定号前可省略")
     parser.add_argument("--output-dir", type=Path, required=True)
+    parser.add_argument("--with-ppt", action="store_true", help="按第 3 章课件格式附加课堂展示")
     args = parser.parse_args()
     if args.group is not None and args.group < 1:
         parser.error("组号必须是正整数")
@@ -70,6 +71,8 @@ def main():
     working = output.with_suffix(".zip.part")
     with ZipFile(working, "w", compression=ZIP_DEFLATED, compresslevel=8) as package:
         package.write(report, f"{stem}/{label}-报告.pdf")
+        if args.with_ppt:
+            package.write(ROOT / "report/课堂展示.pptx", f"{stem}/{label}-展示.pptx")
         package.writestr(f"{code}/README.md", README)
         package.writestr(f"{code}/code/fusion/fusion_seeds_val_probs.npz", archive.getvalue())
         for file in files:

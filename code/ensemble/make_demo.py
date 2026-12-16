@@ -35,7 +35,7 @@ def main():
         turn = val["dialog"][:i + 1].count(dialogue)
         cases.append({"title": title, "dialogue": dialogue, "turn": turn,
                       "label": int(labels[i]), "fusion": fusion[i].tolist(), "vote": vote[i].tolist(),
-                      "textClass": int(text[i].argmax())})
+                      "text": text[i].tolist(), "textClass": int(text[i].argmax())})
 
     out = ROOT / "demo" / "最终结果演示.html"
     out.parent.mkdir(exist_ok=True)
@@ -50,78 +50,124 @@ def main():
 
 HTML = r'''<!doctype html>
 <html lang="zh-CN">
-<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>验证样例对照 · 多模态会话情感分析</title>
+<title>一句话的六种可能 · 第 6 组</title>
 <style>
-:root { color-scheme: light; --ink: #102840; --muted: #4e687a; --line: #cbdbdf; --base: #527791; --vote: #006c64; }
-* { box-sizing: border-box; }
-body { margin: 0; font-family: 'Microsoft YaHei', 'Noto Sans SC', sans-serif; background: #f4f8f7; color: var(--ink); }
-header { background: #102840; color: #fff; padding: 36px max(24px, calc((100vw - 1100px)/2)); }
-header p { margin: 0 0 12px; color: #c2dddf; line-height: 1.7; }
-h1 { margin: 0; font-size: clamp(28px, 4vw, 44px); }
-h2 { margin: 0 0 6px; font-size: 25px; }
-main { max-width: 1148px; padding: 26px 24px 32px; margin: auto; }
-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
-button { font: inherit; font-weight: 650; cursor: pointer; border: 1px solid var(--line); padding: 9px 15px; background: white; color: var(--ink); border-radius: 4px; }
-button[aria-pressed=true] { background: var(--ink); color: white; border-color: var(--ink); }
-button:focus-visible { outline: 3px solid #dc861c; outline-offset: 2px; }
-.case-meta { margin: 0 0 24px; color: var(--muted); }
-.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
-section { border-top: 3px solid var(--line); padding-top: 18px; }
-.model-detail { color: var(--muted); margin: 0 0 14px; }
-.row { display: grid; grid-template-columns: 56px 1fr 62px; align-items: center; gap: 10px; margin: 10px 0; }
-.track { height: 16px; background: #e0e9e9; }
-.track span { display: block; height: 100%; background: var(--base); }
-#vote .track span { background: var(--vote); }
-.top { font-weight: 750; }
-.score { text-align: right; font-variant-numeric: tabular-nums; }
-footer { font-size: 14px; color: var(--muted); padding-top: 24px; }
-@media (max-width: 680px) { .columns { grid-template-columns: 1fr; } }
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#f2f7fc;--muted:#b6c7d8;--teal:#62e1c2;--gold:#ffbd6e;--line:#30475d}
+body{margin:0;color:var(--ink);background:#0e2236;font:clamp(16px,1.36vw,24px)/1.45 "Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1700px;width:90%;margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;gap:clamp(14px,3vh,42px);padding:3vh 0}
+header,nav,.controls,.mix,footer,.context{display:flex;align-items:center;justify-content:space-between;gap:1em}
+header{border-bottom:1px solid var(--line);padding-bottom:1em}
+header strong{letter-spacing:.05em}header strong span{color:var(--teal)}
+button,input{font:inherit;cursor:pointer}
+button{background:none;border:none;color:var(--muted);padding:.38em .2em;border-bottom:2px solid transparent}
+button:hover,button[aria-pressed=true]{color:var(--ink);border-color:var(--teal)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--gold)}
+h1{font-size:clamp(30px,3.4vw,67px);letter-spacing:.015em;margin:0;line-height:1.25}
+.context{align-items:end}
+.sub{color:var(--muted);margin:.55em 0 0}
+#truth{color:var(--teal)}
+#prediction{font-size:2.25em;line-height:1.2;font-weight:bold;margin-left:.3em}
+#prediction[data-correct=true]{color:var(--teal)}
+#prediction[data-correct=false]{color:var(--gold)}
+.chart{display:grid;gap:clamp(9px,1.9vh,30px);margin:.5em 0}
+.row{display:grid;align-items:center;grid-template-columns:3.2em 1fr 5em;gap:1em;font-size:1.24em;color:var(--muted)}
+.track{background:#22394f;height:clamp(14px,2.5vh,34px);position:relative}
+.bar{height:100%;background:currentColor;min-width:1px}
+.mark{position:absolute;top:-18%;height:136%;width:2px;background:#fff;opacity:.75}
+.score{text-align:right;font:600 1.1em/1.1 Consolas,monospace}
+.row.actual{color:var(--teal);font-weight:bold}
+.row.rival{color:var(--gold);font-weight:bold}
+.controls{border-top:1px solid var(--line);padding-top:1.1em;gap:2em}
+.mix{flex:1}
+.mix span{min-width:6.5em;white-space:nowrap}
+.mix span:last-child{text-align:right}
+input{min-width:80px;width:100%;accent-color:var(--teal);height:28px}
+#play{color:#0a2830;background:var(--teal);border-radius:5px;padding:.65em 1.25em;font-weight:bold;min-width:10em}
+footer{font-size:.88em;color:var(--muted)}
+footer span:first-child:before{content:"";display:inline-block;height:1em;width:2px;background:white;margin-right:.5em;vertical-align:middle}
+@media(max-height:680px){main{gap:12px;padding:12px 0}header{padding-bottom:8px}.controls{padding-top:12px}.chart{gap:8px}.row{font-size:1.1em}h1{font-size:32px}}
+@media(max-width:800px){header,.controls,.context,footer{flex-direction:column;align-items:stretch;gap:.5em}nav{gap:0}.mix{gap:.25em;font-size:14px}.row{gap:.3em;font-size:1em}#prediction{font-size:1.5em}.mix span{min-width:auto}footer{font-size:13px}}
 </style>
-</head>
-<body>
-<header><p>CCF BDCI 981　会话情感六分类</p><h1>同一句话，两种预测</h1></header>
 <main>
-<nav aria-label="选择验证样例" id="examples"></nav>
-<p class="case-meta" id="case" aria-live="polite"></p>
-<div class="columns">
-  <section id="fusion" aria-label="GCAF-Net 的概率"></section>
-  <section id="vote" aria-label="融合投票的概率"></section>
+<header><strong><span>第 6 组</span>　多模态会话情感分析</strong><nav aria-label="验证样例" id="examples"></nav></header>
+<div class="context"><div><h1>加上文本，判断会变吗？</h1>
+<p class="sub"><span id="sample"></span>　真实标签 <b id="truth"></b>　文本模型首选 <b id="text"></b></p></div>
+<div>当前预测 <span id="prediction"></span></div></div>
+<div class="chart" id="chart"></div>
+<div class="controls">
+<label class="mix"><span>融合网络 <b id="network"></b></span><input type="range" min="0" max="100" step="1" value="0" id="weight" aria-label="文本模型权重，百分比"><span>文本 <b id="ratio"></b></span></label>
+<button id="play">演示 0% → 20%</button>
 </div>
-<footer>样例来自 24 个验证对话。内容为标签与模型输出，条长按 0% 至 100% 绘制。</footer>
+<footer><span>白线标出融合网络原始概率，条长表示加权概率（0–100%）</span><span>空格重播　R 复位　数字键 1–3 切换样例</span></footer>
 </main>
 <script>
-const labels = ['高兴', '悲伤', '中性', '愤怒', '兴奋', '沮丧'];
 const data = __CASES__;
-const best = (probs) => probs.indexOf(Math.max(...probs));
-const percent = (p) => `${(p * 100).toFixed(1)}%`;
-const nav = document.getElementById('examples');
-function draw(id, title, probs) {
-  const winner = best(probs);
-  const rows = probs.map((p, i) => `<div class="row${i === winner ? ' top' : ''}">
-    <span>${labels[i]}</span><span class="track" aria-hidden="true"><span style="width:${p * 100}%"></span></span>
-    <span class="score">${percent(p)}</span></div>`).join('');
-  document.getElementById(id).innerHTML = `<h2>${title}</h2><p class="model-detail">预测为 ${labels[winner]}</p>${rows}`;
+const labels = ['高兴','悲伤','中性','愤怒','兴奋','沮丧'];
+const $ = id => document.getElementById(id);
+const best = p => p.indexOf(Math.max(...p));
+let sample, frame;
+const rows = labels.map(name => {
+  const row = document.createElement('div');
+  row.innerHTML = '<span>'+name+'</span><div class="track"><div class="bar"></div><i class="mark"></i></div><span class="score"></span>';
+  $('chart').append(row);
+  return row;
+});
+function update(percent) {
+  const w = percent / 100;
+  const p = sample.fusion.map((v,i) => v*(1-w)+sample.text[i]*w);
+  const winner = best(p);
+  $('network').textContent = (100-percent)+'%';
+  $('ratio').textContent = percent+'%';
+  $('weight').value = percent;
+  $('prediction').textContent = labels[winner];
+  $('prediction').dataset.correct = winner === sample.label;
+  rows.forEach((row,i) => {
+    row.className = 'row'+(i===sample.label?' actual':i===winner || i===best(sample.fusion)?' rival':'');
+    row.querySelector('.bar').style.width = p[i]*100+'%';
+    row.querySelector('.score').textContent = (p[i]*100).toFixed(1)+'%';
+  });
 }
-function select(i) {
-  const example = data[i];
-  document.getElementById('case').textContent = `${example.dialogue} 第 ${example.turn} 句　真实标签 ${labels[example.label]}　文本模型预测 ${labels[example.textClass]}`;
-  draw('fusion', 'GCAF-Net', example.fusion);
-  draw('vote', 'GCAF-Net 80% + 文本 20%', example.vote);
-  Array.from(nav.children).forEach((button, index) => button.setAttribute('aria-pressed', String(index === i)));
+function select(index) {
+  cancelAnimationFrame(frame);
+  sample = data[index];
+  $('sample').textContent = sample.dialogue+' 第 '+sample.turn+' 句';
+  $('truth').textContent = labels[sample.label];
+  $('text').textContent = labels[sample.textClass];
+  rows.forEach((row,i) => row.querySelector('.mark').style.left = sample.fusion[i]*100+'%');
+  Array.from($('examples').children).forEach((b,i)=>b.setAttribute('aria-pressed',i===index));
+  update(0);
 }
-data.forEach((example, i) => {
-  const button = document.createElement('button');
-  button.type = 'button';
-  button.textContent = example.title;
-  button.addEventListener('click', () => select(i));
-  nav.appendChild(button);
+function replay(){
+  cancelAnimationFrame(frame);
+  update(0);
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){update(20);return;}
+  const start = performance.now();
+  function tick(now){
+    const progress = Math.max(0,Math.min(1,(now-start-500)/2400));
+    update(Math.round(progress*20));
+    if(progress<1) frame = requestAnimationFrame(tick);
+  }
+  frame = requestAnimationFrame(tick);
+}
+data.forEach((item,i)=>{
+  const button=document.createElement('button');
+  button.textContent=(i+1)+'　'+item.title;
+  button.onclick=()=>select(i);
+  $('examples').append(button);
+});
+$('weight').oninput = e => {cancelAnimationFrame(frame);update(Number(e.target.value));};
+$('play').onclick = replay;
+document.addEventListener('keydown',e=>{
+  if(e.altKey||e.ctrlKey||e.metaKey||e.repeat)return;
+  if(e.code==='Space'){e.preventDefault();replay();}
+  if(e.key.toLowerCase()==='r')select(0);
+  if(/^[123]$/.test(e.key))select(Number(e.key)-1);
 });
 select(0);
 </script>
-</body>
 </html>'''
 
 
