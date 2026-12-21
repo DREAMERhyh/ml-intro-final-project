@@ -13,9 +13,9 @@
 
 ## 最终结果与汇报材料
 
-最终方案为 **GCAF-Net 五种子概率平均 80% + 文本上下文逻辑回归 20%**。在固定的 24 个验证对话上 Weight-F1 为 **0.7316**。在 96 个训练对话内部按对话分三折复核，合并折外得分由 **0.6583** 提高到 **0.6693**，三折均提高。赛题格式的 1,623 行预测在 [`predictions/submission.csv`](predictions/submission.csv)。
+最终方案为 **GCAF-Net 五种子概率平均 80% + 文本上下文逻辑回归 20%**。在固定的 24 个验证对话上 Weight-F1 为 **0.7316**。在 96 个训练对话内部按对话分三折复核，合并折外得分由 **0.6583** 提高到 **0.6693**，三折均提高。固定该配方，在全部 120 段训练对话上补做分组五折，合并折外结果由 **0.6825** 提高到 **0.6906**，增量 **+0.0082**。两次内部复核共享样本，固定验证集参与过选模。赛题格式的 1,623 行预测在 [`predictions/submission.csv`](predictions/submission.csv)。
 
-- [课程报告 PDF](report/大作业报告.pdf)、[报告源稿](report/大作业报告_终稿.md)、[展示 PPT](report/课堂展示.pptx)和[六分钟逐页讲稿](report/逐页汇报讲稿.md)
+- [课程报告 PDF](report/大作业报告.pdf)、[LaTeX 源稿](report/review/main.tex)、[补实验与图表复现](report/review/README.md)、[展示 PPT](report/课堂展示.pptx)和[六分钟逐页讲稿](report/逐页汇报讲稿.md)
 - [离线验证样例演示](demo/最终结果演示.html)、[定稿分数与核验记录](experiments/final_results.json)和[分组复核明细](experiments/ensemble_grouped.json)
 - [最终方案复现说明](code/ensemble/README.md)及[课程提交说明](docs/进度交接.md)
 

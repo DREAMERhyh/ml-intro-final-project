@@ -26,6 +26,10 @@ python code/ensemble/finalize.py --verify
 
 `split.npz` 固定对话级训练/验证划分。`predictions/submission.csv` 是赛题格式的最终预测。`experiments/final_results.json` 和 `experiments/ensemble_grouped.json` 记录验证结果。重新运行 `python code/ensemble/make_demo.py` 可生成离线验证样例演示。
 
+## 全量五折与视觉配对
+
+补充实验的环境、图表和复算入口见 [报告复现说明](report/review/README.md)。汇总结果为 `report/review/replication.json`。源稿直接编译不含学号。补充实验的逐句缓存需在本地重新生成。
+
 ## AI 工具及使用范围
 
 小组成员自主选题、调研并确定总体研究方向。后续使用 OpenAI Codex 等 AI 工具生成具体实现代码，协助修正部分研究思路、调试程序、复核实验结果并制作报告、幻灯片和讲稿。文中数值来自实际运行记录和预测文件复算。
@@ -35,6 +39,10 @@ python code/ensemble/finalize.py --verify
 def code_files():
     for name in ("requirements.txt", "split.npz", "eval_weight_f1.py"):
         yield ROOT / name
+    for name in ("README.md", "main.tex", "architecture.tex", "plots.py", "replicate.py",
+                 "audit.py", "replication.json", "data.pdf", "context.pdf", "ablation.pdf",
+                 "folds.pdf", "errors.pdf"):
+        yield ROOT / "report" / "review" / name
     for file in sorted((ROOT / "code").rglob("*")):
         if file.is_file() and (file.suffix in (".py", ".md", ".json") or file.name.startswith("requirements")):
             yield file
@@ -48,6 +56,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--group", type=int, help="报名组号，定号前可省略")
     parser.add_argument("--output-dir", type=Path, required=True)
+    parser.add_argument("--course-report", type=Path, help="本地实名 PDF，省略时使用不含学号的公开版")
     parser.add_argument("--with-ppt", action="store_true", help="按第 3 章课件格式附加课堂展示")
     args = parser.parse_args()
     if args.group is not None and args.group < 1:
@@ -65,7 +74,7 @@ def main():
         np.savez_compressed(archive, **{key: source[key] for key in ("va", "te", "ids_va", "ids_te")})
 
     files = list(code_files())
-    report = ROOT / "report/大作业报告.pdf"
+    report = args.course_report or ROOT / "report/大作业报告.pdf"
     if not report.is_file() or any(file.stat().st_size > 100_000_000 for file in files):
         raise ValueError("PDF 报告缺失，或待打包文件超过 100 MB")
     working = output.with_suffix(".zip.part")
@@ -73,6 +82,7 @@ def main():
         package.write(report, f"{stem}/{label}-报告.pdf")
         if args.with_ppt:
             package.write(ROOT / "report/课堂展示.pptx", f"{stem}/{label}-展示.pptx")
+            package.write(ROOT / "report/逐页汇报讲稿.md", f"{stem}/逐页汇报讲稿.md")
         package.writestr(f"{code}/README.md", README)
         package.writestr(f"{code}/code/fusion/fusion_seeds_val_probs.npz", archive.getvalue())
         for file in files:

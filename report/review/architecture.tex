@@ -1,0 +1,107 @@
+% 物理坐标以 mm 为单位。左右两列的 H 和 r_i 以箭头连接下一层。
+\begin{tikzpicture}[x=1mm,y=-1mm,>=Stealth,
+ every node/.style={font=\sffamily\fontsize{8.8}{10.3}\selectfont,text=ink,inner sep=1.2pt},
+ link/.style={->,draw=ink,line width=.62pt},
+ flow/.style={link,rounded corners=1.3mm,draw=teal,line width=.92pt},
+ box/.style={draw=ink!60,fill=white,rounded corners=.8mm,minimum height=7mm,align=center},
+ op/.style={circle,draw=ink,fill=white,minimum size=4.8mm,inner sep=0pt},
+ ttl/.style={anchor=west,font=\sffamily\bfseries\fontsize{9.7}{11}\selectfont},
+ dim/.style={anchor=east,text=teal}]
+\path[use as bounding box] (0,0) rectangle (159,111);
+\foreach \y/\h in {0/32,36/36,76/35}{
+  \fill[ink!4] (0,\y) rectangle (159,\y+\h);
+}
+\node[ttl] at (2,3.8) {(a)　句内交互};
+\node[dim] at (155,3.8) {每句三个模态位置，输出 $H_i\in\mathbb R^{3\times128}$};
+\foreach \yy/\moda/\col/\n/\m in {11/文本/tblue/1024/t,19.5/音频/aorange/1582/a,28/视觉/vpurple/342/v}{
+  \node[anchor=west,text=\col] at (2,\yy) {\moda};
+  \node[anchor=east] at (21,\yy) {\n};
+  \draw[link,draw=\col] (22,\yy)--(27,\yy);
+  \node[box,minimum height=6.2mm,minimum width=24mm,draw=\col] at (39.5,\yy) {投影 $+\, e_{\m}$};
+  \draw[link,draw=\col] (52,\yy)--(57,\yy);
+  \foreach \j in {0,...,6} {\fill[\col] (58+\j*1.65,\yy-1.65) rectangle ++(1.37,3.3);}
+  \node[text=\col] at (143,\yy) {$h_{\m}$};
+}
+\draw[ink] (70,8.8)--(71,8.8)--(71,30)--(70,30);
+\node[box,minimum width=29mm,minimum height=19mm] (att) at (94,20) {};
+\node at (94,13.8) {四头自注意力};
+\foreach \k in {0,...,3} {
+ \draw[ink!70,step=1.7mm,line width=.32pt] (82.5+\k*6,17) rectangle ++(5.1,5.1);
+ \foreach \j in {1,2} {
+ \draw[ink!65,line width=.32pt] (82.5+\k*6+\j*1.7,17)--++(0,5.1);
+ \draw[ink!65,line width=.32pt] (82.5+\k*6,17+\j*1.7)--++(5.1,0);}}
+\node at (94,26.5) {每头 $3\times3$};
+\draw[link] (71,20)--(att);
+\node[op] (sa) at (116,20) {$+$};
+\node[box,minimum width=9mm] (ln) at (128,20) {LN};
+\draw[link] (att)--(sa);
+\draw[link] (sa)--(ln);
+\draw[link] (ln)--(137,20);
+\draw[link,rounded corners=1mm] (75,20)--(75,8.3)--(116,8.3)--(sa);
+\fill[ink] (75,20) circle (.55mm);
+\draw[ink] (138.5,8.8)--(137.5,8.8)--(137.5,30)--(138.5,30)
+ (147.5,8.8)--(148.5,8.8)--(148.5,30)--(147.5,30);
+\draw[flow] (148.5,20)--(156,20)--(156,34)--(5,34)--(5,39);
+\node[ttl] at (10,40) {(b)　门控融合};
+\node[dim] at (155,40) {三个模态权重 $\alpha$，128 个门值 $g$，输出 $r_i\in\mathbb R^{128}$};
+\node[text=teal] at (5,42) {$H_i$};
+\draw[ink,line width=.6pt] (5,45)--(5,67);
+\node[box,minimum width=26mm] (score) at (26,48) {打分与归一化};
+\node[box,minimum width=26mm] (gate) at (26,58) {拼接后映射};
+\draw[link] (5,48)--(score);
+\draw[link] (5,58)--(gate);
+\foreach \yy in {48,58} {\fill[ink] (5,\yy) circle (.55mm);}
+\node[box,minimum width=23mm] (weighted) at (64,48) {$\sum_m\alpha_m h_m$};
+\draw[link] (score)--node[above] {$\alpha$}(weighted);
+\node at (46,52.2) {$H_i$};
+\draw[link] (49,52.2)-|(58,51.6);
+\node[op] (mul) at (87,48) {$\odot$};
+\node[op] (keep) at (87,67) {$\odot$};
+\draw[link] (weighted)--node[above] {$u$}(mul);
+\draw[link] (gate)--node[above,pos=.53] {$g=\sigma(W_g\,\mathrm{vec}(H_i)+b_g)$}(87,58)--(mul);
+\fill[ink] (87,58) circle (.6mm);
+\draw[link] (87,58)--node[right] {$1-g$}(keep);
+\draw[link,draw=tblue,line width=.94pt] (5,67)--(keep);
+\node[above,text=tblue] at (43,67) {保留注意力更新后的文本表示 $h_t$};
+\node[op] (mix) at (101,57.5) {$+$};
+\draw[link,rounded corners=1mm] (mul)-|(mix);
+\draw[link,rounded corners=1mm] (keep)-|(mix);
+\node[box,minimum width=12mm] (ff) at (118,57.5) {FFN};
+\node[op] (res) at (132,57.5) {$+$};
+\node[box,minimum width=9mm] (norm) at (143,57.5) {LN};
+\draw[link] (mix)--node[below] {$h$}(ff);
+\draw[link] (ff)--(res);
+\draw[link] (res)--(norm);
+\draw[link,rounded corners=1mm] (108,57.5)--(108,48)--(132,48)--(res);
+\fill[ink] (108,57.5) circle (.55mm);
+\node at (129,66) {$128\to256\to128$};
+\draw[flow] (norm)--(156,57.5)--(156,74)--(5,74)--(5,81);
+\node[ttl] at (10,80) {(c)　对话编码};
+\node[dim] at (155,80) {按 $L$ 个话轮排列，双向拼接后每句 256 维};
+\node[text=teal] at (5,84.2) {$r_i$};
+\draw[ink,line width=.65pt] (5,87)--(5,93);
+\node[op] (sum) at (23,93) {$+$};
+\draw[link] (5,93)--(sum);
+\node at (25,85.7) {位置与说话人嵌入};
+\draw[link] (23,87.8)--(sum);
+\node[box,minimum width=46mm,minimum height=13mm] at (61,93.5) {};
+\draw[link] (sum)--(38,93);
+\node at (61,84.7) {双向 GRU};
+\foreach \xx/\j in {45/{i-1},61/i,77/{i+1}}{
+ \node at (\xx,90.5) {$\overrightarrow{c}_{\j}$};
+ \node at (\xx,96.4) {$\overleftarrow{c}_{\j}$};}
+\foreach \xx in {50.3,66.3}{
+ \draw[link] (\xx,90.5)--++(5.1,0);
+ \draw[link] (\xx+5.1,96.4)--++(-5.1,0);}
+\node[box,minimum width=23mm] (main) at (107,93) {主头 $256\to6$};
+\draw[link] (84,93)--node[above] {$c_i$}(main);
+\draw[link] (main)--node[above]{Softmax}(135,93);
+\node[text=teal] at (146,93) {六类概率 $p_i$};
+\node[box,minimum width=31mm,dashed] (aux) at (61,105.5) {辅助头 $128\to6$};
+\fill[ink] (12,93) circle (.55mm);
+\draw[link,dashed,rounded corners=1mm] (12,93)|-(aux);
+\draw[link,dashed] (aux)--(94,105.5);
+\node at (111,105.5) {$\mathcal L_{\rm main}+0.3\,\mathcal L_{\rm aux}$};
+\draw[link,dashed] (main)--(107,102.6);
+\node at (144,105.5) {仅训练时};
+\end{tikzpicture}
